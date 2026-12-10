@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != '/' %}{{ title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ (description or site.description) | striptags }}">
+  <link rel="icon" href="/images/seal_kittyhawk.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="/">
+      <img src="/images/seal_kittyhawk.svg" alt="USS Kitty Hawk seal">
+      <span>USS <em>Kitty Hawk</em><small>NCC-1659 &middot; STARFLEET International</small></span>
+    </a>
+    <nav>
+      {%- for item in nav %}
+      <a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+  </header>
+  <main>
+    {%- if title and page.url != '/' %}
+    <h1>{{ title }}</h1>
+    {%- endif %}
+    {{ content | safe }}
+  </main>
+  <footer>{{ site.footer | safe }}</footer>
+</body>
+</html>

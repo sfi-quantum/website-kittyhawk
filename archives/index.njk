@@ -1,0 +1,27 @@
+---
+layout: base.njk
+title: The Archives
+permalink: /archives/
+---
+
+The *Kitty Hawk* has built up a lot of history during her thirty-five year mission. Here, you can browse our archives at your leisure.
+
+------------------------------------------------------------------------
+
+## Logged Missions
+
+<ul class="posts">
+{%- for post in collections.post | reverse %}
+  <li>
+    <a href="{{ post.url }}">{{ post.data.title }}</a>
+    <div class="meta">{{ post.data.date | readableDate }}</div>
+  </li>
+{%- endfor %}
+</ul>
+
+## Archive Sections
+
+- [Volunteer Missions](/archives/volunteer/)
+- [The Wright Stuff (newsletters)](/archives/the-wright-stuff/)
+- [Media Archive](/media/) — stories, audio, books, Klingon language notes
+- [Events](/events/) — convention and service project history

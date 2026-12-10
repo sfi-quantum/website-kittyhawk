@@ -1,0 +1,12 @@
+[
+  { "label": "Home", "url": "/" },
+  { "label": "About Us", "url": "/about/" },
+  { "label": "Command Staff", "url": "/command-staff/" },
+  { "label": "Community Service", "url": "/community-service/" },
+  { "label": "Events", "url": "/events/" },
+  { "label": "Props", "url": "/props/" },
+  { "label": "Handbook", "url": "/handbook/" },
+  { "label": "Archives", "url": "/archives/" },
+  { "label": "Join STARFLEET", "url": "/join-starfleet/" },
+  { "label": "Media Archive", "url": "/media/" }
+]
