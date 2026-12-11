@@ -4,8 +4,7 @@ slug: 'timeline'
 permalink: '/media/stories/final/timeline/'
 ---
 
-Check out the [Author's Notes](/media/stories/final/notes/) for details about how the timeline was constructed.\
-\
+Check out the [Author's Notes](/media/stories/final/notes/) for details about how the timeline was constructed.
 
 2222
 
@@ -969,7 +968,3 @@ EXTENDED MISSION\
 
 ⋮
 
-\
-\
-\
-\

@@ -4,16 +4,15 @@ slug: 'timeline2'
 permalink: '/media/stories/final/timeline2/'
 ---
 
-Check out the [Author's Notes](/media/stories/final/notes/) for details about how the timeline was constructed.\
-\
-LEGEND:\
-• MAJOR EVENTS\
-• (US) POLITICS\
-• WARS/CONFLICTS\
-• EDITH KEELER\
-• EDITH (ANNE) KEELER\
-\
-\
+Check out the [Author's Notes](/media/stories/final/notes/) for details about how the timeline was constructed.
+
+LEGEND:
+
+- MAJOR EVENTS
+- (US) POLITICS
+- WARS/CONFLICTS
+- EDITH KEELER
+- EDITH (ANNE) KEELER
 
 1890
 
@@ -380,10 +379,4 @@ AND IS TERMINAL
 
 1990
 
-\
-\
 
-\
-\
-\
-\

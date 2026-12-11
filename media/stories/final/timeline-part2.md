@@ -357,7 +357,3 @@ EXTENDED MISSION\
 
 ⋮
 
-\
-\
-\
-\
