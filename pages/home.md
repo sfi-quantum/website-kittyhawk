@@ -21,4 +21,4 @@ permalink: "/"
 
 From volunteering at and donating to our local food bank to adopting a section of Highway 751, serving our community is what it means to be part of STARFLEET. Everyone is welcome at our events, whether you're a part of the crew or an honored guest. Contact our Commanding Officer or Events Coordinator for more details on what we're doing!
 
-See the [events page](/events/) for our current calendar.
+See the [events page](/events/) for our current calendar, and the [conventions page](/cons/) for where to find us at fan events.
