@@ -14,8 +14,3 @@ The collection below features the stories that are published only on-line. We've
 - [Operation Ark](/media/stories/ark/)
 - [Tom and Tom Again](/media/stories/tom/)
 - [Old Friends](/media/stories/of/)
-
-\
-\
-\
-\

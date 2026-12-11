@@ -46,61 +46,61 @@ All new members start in the enlisted track and earn Fleet ranks by default. Swi
 Do note that the only two positions on the <em>Kitty Hawk</em> that require OTS are the CO and XO, as mandated by STARFLEET.<br />
 <br />
 </span>
-<table data-border="0" data-cellpadding="5">
+<table>
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="3"><strong>6.B.1.a Enlisted Ranks</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>Designation</td>
 <td>Fleet Rank</td>
 <td>Marine Rank</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-1</td>
 <td>Crewman Recruit (CRR)</td>
 <td>Private (PVT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-2</td>
 <td>Crewman Apprentice (CRA)</td>
 <td>Private First Class (PFC)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-3</td>
 <td>Crewman (CRM)</td>
 <td>Lance Corporal (LCPL)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-4</td>
 <td>Petty Officer<br />
 3rd Class (PO3)</td>
 <td>Corporal (CPL)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-5</td>
 <td>Petty Officer<br />
 2nd Class (PO2)</td>
 <td>Sergeant (SGT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-6</td>
 <td>Petty Officer<br />
 1st Class (PO1)</td>
 <td>Staff Sergeant (SSGT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-7</td>
 <td>Chief Petty<br />
 Officer (CPO)</td>
 <td>Gunnery Sergeant (GSGT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-8</td>
 <td>Senior Chief<br />
 Petty Officer (SCPO)</td>
@@ -108,7 +108,7 @@ Petty Officer (SCPO)</td>
 <em>or</em><br />
 First Sergeant (1SGT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-9</td>
 <td>Master Chief<br />
 Petty Officer (MCPO)</td>
@@ -119,72 +119,72 @@ Master Gunnery Sergeant (MGSGT)</td>
 </tbody>
 </table>
 <br />
-&#10;<table data-border="0" data-cellpadding="5">
+&#10;<table>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="3"><span id="6B1b"><strong>6.B.1.b Officer Ranks</strong></span></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>Designation</td>
 <td>Fleet Rank</td>
 <td>Marine/MACO Rank</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-1</td>
 <td>Ensign (ENS)</td>
 <td>2nd Lieutenant (2LT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-2</td>
 <td>Lieutenant, j.g. (LTJG)</td>
 <td>1st Lieutenant (1LT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-3</td>
 <td>Lieutenant (LT)</td>
 <td>Captain (MCAPT)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-4</td>
 <td>Lt. Commander (LCDR)</td>
 <td>Major (MAJ)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-5</td>
 <td>Commander (CDR)</td>
 <td>Lt. Colonel (LCOL)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-6</td>
 <td>Captain (CAPT)</td>
 <td>Colonel (COL)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-7</td>
 <td>Fleet Captain (FCAPT)</td>
 <td>Brigadier (BRIG)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-8</td>
 <td>Commodore (COMM)</td>
 <td>Brigadier General (BGEN)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-9</td>
 <td>Rear Admiral (RADM)</td>
 <td>Major General (MGEN)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-10</td>
 <td>Vice Admiral (VADM)</td>
 <td>Lt. General (LGEN)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-11</td>
 <td>Admiral (ADM)</td>
 <td>General (GEN)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-12</td>
 <td>Fleet Admiral (FADM)</td>
 <td>-----</td>
@@ -200,7 +200,7 @@ The Command Staff will track each crew member's promotion points.<br />
 Up to two-thirds of the points need for a promotion can come from Academy classes -- meaning that <em>at least one-third of points needed for any given promotion must be from service</em>.<br />
 <br />
 </span><span id="6B2a">6.B.2.a Enlisted Promotion Schedule</span>
-<table data-border="0" data-cellpadding="5">
+<table>
 <colgroup>
 <col style="width: 25%" />
 <col style="width: 25%" />
@@ -208,10 +208,10 @@ Up to two-thirds of the points need for a promotion can come from Academy classe
 <col style="width: 25%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="4"><strong>E-1 to E-9</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>Promotion</td>
 <td>Points<br />
 Needed</td>
@@ -219,55 +219,55 @@ Needed</td>
 Time in Grade</td>
 <td>Notes</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-1</td>
 <td>---</td>
 <td>---</td>
 <td>Automatic rank when joining</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-1 to E-2</td>
 <td>30</td>
 <td>6 months</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-2 to E-3</td>
 <td>45</td>
 <td>6 months</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-3 to E-4</td>
 <td>60</td>
 <td>6 months</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-4 to E-5</td>
 <td>120</td>
 <td>6 months</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-5 to E-6</td>
 <td>180</td>
 <td>1 year</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-6 to E-7</td>
 <td>240</td>
 <td>1 year</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-7 to E-8</td>
 <td>420</td>
 <td>1 year</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>E-8 to E-9</td>
 <td>720</td>
 <td>1 year</td>
@@ -277,7 +277,7 @@ Time in Grade</td>
 </table>
 <br />
 <span id="6B2b">6.B.2.b Officer Promotion Schedules</span>
-<table data-border="0" data-cellpadding="5">
+<table>
 <colgroup>
 <col style="width: 25%" />
 <col style="width: 25%" />
@@ -285,10 +285,10 @@ Time in Grade</td>
 <col style="width: 25%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="4"><span id="6B2bi"><strong>Up To O-5</strong></span></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>Promotion</td>
 <td>Points<br />
 Needed</td>
@@ -296,31 +296,31 @@ Needed</td>
 Time in Grade</td>
 <td>Notes</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-1</td>
 <td>---</td>
 <td>---</td>
 <td>Automatic promotion upon completing OTS</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-1 to O-2</td>
 <td>60</td>
 <td>1 year</td>
 <td>TIG waived if holding a 3pt/month business position (<a href="#6B3a">see below</a>)</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-2 to O-3</td>
 <td>120</td>
 <td>1 year</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-3 to O-4</td>
 <td>240</td>
 <td>1 year</td>
 <td></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-4 to O-5</td>
 <td>480</td>
 <td>1 year</td>
@@ -329,7 +329,7 @@ Time in Grade</td>
 </tbody>
 </table>
 <br />
-&#10;<table data-border="0" data-cellpadding="5">
+&#10;<table>
 <colgroup>
 <col style="width: 25%" />
 <col style="width: 25%" />
@@ -337,10 +337,10 @@ Time in Grade</td>
 <col style="width: 25%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="4"><span id="6B2bii"><strong>To O-6</strong></span></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>Promotion</td>
 <td>Points<br />
 Needed</td>
@@ -348,7 +348,7 @@ Needed</td>
 Time in Grade</td>
 <td>Notes</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-5 to O-6</td>
 <td>960</td>
 <td>1 year</td>
@@ -358,20 +358,20 @@ Time in Grade</td>
 </table>
 Becoming an O-6 does not require someone to be a chapter CO. STARFLEET has created a path to O-6 that allows for a recommendation to be made to our Regional Coordinator. Several of the crew have attained O-6 through this method, so it's definitely very possible to advance this far.<br />
 <br />
-&#10;<table data-border="0" data-cellpadding="5">
+&#10;<table>
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="2"><span id="6B2biii"><strong>O-7 &amp; Beyond</strong></span></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>Promotion</td>
 <td>Notes</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-6 to O-7<br />
 O-7 to O-8<br />
 O-8 to O-9<br />
@@ -380,7 +380,7 @@ O-10 to O-11<br />
 </td>
 <td>Granted by STARFLEET via recommendation</td>
 </tr>
-<tr data-align="center">
+<tr>
 <td>O-12<br />
 </td>
 <td>Reserved for the CS (Commander, STARFLEET)</td>
@@ -398,16 +398,16 @@ Most promotion points are earned by doing something (</span><a href="#6B3b">Even
 <br />
 This list covers most ways to earn points, but do contact the CO with suggestions for other things to add.<br />
 <br />
-&#10;<table data-border="0" data-cellpadding="5">
+&#10;<table>
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="2"><span id="6B3a"><strong>6.B.3.a Monthly Points</strong></span></td>
 </tr>
-<tr data-aligh="center">
+<tr>
 <td>Monthly Points</td>
 <td>Details</td>
 </tr>
@@ -445,18 +445,18 @@ This list covers most ways to earn points, but do contact the CO with suggestion
 </tr>
 </tbody>
 </table>
-<table data-border="0" data-cellpadding="5">
+<table>
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
 <tbody>
-<tr data-align="center">
+<tr>
 <td colspan="2"><strong>6.B.3.b Event Points</strong></td>
 <td></td>
 </tr>
-<tr data-aligh="center">
+<tr>
 <td>Event Points</td>
 <td>Details</td>
 <td style="text-align: left;">Notes</td>

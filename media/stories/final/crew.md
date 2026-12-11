@@ -23,13 +23,13 @@ n=2\>
 <tr>
 <td width="15"> </td>
 <td><br />
-&#10;<table data-cellpadding="1">
+&#10;<table>
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
 <tbody>
-<tr data-valign="top">
+<tr>
 <td width="200"><strong>Table of Contents</strong>
 <ul>
 <li><a href="/media/stories/final/">Introduction</a></li>
@@ -56,7 +56,7 @@ n=2\>
 </ul></td>
 <td>All crewmember names come directly from the original series, animated series and the movies, including casualties. Original and animated names came from the <em>Star Trek Concordance</em> by Bjo Trimble. Names of crewpersons from the movies are few. This is due to the fact that people aren't addressed by their names and in scripts, they are usually listed by their position: helmsman, navigator, chief or just crewperson. I watched all the movies several times then checked the scripts to be sure. I tracked the number of appearances, sex and race of all crewpersons and noted the typical 60's television casting of white males (but not shown in the table below). That changed somewhat with time and there seemed to be more of a variety including aliens and females. This seemed to be more in line with 'Federation standards' as we have come to know them.<br />
 <br />
-&#10;<table data-align="center" data-cellpadding="3" data-rules="rows">
+&#10;<table>
 <tbody>
 <tr>
 <td>Rank</td>
@@ -65,7 +65,7 @@ n=2\>
 <td>Appearances</td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Original and Animated Series</em></td>
+<td colspan="4"><em>Original and Animated Series</em></td>
 </tr>
 <tr>
 <td>Lt.</td>
@@ -668,7 +668,7 @@ n=2\>
 <td>1</td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Star Trek: The Motion Picture</em></td>
+<td colspan="4"><em>Star Trek: The Motion Picture</em></td>
 </tr>
 <tr>
 <td></td>
@@ -707,7 +707,7 @@ n=2\>
 <td></td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Star Trek II: The Wrath of Khan</em></td>
+<td colspan="4"><em>Star Trek II: The Wrath of Khan</em></td>
 </tr>
 <tr>
 <td></td>
@@ -722,7 +722,7 @@ n=2\>
 <td>3</td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Star Trek III: The Search for Spock</em></td>
+<td colspan="4"><em>Star Trek III: The Search for Spock</em></td>
 </tr>
 <tr>
 <td>Trainee</td>
@@ -731,7 +731,7 @@ n=2\>
 <td>1</td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Star Trek IV: The Voyage Home</em></td>
+<td colspan="4"><em>Star Trek IV: The Voyage Home</em></td>
 </tr>
 <tr>
 <td></td>
@@ -740,7 +740,7 @@ n=2\>
 <td></td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Star Trek V: The Final Frontier</em></td>
+<td colspan="4"><em>Star Trek V: The Final Frontier</em></td>
 </tr>
 <tr>
 <td></td>
@@ -749,7 +749,7 @@ n=2\>
 <td></td>
 </tr>
 <tr>
-<td colspan="4" data-bgcolor="#606060"><em>Star Trek VI: The Undiscovered Country</em></td>
+<td colspan="4"><em>Star Trek VI: The Undiscovered Country</em></td>
 </tr>
 <tr>
 <td></td>

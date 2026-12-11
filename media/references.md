@@ -5,8 +5,3 @@ permalink: '/media/references/'
 ---
 
 - [Klingon Language teaching notes](/media/klingon/)
-
-\
-\
-\
-\

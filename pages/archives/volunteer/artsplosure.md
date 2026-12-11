@@ -13,25 +13,25 @@ We on the *Kitty Hawk* love to support the arts, and our crewmates prove it by v
 
 ## 2018
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-medium">
-<a href="/images/2018-artsplosure_01.jpg"><img src="/images/2018-artsplosure_01.jpg" class="wp-image-373" /></a>
+<figure>
+<figure>
+<a href="/images/2018-artsplosure_01.jpg"><img src="/images/2018-artsplosure_01.jpg" /></a>
 </figure>
-<figure class="wp-block-image size-medium">
-<a href="/images/2018-artsplosure_02.jpg"><img src="/images/2018-artsplosure_02.jpg" class="wp-image-374" /></a>
+<figure>
+<a href="/images/2018-artsplosure_02.jpg"><img src="/images/2018-artsplosure_02.jpg" /></a>
 </figure>
 </figure>
 
 ## 2019
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-medium">
-<a href="/images/2019-artsplosure_01.jpg"><img src="/images/2019-artsplosure_01.jpg" class="wp-image-375" /></a>
+<figure>
+<figure>
+<a href="/images/2019-artsplosure_01.jpg"><img src="/images/2019-artsplosure_01.jpg" /></a>
 </figure>
-<figure class="wp-block-image size-medium">
-<a href="/images/2019-artsplosure_02.jpg"><img src="/images/2019-artsplosure_02.jpg" class="wp-image-376" /></a>
+<figure>
+<a href="/images/2019-artsplosure_02.jpg"><img src="/images/2019-artsplosure_02.jpg" /></a>
 </figure>
-<figure class="wp-block-image size-medium">
-<a href="/images/2019-artsplosure_04.jpg"><img src="/images/2019-artsplosure_04.jpg" class="wp-image-377" /></a>
+<figure>
+<a href="/images/2019-artsplosure_04.jpg"><img src="/images/2019-artsplosure_04.jpg" /></a>
 </figure>
 </figure>

@@ -55,7 +55,7 @@ The most important way to earn promotion points is by serving our community.
 
 By itself, the *Kitty Hawk* doesn't have the authority to promote anyone beyond the rank of O-5. High-ranking Officers are invested with their rank by increasingly higher levels of STARFLEET.
 
-- O-6 Captain/Colonel: The Regional Coordinator (RC), who oversees all the STARFLEET chapter in a large region, promotes to this rank. The *Kitty Hawk* is part of [Region 1, the First Fleet](https://r1.sfi.org/). Our RC is currently [Vice Admiral Mike Wilson](https://r1.sfi.org/elementor-5520/). The Commanding Officer of a chapter is automatically promoted to O-6.
+- O-6 Captain/Colonel: The Regional Coordinator (RC), who oversees all the STARFLEET chapter in a large region, promotes to this rank. The *Kitty Hawk* is part of [Region 1, the First Fleet](https://sfi.org/regions-of-starfleet/). Our RC is currently Vice Admiral Mike Wilson. The Commanding Officer of a chapter is automatically promoted to O-6.
 - O-7 Fleet Captain/Brigadier: STARFLEET's Executive Committee—an eight-member board responsible for the entire organization—oversee promotions at this level and above.
 - O-12 Fleet Admiral: It is impossible to be promoted directly to this rank. The only way to attain it is to be elected Commander, STARFLEET.
 
@@ -63,8 +63,8 @@ By itself, the *Kitty Hawk* doesn't have the authority to promote anyone beyond 
 
 # Enlisted ranks
 
-<figure class="wp-block-table is-style-stripes">
-<table class="has-fixed-layout">
+<figure>
+<table>
 <tbody>
 <tr>
 <td>Rank</td>
@@ -143,8 +143,8 @@ By itself, the *Kitty Hawk* doesn't have the authority to promote anyone beyond 
 
 # Officer ranks
 
-<figure class="wp-block-table is-style-stripes">
-<table class="has-fixed-layout">
+<figure>
+<table>
 <tbody>
 <tr>
 <td>Rank</td>

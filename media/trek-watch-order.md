@@ -14,22 +14,18 @@ permalink: '/media/trek-watch-order/'
 
 n=2\>
 
- 
-
 Over the last couple of years, this question has been asked several times --\
-\
 
-<div data-align="center">
+<div>
 
 In What Order Should I Watch *Trek*?
 
 </div>
 
-\
 The general recommendation has been to watch in (mainly) the order in which it was produced / broadcast / released. It can also be watched in the Trekverse chronological order -- but this gets tricky because new pre-*TOS* shows are being released.\
-\
+
 The second pair of lists gives both options, with the third list block showing how to "properly" watch the last two *TOS* movies; the last part of *TNG* (plus most of the movies); all of *DS9*; and most of *VOY*. Not shown is the reboot series of movies, which would best be seen before *PIC* Season 1.\
-\
+
 
 <table>
 <colgroup>
@@ -38,7 +34,7 @@ The second pair of lists gives both options, with the third list block showing h
 <col style="width: 33%" />
 </colgroup>
 <tbody>
-<tr data-valign="top">
+<tr>
 <td>Series Abbreviations<br />
 (in alphabetical order)
 <ul>
@@ -60,7 +56,7 @@ The second pair of lists gives both options, with the third list block showing h
 <td width="15"></td>
 <td>With all this material, just how many hours <em>is</em> this?<br />
 (Shown in order of series primieres.)
-<table data-border="0">
+<table>
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
@@ -181,7 +177,7 @@ Total (Hr)</th>
 <col style="width: 50%" />
 </colgroup>
 <tbody>
-<tr data-valign="top">
+<tr>
 <td>By Broadcast/Release Date
 <ol>
 <li>TOS Pilot 1 - The Cage</li>
@@ -648,8 +644,3 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S7-E24 - The Dogs of War
 - VOY-S5-E26 - Equinox, Part I
 - DS9-S7-E25+26 - What You Leave Behind (2 parts)
-
-\
-\
-\
-\

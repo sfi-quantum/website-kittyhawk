@@ -9,8 +9,8 @@ Welcome aboard the USS Kitty Hawk! We are thrilled to have you join our crew as 
 
 You can read the current draft of our handbook here.
 
-<div class="wp-block-file">
+<div>
 
-<a href="/files/kitty-hawk-handbook_2024-10.pdf" id="wp-block-file--media-be4b3cc1-e407-45f5-9c6d-ad24e89f85b6" target="_blank" rel="noreferrer noopener">kitty-hawk-handbook_2024-10</a><a href="/files/kitty-hawk-handbook_2024-10.pdf" class="wp-block-file__button wp-element-button" download="" aria-describedby="wp-block-file--media-be4b3cc1-e407-45f5-9c6d-ad24e89f85b6">Download</a>
+<a href="/files/kitty-hawk-handbook_2024-10.pdf" target="_blank" rel="noreferrer noopener">kitty-hawk-handbook_2024-10</a><a href="/files/kitty-hawk-handbook_2024-10.pdf" download="">Download handbook (PDF)</a>
 
 </div>

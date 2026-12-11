@@ -13,13 +13,13 @@ Written by COL Kelly McDermott
 
 ## Stardate Entry: 100086.9​​
 
-<div class="wp-block-media-text is-stacked-on-mobile">
+<div>
 
-<figure class="wp-block-media-text__media">
-<img src="/images/transporter-0.jpg" class="wp-image-221 size-full" alt="The transporter in Star Trek: Voyager." />
+<figure>
+<img src="/images/transporter-0.jpg" alt="The transporter in Star Trek: Voyager." />
 </figure>
 
-<div class="wp-block-media-text__content">
+<div>
 
 We decided to do a modified version of the transporter from Voyager. We are using a reference picture (left) to design our transporter. Oversize will be approximately 8 ft (w) x 4 ft (d) x 8 ft (h). Construction will be wood, epoxy and LED lighting.
 
@@ -27,16 +27,16 @@ We decided to do a modified version of the transporter from Voyager. We are usin
 
 </div>
 
-<div class="wp-block-media-text has-media-on-the-right is-stacked-on-mobile">
+<div>
 
-<div class="wp-block-media-text__content">
+<div>
 
 It will be able to accommodate people (species) up to about 7 ft tall. (Right: the rear of the transporter.)
 
 </div>
 
-<figure class="wp-block-media-text__media">
-<img src="/images/transporter-1.jpg" class="wp-image-222 size-full" />
+<figure>
+<img src="/images/transporter-1.jpg" />
 </figure>
 
 </div>
@@ -45,24 +45,24 @@ It will be able to accommodate people (species) up to about 7 ft tall. (Right: t
 
 We have completed the basic Contruction of the rear panels and base of the transporter. We are now in the process of prepping them (sanding and painting with primer). All panels have been individually prepared and sanded and will be primed.
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-2.jpg" class="wp-image-223" />
+<figure>
+<figure>
+<img src="/images/transporter-2.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-3.jpg" class="wp-image-224" />
+<figure>
+<img src="/images/transporter-3.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-4.jpg" class="wp-image-225" />
+<figure>
+<img src="/images/transporter-4.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-6.jpg" class="wp-image-227" />
+<figure>
+<img src="/images/transporter-6.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-5.jpg" class="wp-image-226" />
+<figure>
+<img src="/images/transporter-5.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-7.jpg" class="wp-image-228" />
+<figure>
+<img src="/images/transporter-7.jpg" />
 </figure>
 </figure>
 
@@ -72,18 +72,18 @@ We have completed the basic Contruction of the rear panels and base of the trans
 
 The initial base/floor has been built and will stand 6.25in tall. The floor has been reinforced so it will not have any issues with weight distribution. Two pads will be painted in pure white with the black and white designs on the outside. Once all sanding, priming and painting has been complete this base/floor will receive a 1/4-inch bar top epoxy (giving it a glass look) so that convention goes may stand in transporter without causing damage.
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-8.jpg" class="wp-image-229" />
+<figure>
+<figure>
+<img src="/images/transporter-8.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-9.png" class="wp-image-230" />
+<figure>
+<img src="/images/transporter-9.png" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-10.jpg" class="wp-image-231" />
+<figure>
+<img src="/images/transporter-10.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-11.jpg" class="wp-image-232" />
+<figure>
+<img src="/images/transporter-11.jpg" />
 </figure>
 </figure>
 
@@ -93,15 +93,15 @@ The side and roof will be built of plywood.  There will be lights on the top th
 
 We have just done a dry run of putting the transporter together. It is looking pretty good. We are connecting all the pieces together using T-nuts and bolts.
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-12.jpg" class="wp-image-233" />
+<figure>
+<figure>
+<img src="/images/transporter-12.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-13.jpg" class="wp-image-234" />
+<figure>
+<img src="/images/transporter-13.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-14.jpg" class="wp-image-235" />
+<figure>
+<img src="/images/transporter-14.jpg" />
 </figure>
 </figure>
 
@@ -111,18 +111,18 @@ The back has been primed and are ready for the first coats of black paint.  Flo
 
 Transporter Rear Panels have now been completed except for the LED lighting. Lighting will be completed within the next week or so. Side Panels and Base will be completed by July 14, 2023 (Stardate 100534.2). We will then do a final build to verify that we have not missed anything.
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-15.jpg" class="wp-image-236" />
+<figure>
+<figure>
+<img src="/images/transporter-15.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-16.jpg" class="wp-image-237" />
+<figure>
+<img src="/images/transporter-16.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-17.jpg" class="wp-image-238" />
+<figure>
+<img src="/images/transporter-17.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-18.jpg" class="wp-image-239" />
+<figure>
+<img src="/images/transporter-18.jpg" />
 </figure>
 </figure>
 
@@ -134,21 +134,21 @@ Transporter Rear Panels have now been completed except for the LED lighting. Lig
 
 Today members of the 105th MSG and the USS Kitty Hawk put together the 2 man Transporter for it first run. Build out of the transporter and setup take about 1 hour and 15 minutes with a team of 5 or 6 putting it together. Everything lined up and it end product look good. Lights are working and we added some basic sound effects. The transporter will be delivered to Raleigh's GalaxyCon on Stardate 100565.3 (July 26, 2023).
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-19.jpg" class="wp-image-240" />
+<figure>
+<figure>
+<img src="/images/transporter-19.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-20.jpg" class="wp-image-241" />
+<figure>
+<img src="/images/transporter-20.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-21.jpg" class="wp-image-242" />
+<figure>
+<img src="/images/transporter-21.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-22.jpg" class="wp-image-243" />
+<figure>
+<img src="/images/transporter-22.jpg" />
 </figure>
-<figure class="wp-block-image size-large">
-<img src="/images/transporter-23.jpg" class="wp-image-244" />
+<figure>
+<img src="/images/transporter-23.jpg" />
 </figure>
 </figure>
 

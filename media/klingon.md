@@ -10,14 +10,7 @@ The *U.S.S. Kitty Hawk* has a Klingon language teacher in our crew and holds Kli
 - <a href="/files/Klingon%20Pronunciation.pdf" target="_new">Klingon Pronunciation Guide</a>
 - <a href="/files/Cosmos%20Class%20Notes.pdf" target="_new">Cosmos Class Notes</a>
 
-\
-\
 He's also making a couple of related font packs available.
 
 - <a href="/files/Star%20Trek.zip" target="_new"><em>Star Trek</em> fonts</a>
 - <a href="/files/Tolkien.zip" target="_new">Tolkien fonts</a>
-
-\
-\
-\
-\
