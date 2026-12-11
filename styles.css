@@ -90,7 +90,7 @@ h2 { font-size: 1.3rem; color: var(--accent); }
 
 a { color: var(--link); }
 
-img { max-width: 100%; height: auto; }
+img, video { max-width: 100%; height: auto; }
 
 blockquote {
   border-left: 3px solid var(--accent);
