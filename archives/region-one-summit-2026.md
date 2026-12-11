@@ -53,7 +53,7 @@ Happy hour every night of stay with 2 free Drinks
 
 Free full breakfast each morning
 
-Reduced parking costs \$10 a day
+Reduced parking costs $10 a day
 
 Free Shuttle service to and from RDU International Airport
 

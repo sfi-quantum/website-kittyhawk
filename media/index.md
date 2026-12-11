@@ -10,14 +10,12 @@ A unique item is now in the Archives -- [What Order Should I Watch *Trek*?](/med
 
 Ever wanted to know the basics of speaking Klingon? Our Klingon Language instructor has posted [his teaching notes](/media/klingon/), which he uses to teach at conventions.
 
-
 - [Newsletter Archives](/archives/the-wright-stuff/)
-  
-- [Audio (Podcast) Archives](/media/audio/)
-  
-- [Stories](/media/stories/)
-  
-- [Reference](/media/references/)
-  
-- Image Archives of our [Charity Activites] and [Other Fun]
 
+- [Audio (Podcast) Archives](/media/audio/)
+
+- [Stories](/media/stories/)
+
+- [Reference](/media/references/)
+
+- Image Archives of our [Charity Activites] and [Other Fun]

@@ -7,7 +7,7 @@ permalink: "/props/guardian-of-forever/"
 
 Written by: COL Kelly McDermott
 
-​Here is my build out for the “Guardian of Forever”. It came out to 4′ wide by about 3′ tall. For the base, I used a 21″ x 12″ x 1″ piece of pine.\
+Here is my build out for the “Guardian of Forever”. It came out to 4′ wide by about 3′ tall. For the base, I used a 21″ x 12″ x 1″ piece of pine.
 I centered the bottom of the “Guardian of Forever” on the pine base.
 
 # Materials Used

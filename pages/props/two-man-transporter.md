@@ -11,7 +11,7 @@ Written by COL Kelly McDermott
 
 # The Build Process
 
-## Stardate Entry: 100086.9​​
+## Stardate Entry: 100086.9
 
 <div>
 
@@ -41,7 +41,7 @@ It will be able to accommodate people (species) up to about 7 ft tall. (Right: t
 
 </div>
 
-## Stardate Entry: 100286.9​
+## Stardate Entry: 100286.9
 
 We have completed the basic Contruction of the rear panels and base of the transporter. We are now in the process of prepping them (sanding and painting with primer). All panels have been individually prepared and sanded and will be primed.
 
@@ -66,9 +66,9 @@ We have completed the basic Contruction of the rear panels and base of the trans
 </figure>
 </figure>
 
-## Stardate Entry: 100325.2​​
+## Stardate Entry: 100325.2
 
-​Each will then be painted a flat black after priming is finished. The opening will be filled with a translucent blue epoxy and will have LED lights behind them. After this has been completed each panel will receive a 1/8-inch clear bar top epoxy resin over them, giving them a glass-like look.
+Each will then be painted a flat black after priming is finished. The opening will be filled with a translucent blue epoxy and will have LED lights behind them. After this has been completed each panel will receive a 1/8-inch clear bar top epoxy resin over them, giving them a glass-like look.
 
 The initial base/floor has been built and will stand 6.25in tall. The floor has been reinforced so it will not have any issues with weight distribution. Two pads will be painted in pure white with the black and white designs on the outside. Once all sanding, priming and painting has been complete this base/floor will receive a 1/4-inch bar top epoxy (giving it a glass look) so that convention goes may stand in transporter without causing damage.
 
@@ -89,7 +89,7 @@ The initial base/floor has been built and will stand 6.25in tall. The floor has 
 
 The side and roof will be built of plywood.  There will be lights on the top that will glow when the transporter is activated.  These will be painted black and coated with polyurethane for shine and protection. 
 
-## Stardate Entry: 100369.1​​
+## Stardate Entry: 100369.1
 
 We have just done a dry run of putting the transporter together. It is looking pretty good. We are connecting all the pieces together using T-nuts and bolts.
 
@@ -105,7 +105,7 @@ We have just done a dry run of putting the transporter together. It is looking p
 </figure>
 </figure>
 
-## Stardate Entry: 100481.4​
+## Stardate Entry: 100481.4
 
 The back has been primed and are ready for the first coats of black paint.  Floor, sides and roofs are being sanded and prepped for primer.  Once back has been painted we will start pouring a Translucent blue resin.  sides will be painted black on both sides and will add policy urethane to the sides for protection.  Outside of sides and the back will be covered in a blackout drape so we can have easy access to LED lights and bolting system.
 
@@ -181,7 +181,7 @@ Today members of the 105th MSG and the USS Kitty Hawk put together the 2 man Tra
 
 ## Top
 
-- ​4' x 8' particle board connected to 1" x 4" frame.
+- 4' x 8' particle board connected to 1" x 4" frame.
 - Black paint (3 coats).
 - 3 coats of high gloss polyurethane.
 - 2 x 15" lights for transport effect.

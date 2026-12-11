@@ -4,13 +4,6 @@ slug: 'treksites'
 permalink: '/media/treksites/'
 ---
 
-
-|     |     |     |     |     |                              |
-|-----|-----|-----|-----|-----|------------------------------|
-|     |     |     |     |     |  |
-
-n=2\>
-
 <table class="cols-2"><colgroup>
 <col />
 <col />

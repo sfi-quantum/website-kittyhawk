@@ -4,7 +4,7 @@ slug: 'stories'
 permalink: '/media/stories/'
 ---
 
-The collection below features the stories that are published only on-line. We've also published [a variety of stories in our newsletters] through the years.\
+The collection below features the stories that are published only on-line. We've also published [a variety of stories in our newsletters] through the years.
 
 - [Friends and Enemies](/media/stories/friends/)
 - [A Hero's Death](/media/stories/heros/)

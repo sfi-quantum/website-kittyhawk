@@ -4,16 +4,6 @@ slug: 'notes'
 permalink: '/media/stories/of/notes/'
 ---
 
-
-
-
-
-|     |     |     |     |     |                                    |
-|-----|-----|-----|-----|-----|------------------------------------|
-|     |     |     |     |     |  |
-
-n=2\>
-
 <table class="cols-2"><colgroup>
 <col />
 <col />

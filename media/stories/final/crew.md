@@ -4,16 +4,6 @@ slug: 'crew'
 permalink: '/media/stories/final/crew/'
 ---
 
-
-
-
-
-|     |     |     |     |     |                                    |
-|-----|-----|-----|-----|-----|------------------------------------|
-|     |     |     |     |     |  |
-
-n=2\>
-
 <table class="cols-2"><colgroup>
 <col />
 <col />

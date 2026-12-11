@@ -4,16 +4,6 @@ slug: 'rank-and-promotion'
 permalink: '/handbook/legacy/rank-and-promotion/'
 ---
 
-
-
-
-
-|     |     |     |     |     |                              |
-|-----|-----|-----|-----|-----|------------------------------|
-|     |     |     |     |     |  |
-
-n=2\>
-
 <table class="cols-2"><colgroup>
 <col />
 <col />

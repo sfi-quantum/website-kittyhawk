@@ -4,8 +4,8 @@ slug: 'notes'
 permalink: '/media/stories/final/notes/'
 ---
 
-Before you send any questions or complaints about the story, read this first!\
-\
+Before you send any questions or complaints about the story, read this first!
+
 Now that you've read the story, I wish to explain a few items, my thought processes and the sources that I used. First, the sources: *The Star Trek Encyclopedia* by Michael and Denise Okuda, 2016 (STE); *Star Trek Chronology: The History of the Future* by Michael and Denise Okuda, 1996 (STH); *Star Trek Concordance* by Bjo Trimble, 1976 (STC); *Star Trek Blueprints* by Franz Joseph Designs, 1974 (STB); *Star Trek Starfleet Technical Manual* by Franz Joseph, 1975 (STM); the Premiere Movie Script Library Collector's Editions; and the novelization of *ST III*.
 
 1.  I based Saavik's emotions, relationships and other non-Vulcan behaviors on the fact that she was not a full-blooded Vulcan. In STE, it is stated that she was half Vulcan and half Romulan. This explains her show of emotions in *Wrath of Khan*. The bonding mentioned was shown in *Search for Spock*. As a side note, the early drafts of *Voyage Home* had Saavik pregnant with Spock's child. I chose not to use that, as it complicates things considerably.
@@ -60,11 +60,3 @@ Now that you've read the story, I wish to explain a few items, my thought proces
     - At the end of *ST VI*, Kirk says it's the final cruise of the *Enterprise* under his command and the ship will have another crew. However, command had previously ordered them to return to space dock for decommissioning. According to some, Kirk's tagline was intended as a reference to the *Next Generation* crew, but that doesn't make sense as he says he's turning over this ship, the 1701-A not the 1701-D. Because of all this, I've done a creative compromise. *Enterprise* gets decommissioned after another crew takes over for one last five-year mission. (By the way, a reporter in *Generations* states that *Enterprise* B is the first *Enterprise* without Kirk in command in thirty years. However, we know that can't be right as Spock was in command when the *Enterprise* was being used as a cadet training ship. Now you know why I'm ignoring anything after
       ST VI
       !)
-
-\
-\
-
-\
-\
-\
-\

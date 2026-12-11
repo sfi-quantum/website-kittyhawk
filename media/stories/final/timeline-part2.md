@@ -4,19 +4,7 @@ slug: 'timeline-part2'
 permalink: '/media/stories/final/timeline-part2/'
 ---
 
-
-
-
-
-|     |     |     |     |     |                                    |
-|-----|-----|-----|-----|-----|------------------------------------|
-|     |     |     |     |     |  |
-
-n=2\>
-
  
-
-\
 
 **Table of Contents**
 

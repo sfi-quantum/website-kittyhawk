@@ -45,9 +45,9 @@ If you've seen enough to know you want to join the *Kitty Hawk* crew, we'd love 
 
 <div>
 
-Serving our community is the most important way we express the spirit of *Star Trek*. From protecting the planet we call home, to manning the comms at the UNC-TV Telethon, to promoting healthy living and raising funds for soldiers with PTSD, <a href="/community-service/">our crew strives</a> to embody the ideals of the fandom we love.\
+Serving our community is the most important way we express the spirit of *Star Trek*. From protecting the planet we call home, to manning the comms at the UNC-TV Telethon, to promoting healthy living and raising funds for soldiers with PTSD, <a href="/community-service/">our crew strives</a> to embody the ideals of the fandom we love.
 
-At left: Our tenth anniversary of volunteering at UNC-TV's annual fund drive, in 2001.\
+At left: Our tenth anniversary of volunteering at UNC-TV's annual fund drive, in 2001.
 
 </div>
 

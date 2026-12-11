@@ -26,7 +26,7 @@ If you’re ready to boldly go with us on our mission of service and fun, joinin
 
 </div>
 
-Every *Kitty Hawk* event is open to you even if you don’t join STARFLEET, but there are some perks. Take the [STARFLEET Fandom Academy](https://es.sfi.org/), for example—you could earn a Counselor certification, a doctorate in Space Science or Xenostudies, and so much more. You also gain access to community spaces like Discord, and join the ranks of the greatest fan organization in the world—all for just \$10 per year.
+Every *Kitty Hawk* event is open to you even if you don’t join STARFLEET, but there are some perks. Take the [STARFLEET Fandom Academy](https://es.sfi.org/), for example—you could earn a Counselor certification, a doctorate in Space Science or Xenostudies, and so much more. You also gain access to community spaces like Discord, and join the ranks of the greatest fan organization in the world—all for just $10 per year.
 
 <div>
 

@@ -4,17 +4,7 @@ slug: 'trek-watch-order'
 permalink: '/media/trek-watch-order/'
 ---
 
-
-
-
-
-|     |     |     |     |     |                              |
-|-----|-----|-----|-----|-----|------------------------------|
-|     |     |     |     |     |  |
-
-n=2\>
-
-Over the last couple of years, this question has been asked several times --\
+Over the last couple of years, this question has been asked several times --
 
 <div>
 
@@ -22,10 +12,9 @@ In What Order Should I Watch *Trek*?
 
 </div>
 
-The general recommendation has been to watch in (mainly) the order in which it was produced / broadcast / released. It can also be watched in the Trekverse chronological order -- but this gets tricky because new pre-*TOS* shows are being released.\
+The general recommendation has been to watch in (mainly) the order in which it was produced / broadcast / released. It can also be watched in the Trekverse chronological order -- but this gets tricky because new pre-*TOS* shows are being released.
 
-The second pair of lists gives both options, with the third list block showing how to "properly" watch the last two *TOS* movies; the last part of *TNG* (plus most of the movies); all of *DS9*; and most of *VOY*. Not shown is the reboot series of movies, which would best be seen before *PIC* Season 1.\
-
+The second pair of lists gives both options, with the third list block showing how to "properly" watch the last two *TOS* movies; the last part of *TNG* (plus most of the movies); all of *DS9*; and most of *VOY*. Not shown is the reboot series of movies, which would best be seen before *PIC* Season 1.
 
 <table class="cols-3"><colgroup>
 <col />
@@ -166,9 +155,6 @@ Total (Hr)</th>
 </tbody>
 </table>
 
-\
-\
-
 <table class="cols-2"><colgroup>
 <col />
 <col />
@@ -263,8 +249,6 @@ Total (Hr)</th>
 </tbody>
 </table>
 
-\
-\
 Overlapping Order for TOS Movies/TNG/DS9/VOY
 
 - TNG-S5-E1 - Redemption, Part II
@@ -275,7 +259,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - TNG-S5-E6 - The Game
 - TNG-S5-E7+8 - Unification (2 parts)
 - TNG-S5-E9 - A Matter of Time
-- *Star Trek VI: The Undiscovered Country*\
+- *Star Trek VI: The Undiscovered Country*
   (in Release Chronology)
 - TNG-S5-E10 - New Ground
 - TNG-S5-E11 - Hero Worship
@@ -336,7 +320,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S1-E19 - Duet
 - TNG-S6-E25 - Timescape
 - DS9-S1-E20 - In the Hands of the Prophets
-- TNG-S6-E26 - Descent, Part I\
+- TNG-S6-E26 - Descent, Part I
    
 - TNG-S7-E1 - Descent, Part II
 - DS9-S2-E1 - The Homecoming
@@ -386,7 +370,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S2-E24 - The Collaborator
 - TNG-S7-E25+26 - All Good Things... (2 parts)
 - DS9-S2-E25 - Tribunal
-- DS9-S2-E26 - The Jem'Hadar\
+- DS9-S2-E26 - The Jem'Hadar
    
 - DS9-S3-E1+2 - The Search (2 parts)
 - DS9-S3-E3 - The House of Quark
@@ -397,7 +381,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S3-E8 - Meridian
 - DS9-S3-E9 - Defiant
 - DS9-S3-E10 - Fascination
-- *Star Trek: Generations*\
+- *Star Trek: Generations*
   (in Release Chronology)
 - DS9-S3-E11+12 - Past Tense (2 parts)
 - VOY-S1-E1+2 - Caretaker (2 parts)
@@ -428,7 +412,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S3-E24 - Shakaar
 - VOY-S1-E16 - Learning Curve
 - DS9-S3-E25 - Facets
-- DS9-S3-E26 - The Adversary\
+- DS9-S3-E26 - The Adversary
    
 - VOY-S2-E1 - The 37's
 - VOY-S2-E2 - Initiations
@@ -483,7 +467,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S4-E24 - The Quickening
 - VOY-S2-E26 - Basics, Part I
 - DS9-S4-E25 - Body Parts
-- DS9-S4-E26 - Broken Link\
+- DS9-S4-E26 - Broken Link
    
 - VOY-S3-E1 - Basics, Part II
 - VOY-S3-E2 - Flashback
@@ -503,7 +487,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - VOY-S3-E10 - Warlord
 - DS9-S5-E9 - The Ascent
 - VOY-S3-E11 - The Q and the Grey
-- *Star Trek: First Contact*\
+- *Star Trek: First Contact*
   (in Release Chronology)
 - VOY-S3-E12 - Macrocosm
 - DS9-S5-E10 - Rapture
@@ -536,7 +520,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S5-E24 - Empok Nor
 - VOY-S3-E26 - Scorpion, Part I
 - DS9-S5-E25 - In the Cards
-- DS9-S5-E26 - Call to Arms\
+- DS9-S5-E26 - Call to Arms
    
 - VOY-S4-E1 - Scorpion, Part II
 - VOY-S4-E2 - The Gift
@@ -587,7 +571,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S6-E24 - Time's Orphan
 - VOY-S4-E26 - Hope and Fear
 - DS9-S6-E25 - The Sound of Her Voice
-- DS9-S6-E26 - Tears of the Prophets\
+- DS9-S6-E26 - Tears of the Prophets
    
 - DS9-S7-E1 - Image in the Sand
 - DS9-S7-E2 - Shadows and Symbols
@@ -605,7 +589,7 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - VOY-S5-E6 - Timeless
 - DS9-S7-E9 - Covenant
 - VOY-S5-E7 - Infinite Regress
-- *Star Trek: Insurrection*\
+- *Star Trek: Insurrection*
   (in Release Chronology)
 - VOY-S5-E8 - Nothing Human
 - VOY-S5-E9 - Thirty Days
