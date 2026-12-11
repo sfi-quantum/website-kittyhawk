@@ -54,15 +54,14 @@ Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>conta
 **Full Length**
 
 
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
+<table class="cols-3"><colgroup>
+<col />
+<col />
+<col />
 </colgroup>
 <thead>
 <tr>
-<th colspan="3" style="text-align: center;"><strong>CAST<br />
+<th colspan="3" class="center"><strong>CAST<br />
 </strong>
 <hr /></th>
 </tr>
@@ -142,7 +141,7 @@ Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>conta
 <td colspan="3"> </td>
 </tr>
 <tr>
-<td colspan="3" style="text-align: center;"><strong>PRODUCTION<br />
+<td colspan="3" class="center"><strong>PRODUCTION<br />
 </strong>
 <hr /></td>
 </tr>

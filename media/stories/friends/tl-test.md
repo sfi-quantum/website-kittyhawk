@@ -12,21 +12,20 @@ permalink: '/media/stories/friends/tl-test/'
 |-----|-----|-----|-----|-----|------------------------------------|
 |     |     |     |     |     |  |
 
-<table width="100%" height="100%">
-<colgroup>
-<col style="width: 100%" />
+<table class="cols-1"><colgroup>
+<col />
 </colgroup>
 <tbody>
 <tr>
-<td style="text-align: center;"><br />
+<td class="center"><br />
 <br />
 </td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;"><table width="200" height="36">
+<td class="center"><table width="200" height="36">
 <tbody>
 <tr>
 <td><a href="https://www.facebook.com/USSKittyHawkSFStarTrek/" target="_new"></a></td>
@@ -43,85 +42,84 @@ permalink: '/media/stories/friends/tl-test/'
 </table></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="/"><em>Kitty Hawk</em> Home</a></strong></td>
+<td class="center" height="50"><strong><a href="/"><em>Kitty Hawk</em> Home</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="../../../meetings.html">Join Us!</a></strong></td>
+<td class="center" height="50"><strong><a href="../../../meetings.html">Join Us!</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="mailto:sfi.usskittyhawk@gmail.com" target="_new">Contact Us!</a></strong></td>
+<td class="center" height="50"><strong><a href="mailto:sfi.usskittyhawk@gmail.com" target="_new">Contact Us!</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="../../../media">Media Archive</a></strong></td>
+<td class="center" height="50"><strong><a href="../../../media">Media Archive</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="/archives/the-wright-stuff/">Newsletter Archive</a></strong></td>
+<td class="center" height="50"><strong><a href="/archives/the-wright-stuff/">Newsletter Archive</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="/media/stories/">Story Archive</a></strong></td>
+<td class="center" height="50"><strong><a href="/media/stories/">Story Archive</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="../../../charity">Charities</a></strong></td>
+<td class="center" height="50"><strong><a href="../../../charity">Charities</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="../../../fun">Other Fun</a></strong></td>
+<td class="center" height="50"><strong><a href="../../../fun">Other Fun</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50"><strong><a href="../../..//forsale">For Sale</a></strong></td>
+<td class="center" height="50"><strong><a href="../../..//forsale">For Sale</a></strong></td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50">StarFleet</td>
+<td class="center" height="50">StarFleet</td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="50">StarFleet Region 1</td>
+<td class="center" height="50">StarFleet Region 1</td>
 </tr>
 <tr>
-<td style="text-align: center;"> </td>
+<td class="center"> </td>
 </tr>
 <tr>
-<td style="text-align: center;" height="100%"><br />
+<td class="center" height="100%"><br />
 </td>
 </tr>
 </tbody>
 </table>
 
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -129,10 +127,9 @@ permalink: '/media/stories/friends/tl-test/'
 <td><strong>Story: <em>Final Mission</em></strong>
 <p><br />
 </p>
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>

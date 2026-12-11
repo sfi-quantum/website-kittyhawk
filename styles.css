@@ -105,6 +105,15 @@ figcaption { color: var(--muted); font-size: 0.92rem; text-align: center; margin
 table { border-collapse: collapse; margin: 1rem 0; }
 td, th { border: 1px solid var(--line); padding: 0.35rem 0.6rem; vertical-align: top; }
 
+/* Table presentation retired from WordPress inline styles: column
+   widths keyed by table class, cell alignment by cell class. */
+table.cols-1 > colgroup > col { width: 100%; }
+table.cols-2 > colgroup > col { width: 50%; }
+table.cols-3 > colgroup > col { width: 33%; }
+table.cols-4 > colgroup > col { width: 25%; }
+td.center, th.center { text-align: center; }
+td.right, th.right { text-align: right; }
+
 hr { border: none; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 
 ul.posts, ul.events { list-style: none; padding: 0; }

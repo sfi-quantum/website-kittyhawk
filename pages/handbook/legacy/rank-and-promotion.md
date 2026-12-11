@@ -14,18 +14,16 @@ permalink: '/handbook/legacy/rank-and-promotion/'
 
 n=2\>
 
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
 <td width="15"> </td>
-<td><table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<td><table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -46,11 +44,10 @@ All new members start in the enlisted track and earn Fleet ranks by default. Swi
 Do note that the only two positions on the <em>Kitty Hawk</em> that require OTS are the CO and XO, as mandated by STARFLEET.<br />
 <br />
 </span>
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
+<table class="cols-3"><colgroup>
+<col />
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -200,12 +197,11 @@ The Command Staff will track each crew member's promotion points.<br />
 Up to two-thirds of the points need for a promotion can come from Academy classes -- meaning that <em>at least one-third of points needed for any given promotion must be from service</em>.<br />
 <br />
 </span><span id="6B2a">6.B.2.a Enlisted Promotion Schedule</span>
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
+<table class="cols-4"><colgroup>
+<col />
+<col />
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -277,12 +273,11 @@ Time in Grade</td>
 </table>
 <br />
 <span id="6B2b">6.B.2.b Officer Promotion Schedules</span>
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
+<table class="cols-4"><colgroup>
+<col />
+<col />
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -329,12 +324,11 @@ Time in Grade</td>
 </tbody>
 </table>
 <br />
-&#10;<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
+&#10;<table class="cols-4"><colgroup>
+<col />
+<col />
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -358,10 +352,9 @@ Time in Grade</td>
 </table>
 Becoming an O-6 does not require someone to be a chapter CO. STARFLEET has created a path to O-6 that allows for a recommendation to be made to our Regional Coordinator. Several of the crew have attained O-6 through this method, so it's definitely very possible to advance this far.<br />
 <br />
-&#10;<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+&#10;<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -398,10 +391,9 @@ Most promotion points are earned by doing something (</span><a href="#6B3b">Even
 <br />
 This list covers most ways to earn points, but do contact the CO with suggestions for other things to add.<br />
 <br />
-&#10;<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+&#10;<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -412,7 +404,7 @@ This list covers most ways to earn points, but do contact the CO with suggestion
 <td>Details</td>
 </tr>
 <tr>
-<td style="text-align: center;">3</td>
+<td class="center">3</td>
 <td>Kitty Hawk - Business Function<br />
 - CO/XO/SO<br />
 - MSG/SOU OIC/DOIC<br />
@@ -420,36 +412,35 @@ This list covers most ways to earn points, but do contact the CO with suggestion
 - Newsletter production staff (multiple roles)</td>
 </tr>
 <tr>
-<td style="text-align: center;">2</td>
+<td class="center">2</td>
 <td>SFI - Region 1 service</td>
 </tr>
 <tr>
-<td style="text-align: center;">1</td>
+<td class="center">1</td>
 <td>SFI - Active Membership</td>
 </tr>
 <tr>
-<td style="text-align: center;">1</td>
+<td class="center">1</td>
 <td>SFI - Service</td>
 </tr>
 <tr>
-<td style="text-align: center;">2</td>
+<td class="center">2</td>
 <td>SFMC - Battalion service</td>
 </tr>
 <tr>
-<td style="text-align: center;">2</td>
+<td class="center">2</td>
 <td>SFMC - Brigade service</td>
 </tr>
 <tr>
-<td style="text-align: center;">1</td>
+<td class="center">1</td>
 <td>SFMC - Service</td>
 </tr>
 </tbody>
 </table>
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
+<table class="cols-3"><colgroup>
+<col />
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -459,66 +450,66 @@ This list covers most ways to earn points, but do contact the CO with suggestion
 <tr>
 <td>Event Points</td>
 <td>Details</td>
-<td style="text-align: left;">Notes</td>
+<td>Notes</td>
 </tr>
 <tr>
-<td style="text-align: center;">10/event</td>
+<td class="center">10/event</td>
 <td>Community Service - KH event</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">5/event</td>
+<td class="center">5/event</td>
 <td>Community Service - non-KH event</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">5/event</td>
+<td class="center">5/event</td>
 <td>CPR Certification</td>
 <td>New and Renewals</td>
 </tr>
 <tr>
-<td style="text-align: center;">2/event</td>
+<td class="center">2/event</td>
 <td>Kitty Hawk - Anniversary dinner - Attendance</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/mtg</td>
+<td class="center">1/mtg</td>
 <td>Kitty Hawk - Meeting/dinner - Prep</td>
 <td>Usually for an Anniversary Dinner</td>
 </tr>
 <tr>
-<td style="text-align: center;">1/mtg</td>
+<td class="center">1/mtg</td>
 <td>Kitty Hawk - Monthly meeting - Attendance</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">3/mtg</td>
+<td class="center">3/mtg</td>
 <td>Kitty Hawk - Monthly meeting - Hosting</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/event</td>
+<td class="center">1/event</td>
 <td>Kitty Hawk - Other event - Attendance</td>
 <td>MSG event, Game Night, etc.</td>
 </tr>
 <tr>
-<td style="text-align: center;">3/event</td>
+<td class="center">3/event</td>
 <td>Kitty Hawk - Appearance - Staffing</td>
 <td>Example: Movie theater recruiting, which typically coincides with when a <em>Trek</em> movie is showing</td>
 </tr>
 <tr>
-<td style="text-align: center;">10/event</td>
+<td class="center">10/event</td>
 <td>Kitty Hawk - Major event - Attendance</td>
 <td>Example: Us hosting Garrett or Jane<br />
 Doubled if responsible for guest's appearance</td>
 </tr>
 <tr>
-<td style="text-align: center;">10/event</td>
+<td class="center">10/event</td>
 <td>Kitty Hawk - Major event - Prep</td>
 <td>Example: Us hosting Garrett or Jane</td>
 </tr>
 <tr>
-<td style="text-align: center;">2,2,1,0<br />
+<td class="center">2,2,1,0<br />
 /issue</td>
 <td>Kitty Hawk - Newsletter - Content</td>
 <td>Per issue<br />
@@ -527,99 +518,99 @@ Doubled if responsible for guest's appearance</td>
 - Zero for fourth and beyond</td>
 </tr>
 <tr>
-<td style="text-align: center;">6/issue</td>
+<td class="center">6/issue</td>
 <td>Kitty Hawk - Newsletter - Production</td>
 <td>through 2021; replaced for 2022+ with monthly business function</td>
 </tr>
 <tr>
-<td style="text-align: center;">Variable</td>
+<td class="center">Variable</td>
 <td>Kitty Hawk - Website Content</td>
 <td>Points based on volume of content</td>
 </tr>
 <tr>
-<td style="text-align: center;">5/award<br />
+<td class="center">5/award<br />
 10/award</td>
 <td>Kitty Hawk - Commendation<br />
 Kitty Hawk - Special Commendation</td>
 <td>Only one awarded per person per "cause"</td>
 </tr>
 <tr>
-<td style="text-align: center;"></td>
+<td class="center"></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">2/conf</td>
+<td class="center">2/conf</td>
 <td>SFI - Regional summit - Attendance</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/activity</td>
+<td class="center">1/activity</td>
 <td>SFI - Regional summit - Meeting</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/course</td>
+<td class="center">1/course</td>
 <td>SFI - Academy Course Completion</td>
 <td>Except OTS; <strong>Up to 2/3 of points needed for a given promotion</strong></td>
 </tr>
 <tr>
-<td style="text-align: center;">2/conf</td>
+<td class="center">2/conf</td>
 <td>SFI - International Conference - attendance</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/activity</td>
+<td class="center">1/activity</td>
 <td>SFI - International Conerence - additional activity</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/meeting</td>
+<td class="center">1/meeting</td>
 <td>SFMC - 1st brigade meeting</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">2/muster</td>
+<td class="center">2/muster</td>
 <td>SFMC - Corps/brigade muster - attendance</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">1/activity</td>
+<td class="center">1/activity</td>
 <td>SFMC - Corps/brigade muster - additional activity</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">3/con</td>
+<td class="center">3/con</td>
 <td>Convention - Attendance</td>
 <td>Not used with any other "Convention" event</td>
 </tr>
 <tr>
-<td style="text-align: center;">3/con</td>
+<td class="center">3/con</td>
 <td>Convention - Panel/presentation</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">3/con</td>
+<td class="center">3/con</td>
 <td>Convention - Work at/for the con</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">5/con</td>
+<td class="center">5/con</td>
 <td>Convention - KH - Staff our table space</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">5,10/con</td>
+<td class="center">5,10/con</td>
 <td>Convention - KH - Setup or teardown</td>
 <td>5 each; 10 for both at same Con</td>
 </tr>
 <tr>
-<td style="text-align: center;">5/uni</td>
+<td class="center">5/uni</td>
 <td>Trek Uniform - Purchase</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: center;">10/uni</td>
+<td class="center">10/uni</td>
 <td>Trek Unifrom - Make</td>
 <td></td>
 </tr>

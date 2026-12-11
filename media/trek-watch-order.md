@@ -27,11 +27,10 @@ The general recommendation has been to watch in (mainly) the order in which it w
 The second pair of lists gives both options, with the third list block showing how to "properly" watch the last two *TOS* movies; the last part of *TNG* (plus most of the movies); all of *DS9*; and most of *VOY*. Not shown is the reboot series of movies, which would best be seen before *PIC* Season 1.\
 
 
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
+<table class="cols-3"><colgroup>
+<col />
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
@@ -56,18 +55,17 @@ The second pair of lists gives both options, with the third list block showing h
 <td width="15"></td>
 <td>With all this material, just how many hours <em>is</em> this?<br />
 (Shown in order of series primieres.)
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
+<table class="cols-3"><colgroup>
+<col />
+<col />
+<col />
 </colgroup>
 <thead>
 <tr>
 <th>Series</th>
 <th>Season<br />
 breakdown</th>
-<th style="text-align: right;">Series<br />
+<th class="right">Series<br />
 Total (Hr)</th>
 </tr>
 </thead>
@@ -75,90 +73,90 @@ Total (Hr)</th>
 <tr>
 <td>TOS</td>
 <td>1+29+26+24</td>
-<td style="text-align: right;">80</td>
+<td class="right">80</td>
 </tr>
 <tr>
 <td>TAS</td>
 <td>16+6 (30min)</td>
-<td style="text-align: right;">11</td>
+<td class="right">11</td>
 </tr>
 <tr>
 <td>TOS Movies   </td>
 <td>6(2h)</td>
-<td style="text-align: right;">12</td>
+<td class="right">12</td>
 </tr>
 <tr>
 <td>TNG</td>
 <td>26+22+26+26<br />
 +26+26+26</td>
-<td style="text-align: right;">178</td>
+<td class="right">178</td>
 </tr>
 <tr>
 <td>TNG Movies  </td>
 <td>4 (2h)</td>
-<td style="text-align: right;">8</td>
+<td class="right">8</td>
 </tr>
 <tr>
 <td>DS9</td>
 <td>20+26+26+26<br />
 +26+26+26</td>
-<td style="text-align: right;">176</td>
+<td class="right">176</td>
 </tr>
 <tr>
 <td>VOY</td>
 <td>16+26+26+26+<br />
 +26+26+26</td>
-<td style="text-align: right;">172</td>
+<td class="right">172</td>
 </tr>
 <tr>
 <td>ENT</td>
 <td>26+26+24+22</td>
-<td style="text-align: right;">98</td>
+<td class="right">98</td>
 </tr>
 <tr>
 <td>DISCO</td>
 <td>15+14+13+13+10</td>
-<td style="text-align: right;">65</td>
+<td class="right">65</td>
 </tr>
 <tr>
 <td>SH</td>
 <td>66min per season</td>
-<td style="text-align: right;">2</td>
+<td class="right">2</td>
 </tr>
 <tr>
 <td>PIC</td>
 <td>10+10+10</td>
-<td style="text-align: right;">30</td>
+<td class="right">30</td>
 </tr>
 <tr>
 <td>LD</td>
 <td>10+10+10+^10 (30min)</td>
-<td style="text-align: right;">20</td>
+<td class="right">20</td>
 </tr>
 <tr>
 <td>PROD</td>
 <td>20+^20 (30min)</td>
-<td style="text-align: right;">20</td>
+<td class="right">20</td>
 </tr>
 <tr>
 <td>SNW</td>
 <td>10+10+^10+^10</td>
-<td style="text-align: right;">20</td>
+<td class="right">20</td>
 </tr>
 <tr>
 <td>S31</td>
 <td>2h</td>
-<td style="text-align: right;">1</td>
+<td class="right">1</td>
 </tr>
 <tr>
 <td>ACAD</td>
 <td>^10 (?)</td>
-<td style="text-align: right;">10</td>
+<td class="right">10</td>
 </tr>
 </tbody><tfoot>
 <tr>
 <td colspan="2">TOTAL</td>
-<td style="text-align: right;">^^903</td>
+<td class="right">^^903</td>
 </tr>
 </tfoot>
 &#10;</table>
@@ -171,10 +169,9 @@ Total (Hr)</th>
 \
 \
 
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>

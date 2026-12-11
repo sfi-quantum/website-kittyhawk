@@ -14,10 +14,9 @@ permalink: '/media/books/'
 
 n=2\>
 
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<table class="cols-2"><colgroup>
+<col />
+<col />
 </colgroup>
 <tbody>
 <tr>
