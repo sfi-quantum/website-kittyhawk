@@ -5,9 +5,9 @@ permalink: '/media/audio/cd/'
 ---
 
 **This story takes place sometime during season five or six of the *Voyager* series.\
-\
+
 Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>contact us</strong></a> **with any comments you have about the recording.**\
-\
+
 
 **Download**
 
@@ -53,8 +53,6 @@ Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>conta
 
 **Full Length**
 
-\
-\
 
 <table>
 <colgroup>
@@ -70,72 +68,72 @@ Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>conta
 </tr>
 </thead>
 <tbody>
-<tr data-align="center">
+<tr>
 <td><strong>Capt. Kathryn Janeway</strong></td>
 <td width="25"></td>
 <td><strong>Elaine Pischke</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Lt. Cdr. Chakotay</strong></td>
 <td width="25"></td>
 <td><strong>Larry Cox</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Doctor</strong></td>
 <td width="25"></td>
 <td><strong>Jason Strickland</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Ens. Harry Kim</strong></td>
 <td width="25"></td>
 <td><strong>Keung Hui</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Neelix</strong></td>
 <td width="25"></td>
 <td><strong>Larry Pischke</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Lt. Tom Paris</strong></td>
 <td width="25"></td>
 <td><strong>John Troan</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Seven of Nine</strong></td>
 <td width="25"></td>
 <td><strong>Kiersten McDonald</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Lt. B'Elanna Torres</strong></td>
 <td width="25"></td>
 <td><strong>Spring Brooks</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Lt. Tuvok</strong></td>
 <td width="25"></td>
 <td><strong>Graeme Pischke</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Computer</strong></td>
 <td width="25"></td>
 <td><strong>Babs Freeman</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Tinker</strong></td>
 <td width="25"></td>
 <td><strong>J.R. Fisher</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Anara</strong></td>
 <td width="25"></td>
 <td><strong>Kate McDonald</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Alien</strong></td>
 <td width="25"></td>
 <td><strong>Jane Fisher</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Narrator</strong></td>
 <td width="25"></td>
 <td><strong>Brad McDonald</strong></td>
@@ -148,26 +146,26 @@ Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>conta
 </strong>
 <hr /></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Produced and<br />
 Directed By</strong></td>
 <td width="25"></td>
 <td><strong>Brad McDonald<br />
 and John Troan</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Written By</strong></td>
 <td width="25"></td>
 <td><strong>Brad McDonald</strong></td>
 </tr>
-<tr data-align="center">
+<tr>
 <td><strong>Edited and<br />
 Engineered By</strong></td>
 <td width="25"></td>
 <td><strong>John Troan</strong></td>
 </tr>
-<tr data-align="center">
-<td data-valign="top"><strong>Audio<br />
+<tr>
+<td><strong>Audio<br />
 Effects From</strong></td>
 <td width="25"></td>
 <td><strong><a href="http://CuteStockFootage.com" target="_new">CuteStockFootage.com</a><br />
@@ -178,8 +176,3 @@ John Troan</strong></td>
 </tr>
 </tbody>
 </table>
-
-\
-\
-\
-\
