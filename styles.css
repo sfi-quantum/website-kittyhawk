@@ -62,7 +62,6 @@ header.site nav {
   border-bottom: 1px solid var(--line);
   font-family: Eurostile, Verdana, sans-serif;
   font-size: 0.82rem;
-  text-transform: uppercase;
   letter-spacing: 0.07em;
 }
 header.site nav > ul {
@@ -133,7 +132,14 @@ header.site nav .nav-toggle { display: none; }
   }
   header.site nav li.open > ul { display: block; }
   header.site nav ul ul a { display: block; padding: 0.2rem 0; }
-  header.site nav .nav-toggle { display: inline-block; padding: 0.25rem 0.5rem; }
+  /* 0.35rem left padding keeps the gap to ▾ identical to the nav-parent ::after arrow;
+     no vertical padding — it inflates the line box and spaces this item unevenly */
+  header.site nav .nav-toggle { display: inline-block; padding: 0 0.35rem; }
+  /* Same ▾ affordance on pageless headings (Who We Are, What We Do, Resources) */
+  header.site nav button.nav-parent::after { content: "\25BE"; margin-left: 0.35rem; }
+  /* Submenu links are full-width blocks; inline-block where a ▾ toggle follows keeps it on the
+     same line (block wraps it) while matching sibling rows' height */
+  header.site nav ul ul li.has-sub > a { display: inline-block; }
 }
 
 main {
