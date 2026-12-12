@@ -3,7 +3,8 @@
   { "label": "Who We Are", "children": [
     { "label": "About Us", "url": "/about/" },
     { "label": "Command Staff", "url": "/command-staff/" },
-    { "label": "STARFLEET International", "url": "/sfi/" }
+    { "label": "STARFLEET International", "url": "/sfi/" },
+    { "label": "The Kitty Hawk Handbook", "url": "/who-we-are/handbook/" }
   ]},
   { "label": "What We Do", "children": [
     { "label": "Community Service", "url": "/community-service/" },
@@ -12,9 +13,7 @@
   ]},
   { "label": "Resources", "children": [
     { "label": "Distress Signal", "url": "/distress-signal/" },
-    { "label": "The Kitty Hawk Handbook", "url": "/handbook/", "children": [
-      { "label": "Promotion Points and How to Earn Them", "url": "/promotion-points-and-how-to-earn-them/" }
-    ]},
+    { "label": "Promotion Points and How to Earn Them", "url": "/promotion-points/" },
     { "label": "Props", "url": "/props/", "children": [
       { "label": "Guardian of Forever", "url": "/props/guardian-of-forever/" },
       { "label": "Two-Man Transporter", "url": "/props/two-man-transporter/" }
