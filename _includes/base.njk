@@ -17,6 +17,14 @@
   <meta name="description" content="{{ (description or site.description) | striptags }}">
   <link rel="icon" href="/files/photos/seal_kittyhawk.svg">
   <link rel="stylesheet" href="/styles.css">
+  <script>
+    // Theme follows the browser default until the corner button overrides it;
+    // set before first paint so there is no flash of the wrong palette
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) { /* storage blocked: keep the default palette */ }
+  </script>
 </head>
 <body>
   <header class="site">
@@ -35,6 +43,21 @@
     {{ content | safe }}
   </main>
   <footer>{{ site.footer | safe }}</footer>
+  <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
+  <script>
+    // The button shows the theme it will switch to and remembers the choice
+    var toggle = document.getElementById('theme-toggle');
+    function applyTheme(t) {
+      document.documentElement.dataset.theme = t;
+      toggle.textContent = t === 'dark' ? 'Light' : 'Dark';
+      toggle.setAttribute('aria-label', 'Switch to ' + (t === 'dark' ? 'light' : 'dark') + ' theme');
+      try { localStorage.setItem('theme', t); } catch (e) { /* storage blocked: session only */ }
+    }
+    toggle.addEventListener('click', function () {
+      applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+    });
+    applyTheme(document.documentElement.dataset.theme || 'light');
+  </script>
   <script>
     // Submenus open on hover (see styles.css); on touch there is no hover, so tap toggles them
     document.querySelectorAll('header.site nav button').forEach(function (b) {
