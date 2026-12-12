@@ -43,14 +43,17 @@
     {{ content | safe }}
   </main>
   <footer>{{ site.footer | safe }}</footer>
-  <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
+  <button type="button" class="theme-toggle" id="theme-toggle">&#9790;</button>
   <script>
     // The button shows the theme it will switch to and remembers the choice
     var toggle = document.getElementById('theme-toggle');
     function applyTheme(t) {
       document.documentElement.dataset.theme = t;
-      toggle.textContent = t === 'dark' ? 'Light' : 'Dark';
-      toggle.setAttribute('aria-label', 'Switch to ' + (t === 'dark' ? 'light' : 'dark') + ' theme');
+      // icon shows the theme the button will switch to; text lives in the labels
+      toggle.textContent = t === 'dark' ? '☀︎' : '☾';
+      var label = 'Switch to ' + (t === 'dark' ? 'light' : 'dark') + ' theme';
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
       try { localStorage.setItem('theme', t); } catch (e) { /* storage blocked: session only */ }
     }
     toggle.addEventListener('click', function () {

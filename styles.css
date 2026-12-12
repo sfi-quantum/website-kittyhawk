@@ -206,9 +206,9 @@ details summary h2 { margin: 0; display: inline; }
   bottom: 1.25rem;
   z-index: 40;
   font-family: Eurostile, Verdana, sans-serif;
-  font-size: 0.78rem;
-  letter-spacing: 0.07em;
-  padding: 0.4rem 0.9rem;
+  font-size: 1.05rem;
+  line-height: 1;
+  padding: 0.4rem 0.85rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--bg);
