@@ -27,6 +27,23 @@ export default function (eleventyConfig) {
         }
       }
     });
+    // Heading ids via a trailing {#id} suffix (markdown-it-anchor convention), so in-page
+    // anchors can sit on Markdown headings instead of raw <span> tags.
+    // shortcut: only a plain-text suffix is recognized; {#id} after inline markup stays literal
+    md.core.ruler.after('inline', 'heading-ids', (state) => {
+      const suffix = /\s*\{#([\w-]+)\}\s*$/;
+      for (let i = 0; i < state.tokens.length - 1; i++) {
+        if (state.tokens[i].type !== 'heading_open') continue;
+        const inline = state.tokens[i + 1];
+        const kids = inline.type === 'inline' ? inline.children : null;
+        const last = kids && kids[kids.length - 1];
+        const m = last && last.type === 'text' && last.content.match(suffix);
+        if (!m) continue;
+        state.tokens[i].attrSet('id', m[1]);
+        last.content = last.content.replace(suffix, '');
+        inline.content = inline.content.replace(suffix, '');
+      }
+    });
   });
   // layout comes from the per-directory *.json data files
   eleventyConfig.addPassthroughCopy({ files: 'files', fonts: 'fonts' });

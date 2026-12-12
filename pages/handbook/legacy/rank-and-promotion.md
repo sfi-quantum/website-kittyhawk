@@ -4,616 +4,160 @@ slug: 'rank-and-promotion'
 permalink: '/handbook/legacy/rank-and-promotion/'
 ---
 
-<table class="cols-2"><colgroup>
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td width="15"> </td>
-<td><table class="cols-2"><colgroup>
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td></td>
-<td>6.B Rank and Promotion System<br />
-<br />
-The <em>USS Kitty Hawk</em> has a rank and promotion system to recognize both service by our crew and its development. In keeping with our core goal of community service, these types of events earn the most points. However, like any (fully-)volunteer organization, help is also needed from the membership to keep things running at all levels, which doesn't go unrewarded.<br />
-<br />
-Crew development can also be seen through attending STARFLEET Academy, with most courses earning a promotion point upon completion.<br />
-<br />
-<hr />
-<br />
-<span id="6B1">6.B.1 Ranks<br />
-There are two tracks of ranks on board the <em>USS Kitty Hawk</em> -- enlisted and officers. There's an additional choice to be made between Fleet (Navy) ranks and Marine ranks. There's also a third option in the officer track: MACO (Military Assault Command Operations) ranks.<br />
-<br />
-All new members start in the enlisted track and earn Fleet ranks by default. Switching to the officer track is as easy as completing STARFLEET Academy's Officer Training School (OTS). Unless you take OTS within ninety days of joining STARLEET, the promotion point total will reset at this point. If you wish to make this jump, the best advice is to do it early in your STARFLEET career so that your promotion points will help you advance as an officer.<br />
-<br />
-Do note that the only two positions on the <em>Kitty Hawk</em> that require OTS are the CO and XO, as mandated by STARFLEET.<br />
-<br />
-</span>
-<table class="cols-3"><colgroup>
-<col />
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="3"><strong>6.B.1.a Enlisted Ranks</strong></td>
-</tr>
-<tr>
-<td>Designation</td>
-<td>Fleet Rank</td>
-<td>Marine Rank</td>
-</tr>
-<tr>
-<td>E-1</td>
-<td>Crewman Recruit (CRR)</td>
-<td>Private (PVT)</td>
-</tr>
-<tr>
-<td>E-2</td>
-<td>Crewman Apprentice (CRA)</td>
-<td>Private First Class (PFC)</td>
-</tr>
-<tr>
-<td>E-3</td>
-<td>Crewman (CRM)</td>
-<td>Lance Corporal (LCPL)</td>
-</tr>
-<tr>
-<td>E-4</td>
-<td>Petty Officer<br />
-3rd Class (PO3)</td>
-<td>Corporal (CPL)</td>
-</tr>
-<tr>
-<td>E-5</td>
-<td>Petty Officer<br />
-2nd Class (PO2)</td>
-<td>Sergeant (SGT)</td>
-</tr>
-<tr>
-<td>E-6</td>
-<td>Petty Officer<br />
-1st Class (PO1)</td>
-<td>Staff Sergeant (SSGT)</td>
-</tr>
-<tr>
-<td>E-7</td>
-<td>Chief Petty<br />
-Officer (CPO)</td>
-<td>Gunnery Sergeant (GSGT)</td>
-</tr>
-<tr>
-<td>E-8</td>
-<td>Senior Chief<br />
-Petty Officer (SCPO)</td>
-<td>Master Sergeant (MSGT)<br />
-<em>or</em><br />
-First Sergeant (1SGT)</td>
-</tr>
-<tr>
-<td>E-9</td>
-<td>Master Chief<br />
-Petty Officer (MCPO)</td>
-<td>Sergeant Major (SGM)<br />
-<em>or</em><br />
-Master Gunnery Sergeant (MGSGT)</td>
-</tr>
-</tbody>
-</table>
-<br />
-<table>
-<tbody>
-<tr>
-<td colspan="3"><span id="6B1b"><strong>6.B.1.b Officer Ranks</strong></span></td>
-</tr>
-<tr>
-<td>Designation</td>
-<td>Fleet Rank</td>
-<td>Marine/MACO Rank</td>
-</tr>
-<tr>
-<td>O-1</td>
-<td>Ensign (ENS)</td>
-<td>2nd Lieutenant (2LT)</td>
-</tr>
-<tr>
-<td>O-2</td>
-<td>Lieutenant, j.g. (LTJG)</td>
-<td>1st Lieutenant (1LT)</td>
-</tr>
-<tr>
-<td>O-3</td>
-<td>Lieutenant (LT)</td>
-<td>Captain (MCAPT)</td>
-</tr>
-<tr>
-<td>O-4</td>
-<td>Lt. Commander (LCDR)</td>
-<td>Major (MAJ)</td>
-</tr>
-<tr>
-<td>O-5</td>
-<td>Commander (CDR)</td>
-<td>Lt. Colonel (LCOL)</td>
-</tr>
-<tr>
-<td>O-6</td>
-<td>Captain (CAPT)</td>
-<td>Colonel (COL)</td>
-</tr>
-<tr>
-<td>O-7</td>
-<td>Fleet Captain (FCAPT)</td>
-<td>Brigadier (BRIG)</td>
-</tr>
-<tr>
-<td>O-8</td>
-<td>Commodore (COMM)</td>
-<td>Brigadier General (BGEN)</td>
-</tr>
-<tr>
-<td>O-9</td>
-<td>Rear Admiral (RADM)</td>
-<td>Major General (MGEN)</td>
-</tr>
-<tr>
-<td>O-10</td>
-<td>Vice Admiral (VADM)</td>
-<td>Lt. General (LGEN)</td>
-</tr>
-<tr>
-<td>O-11</td>
-<td>Admiral (ADM)</td>
-<td>General (GEN)</td>
-</tr>
-<tr>
-<td>O-12</td>
-<td>Fleet Admiral (FADM)</td>
-<td>-----</td>
-</tr>
-</tbody>
-</table>
-<br />
-<hr />
-<br />
-<span id="6B2">6.B.2 Promotions<br />
-The Command Staff will track each crew member's promotion points.<br />
-<br />
-Up to two-thirds of the points need for a promotion can come from Academy classes -- meaning that <em>at least one-third of points needed for any given promotion must be from service</em>.<br />
-<br />
-</span><span id="6B2a">6.B.2.a Enlisted Promotion Schedule</span>
-<table class="cols-4"><colgroup>
-<col />
-<col />
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="4"><strong>E-1 to E-9</strong></td>
-</tr>
-<tr>
-<td>Promotion</td>
-<td>Points<br />
-Needed</td>
-<td>Mininimum<br />
-Time in Grade</td>
-<td>Notes</td>
-</tr>
-<tr>
-<td>E-1</td>
-<td>---</td>
-<td>---</td>
-<td>Automatic rank when joining</td>
-</tr>
-<tr>
-<td>E-1 to E-2</td>
-<td>30</td>
-<td>6 months</td>
-<td></td>
-</tr>
-<tr>
-<td>E-2 to E-3</td>
-<td>45</td>
-<td>6 months</td>
-<td></td>
-</tr>
-<tr>
-<td>E-3 to E-4</td>
-<td>60</td>
-<td>6 months</td>
-<td></td>
-</tr>
-<tr>
-<td>E-4 to E-5</td>
-<td>120</td>
-<td>6 months</td>
-<td></td>
-</tr>
-<tr>
-<td>E-5 to E-6</td>
-<td>180</td>
-<td>1 year</td>
-<td></td>
-</tr>
-<tr>
-<td>E-6 to E-7</td>
-<td>240</td>
-<td>1 year</td>
-<td></td>
-</tr>
-<tr>
-<td>E-7 to E-8</td>
-<td>420</td>
-<td>1 year</td>
-<td></td>
-</tr>
-<tr>
-<td>E-8 to E-9</td>
-<td>720</td>
-<td>1 year</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<br />
-<span id="6B2b">6.B.2.b Officer Promotion Schedules</span>
-<table class="cols-4"><colgroup>
-<col />
-<col />
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="4"><span id="6B2bi"><strong>Up To O-5</strong></span></td>
-</tr>
-<tr>
-<td>Promotion</td>
-<td>Points<br />
-Needed</td>
-<td>Mininimum<br />
-Time in Grade</td>
-<td>Notes</td>
-</tr>
-<tr>
-<td>O-1</td>
-<td>---</td>
-<td>---</td>
-<td>Automatic promotion upon completing OTS</td>
-</tr>
-<tr>
-<td>O-1 to O-2</td>
-<td>60</td>
-<td>1 year</td>
-<td>TIG waived if holding a 3pt/month business position (<a href="#6B3a">see below</a>)</td>
-</tr>
-<tr>
-<td>O-2 to O-3</td>
-<td>120</td>
-<td>1 year</td>
-<td></td>
-</tr>
-<tr>
-<td>O-3 to O-4</td>
-<td>240</td>
-<td>1 year</td>
-<td></td>
-</tr>
-<tr>
-<td>O-4 to O-5</td>
-<td>480</td>
-<td>1 year</td>
-<td>OCC also required</td>
-</tr>
-</tbody>
-</table>
-<br />
-<table class="cols-4"><colgroup>
-<col />
-<col />
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="4"><span id="6B2bii"><strong>To O-6</strong></span></td>
-</tr>
-<tr>
-<td>Promotion</td>
-<td>Points<br />
-Needed</td>
-<td>Mininimum<br />
-Time in Grade</td>
-<td>Notes</td>
-</tr>
-<tr>
-<td>O-5 to O-6</td>
-<td>960</td>
-<td>1 year</td>
-<td>Granted by the Regional Coordinator based on CO recommendation</td>
-</tr>
-</tbody>
-</table>
-Becoming an O-6 does not require someone to be a chapter CO. STARFLEET has created a path to O-6 that allows for a recommendation to be made to our Regional Coordinator. Several of the crew have attained O-6 through this method, so it's definitely very possible to advance this far.<br />
-<br />
-<table class="cols-2"><colgroup>
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="2"><span id="6B2biii"><strong>O-7 &amp; Beyond</strong></span></td>
-</tr>
-<tr>
-<td>Promotion</td>
-<td>Notes</td>
-</tr>
-<tr>
-<td>O-6 to O-7<br />
-O-7 to O-8<br />
-O-8 to O-9<br />
-O-9 to O-10<br />
-O-10 to O-11<br />
-</td>
-<td>Granted by STARFLEET via recommendation</td>
-</tr>
-<tr>
-<td>O-12<br />
-</td>
-<td>Reserved for the CS (Commander, STARFLEET)</td>
-</tr>
-</tbody>
-</table>
-Advancement to O-7 through O-11 is based (almost) entirely on service to the region/brigade and (especially) the fleet/corps, but continuing what got you to O-6 is also necessary.<br />
-<br />
-There's only one way to reach O-12 -- win the STARFLEET election for CS.<br />
-<br />
-<hr />
-<br />
-<span id="6B3">6.B-3 Earning Promotion Points<br />
-Most promotion points are earned by doing something (</span><a href="#6B3b">Event Points</a>), but there are also some opportunities to provide ongoing service to the chapter, region/brigade/battalion, and/or fleet/corps. (Several of the crew do provide service outside the chapter, each to a different aspect of STARFLEET.)<br />
-<br />
-This list covers most ways to earn points, but do contact the CO with suggestions for other things to add.<br />
-<br />
-<table class="cols-2"><colgroup>
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="2"><span id="6B3a"><strong>6.B.3.a Monthly Points</strong></span></td>
-</tr>
-<tr>
-<td>Monthly Points</td>
-<td>Details</td>
-</tr>
-<tr>
-<td class="center">3</td>
-<td>Kitty Hawk - Business Function<br />
-- CO/XO/SO<br />
-- MSG/SOU OIC/DOIC<br />
-- AO, CFO, CRO, CSO, DPO, SMO, Webmaster, Yeoman<br />
-- Newsletter production staff (multiple roles)</td>
-</tr>
-<tr>
-<td class="center">2</td>
-<td>SFI - Region 1 service</td>
-</tr>
-<tr>
-<td class="center">1</td>
-<td>SFI - Active Membership</td>
-</tr>
-<tr>
-<td class="center">1</td>
-<td>SFI - Service</td>
-</tr>
-<tr>
-<td class="center">2</td>
-<td>SFMC - Battalion service</td>
-</tr>
-<tr>
-<td class="center">2</td>
-<td>SFMC - Brigade service</td>
-</tr>
-<tr>
-<td class="center">1</td>
-<td>SFMC - Service</td>
-</tr>
-</tbody>
-</table>
-<table class="cols-3"><colgroup>
-<col />
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td colspan="2"><strong>6.B.3.b Event Points</strong></td>
-<td></td>
-</tr>
-<tr>
-<td>Event Points</td>
-<td>Details</td>
-<td>Notes</td>
-</tr>
-<tr>
-<td class="center">10/event</td>
-<td>Community Service - KH event</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">5/event</td>
-<td>Community Service - non-KH event</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">5/event</td>
-<td>CPR Certification</td>
-<td>New and Renewals</td>
-</tr>
-<tr>
-<td class="center">2/event</td>
-<td>Kitty Hawk - Anniversary dinner - Attendance</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/mtg</td>
-<td>Kitty Hawk - Meeting/dinner - Prep</td>
-<td>Usually for an Anniversary Dinner</td>
-</tr>
-<tr>
-<td class="center">1/mtg</td>
-<td>Kitty Hawk - Monthly meeting - Attendance</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">3/mtg</td>
-<td>Kitty Hawk - Monthly meeting - Hosting</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/event</td>
-<td>Kitty Hawk - Other event - Attendance</td>
-<td>MSG event, Game Night, etc.</td>
-</tr>
-<tr>
-<td class="center">3/event</td>
-<td>Kitty Hawk - Appearance - Staffing</td>
-<td>Example: Movie theater recruiting, which typically coincides with when a <em>Trek</em> movie is showing</td>
-</tr>
-<tr>
-<td class="center">10/event</td>
-<td>Kitty Hawk - Major event - Attendance</td>
-<td>Example: Us hosting Garrett or Jane<br />
-Doubled if responsible for guest's appearance</td>
-</tr>
-<tr>
-<td class="center">10/event</td>
-<td>Kitty Hawk - Major event - Prep</td>
-<td>Example: Us hosting Garrett or Jane</td>
-</tr>
-<tr>
-<td class="center">2,2,1,0<br />
-/issue</td>
-<td>Kitty Hawk - Newsletter - Content</td>
-<td>Per issue<br />
-- Two for each of first two items<br />
-- One for third item<br />
-- Zero for fourth and beyond</td>
-</tr>
-<tr>
-<td class="center">6/issue</td>
-<td>Kitty Hawk - Newsletter - Production</td>
-<td>through 2021; replaced for 2022+ with monthly business function</td>
-</tr>
-<tr>
-<td class="center">Variable</td>
-<td>Kitty Hawk - Website Content</td>
-<td>Points based on volume of content</td>
-</tr>
-<tr>
-<td class="center">5/award<br />
-10/award</td>
-<td>Kitty Hawk - Commendation<br />
-Kitty Hawk - Special Commendation</td>
-<td>Only one awarded per person per "cause"</td>
-</tr>
-<tr>
-<td class="center"></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td class="center">2/conf</td>
-<td>SFI - Regional summit - Attendance</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/activity</td>
-<td>SFI - Regional summit - Meeting</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/course</td>
-<td>SFI - Academy Course Completion</td>
-<td>Except OTS; <strong>Up to 2/3 of points needed for a given promotion</strong></td>
-</tr>
-<tr>
-<td class="center">2/conf</td>
-<td>SFI - International Conference - attendance</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/activity</td>
-<td>SFI - International Conerence - additional activity</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/meeting</td>
-<td>SFMC - 1st brigade meeting</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">2/muster</td>
-<td>SFMC - Corps/brigade muster - attendance</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">1/activity</td>
-<td>SFMC - Corps/brigade muster - additional activity</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">3/con</td>
-<td>Convention - Attendance</td>
-<td>Not used with any other "Convention" event</td>
-</tr>
-<tr>
-<td class="center">3/con</td>
-<td>Convention - Panel/presentation</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">3/con</td>
-<td>Convention - Work at/for the con</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">5/con</td>
-<td>Convention - KH - Staff our table space</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">5,10/con</td>
-<td>Convention - KH - Setup or teardown</td>
-<td>5 each; 10 for both at same Con</td>
-</tr>
-<tr>
-<td class="center">5/uni</td>
-<td>Trek Uniform - Purchase</td>
-<td></td>
-</tr>
-<tr>
-<td class="center">10/uni</td>
-<td>Trek Unifrom - Make</td>
-<td></td>
-</tr>
-</tbody>
-</table></td>
-</tr>
-</tbody>
-</table>
-<br />
-<br />
-<br />
-<br />
-</td>
-</tr>
-</tbody>
-</table>
+## 6.B Rank and Promotion System
+
+The *USS Kitty Hawk* has a rank and promotion system to recognize both service by our crew and its development. In keeping with our core goal of community service, these types of events earn the most points. However, like any (fully-)volunteer organization, help is also needed from the membership to keep things running at all levels, which doesn't go unrewarded.
+
+Crew development can also be seen through attending STARFLEET Academy, with most courses earning a promotion point upon completion.
+
+---
+
+### 6.B.1 Ranks
+
+There are two tracks of ranks on board the *USS Kitty Hawk* -- enlisted and officers. There's an additional choice to be made between Fleet (Navy) ranks and Marine ranks. There's also a third option in the officer track: MACO (Military Assault Command Operations) ranks.
+
+All new members start in the enlisted track and earn Fleet ranks by default. Switching to the officer track is as easy as completing STARFLEET Academy's Officer Training School (OTS). Unless you take OTS within ninety days of joining STARLEET, the promotion point total will reset at this point. If you wish to make this jump, the best advice is to do it early in your STARFLEET career so that your promotion points will help you advance as an officer.
+
+Do note that the only two positions on the *Kitty Hawk* that require OTS are the CO and XO, as mandated by STARFLEET.
+
+#### 6.B.1.a Enlisted Ranks
+
+| Designation | Fleet Rank | Marine Rank |
+| --- | --- | --- |
+| E-1 | Crewman Recruit (CRR) | Private (PVT) |
+| E-2 | Crewman Apprentice (CRA) | Private First Class (PFC) |
+| E-3 | Crewman (CRM) | Lance Corporal (LCPL) |
+| E-4 | Petty Officer<br />3rd Class (PO3) | Corporal (CPL) |
+| E-5 | Petty Officer<br />2nd Class (PO2) | Sergeant (SGT) |
+| E-6 | Petty Officer<br />1st Class (PO1) | Staff Sergeant (SSGT) |
+| E-7 | Chief Petty<br />Officer (CPO) | Gunnery Sergeant (GSGT) |
+| E-8 | Senior Chief<br />Petty Officer (SCPO) | Master Sergeant (MSGT)<br /><em>or</em><br />First Sergeant (1SGT) |
+| E-9 | Master Chief<br />Petty Officer (MCPO) | Sergeant Major (SGM)<br /><em>or</em><br />Master Gunnery Sergeant (MGSGT) |
+
+#### 6.B.1.b Officer Ranks
+
+| Designation | Fleet Rank | Marine/MACO Rank |
+| --- | --- | --- |
+| O-1 | Ensign (ENS) | 2nd Lieutenant (2LT) |
+| O-2 | Lieutenant, j.g. (LTJG) | 1st Lieutenant (1LT) |
+| O-3 | Lieutenant (LT) | Captain (MCAPT) |
+| O-4 | Lt. Commander (LCDR) | Major (MAJ) |
+| O-5 | Commander (CDR) | Lt. Colonel (LCOL) |
+| O-6 | Captain (CAPT) | Colonel (COL) |
+| O-7 | Fleet Captain (FCAPT) | Brigadier (BRIG) |
+| O-8 | Commodore (COMM) | Brigadier General (BGEN) |
+| O-9 | Rear Admiral (RADM) | Major General (MGEN) |
+| O-10 | Vice Admiral (VADM) | Lt. General (LGEN) |
+| O-11 | Admiral (ADM) | General (GEN) |
+| O-12 | Fleet Admiral (FADM) | ----- |
+
+---
+
+### 6.B.2 Promotions
+
+The Command Staff will track each crew member's promotion points.
+
+Up to two-thirds of the points need for a promotion can come from Academy classes -- meaning that *at least one-third of points needed for any given promotion must be from service*.
+
+#### 6.B.2.a Enlisted Promotion Schedule
+
+##### E-1 to E-9
+
+| Promotion | Points<br />Needed | Mininimum<br />Time in Grade | Notes |
+| --- | --- | --- | --- |
+| E-1 | --- | --- | Automatic rank when joining |
+| E-1 to E-2 | 30 | 6 months |  |
+| E-2 to E-3 | 45 | 6 months |  |
+| E-3 to E-4 | 60 | 6 months |  |
+| E-4 to E-5 | 120 | 6 months |  |
+| E-5 to E-6 | 180 | 1 year |  |
+| E-6 to E-7 | 240 | 1 year |  |
+| E-7 to E-8 | 420 | 1 year |  |
+| E-8 to E-9 | 720 | 1 year |  |
+
+#### 6.B.2.b Officer Promotion Schedules
+
+##### Up To O-5
+
+| Promotion | Points<br />Needed | Mininimum<br />Time in Grade | Notes |
+| --- | --- | --- | --- |
+| O-1 | --- | --- | Automatic promotion upon completing OTS |
+| O-1 to O-2 | 60 | 1 year | TIG waived if holding a 3pt/month business position ([see below](#6b3a)) |
+| O-2 to O-3 | 120 | 1 year |  |
+| O-3 to O-4 | 240 | 1 year |  |
+| O-4 to O-5 | 480 | 1 year | OCC also required |
+
+##### To O-6
+
+| Promotion | Points<br />Needed | Mininimum<br />Time in Grade | Notes |
+| --- | --- | --- | --- |
+| O-5 to O-6 | 960 | 1 year | Granted by the Regional Coordinator based on CO recommendation |
+
+Becoming an O-6 does not require someone to be a chapter CO. STARFLEET has created a path to O-6 that allows for a recommendation to be made to our Regional Coordinator. Several of the crew have attained O-6 through this method, so it's definitely very possible to advance this far.
+
+##### O-7 & Beyond
+
+| Promotion | Notes |
+| --- | --- |
+| O-6 to O-7<br />O-7 to O-8<br />O-8 to O-9<br />O-9 to O-10<br />O-10 to O-11 | Granted by STARFLEET via recommendation |
+| O-12 | Reserved for the CS (Commander, STARFLEET) |
+
+Advancement to O-7 through O-11 is based (almost) entirely on service to the region/brigade and (especially) the fleet/corps, but continuing what got you to O-6 is also necessary.
+
+There's only one way to reach O-12 -- win the STARFLEET election for CS.
+
+---
+
+### 6.B.3 Earning Promotion Points {#6b3}
+
+Most promotion points are earned by doing something ([Event Points](#6b3b)), but there are also some opportunities to provide ongoing service to the chapter, region/brigade/battalion, and/or fleet/corps. (Several of the crew do provide service outside the chapter, each to a different aspect of STARFLEET.)
+
+This list covers most ways to earn points, but do contact the CO with suggestions for other things to add.
+
+#### 6.B.3.a Monthly Points {#6b3a}
+
+| Monthly Points | Details |
+| :---: | --- |
+| 3 | Kitty Hawk - Business Function<br />- CO/XO/SO<br />- MSG/SOU OIC/DOIC<br />- AO, CFO, CRO, CSO, DPO, SMO, Webmaster, Yeoman<br />- Newsletter production staff (multiple roles) |
+| 2 | SFI - Region 1 service |
+| 1 | SFI - Active Membership |
+| 1 | SFI - Service |
+| 2 | SFMC - Battalion service |
+| 2 | SFMC - Brigade service |
+| 1 | SFMC - Service |
+
+#### 6.B.3.b. Event Points {#6b3b}
+
+| Event Points | Details | Notes |
+| :---: | --- | --- |
+| 10/event | Community Service - KH event |  |
+| 5/event | Community Service - non-KH event |  |
+| 5/event | CPR Certification | New and Renewals |
+| 2/event | Kitty Hawk - Anniversary dinner - Attendance |  |
+| 1/mtg | Kitty Hawk - Meeting/dinner - Prep | Usually for an Anniversary Dinner |
+| 1/mtg | Kitty Hawk - Monthly meeting - Attendance |  |
+| 3/mtg | Kitty Hawk - Monthly meeting - Hosting |  |
+| 1/event | Kitty Hawk - Other event - Attendance | MSG event, Game Night, etc. |
+| 3/event | Kitty Hawk - Appearance - Staffing | Example: Movie theater recruiting, which typically coincides with when a <em>Trek</em> movie is showing |
+| 10/event | Kitty Hawk - Major event - Attendance | Example: Us hosting Garrett or Jane<br />Doubled if responsible for guest's appearance |
+| 10/event | Kitty Hawk - Major event - Prep | Example: Us hosting Garrett or Jane |
+| 2,2,1,0<br />/issue | Kitty Hawk - Newsletter - Content | Per issue<br />- Two for each of first two items<br />- One for third item<br />- Zero for fourth and beyond |
+| 6/issue | Kitty Hawk - Newsletter - Production | through 2021; replaced for 2022+ with monthly business function |
+| Variable | Kitty Hawk - Website Content | Points based on volume of content |
+| 5/award<br />10/award | Kitty Hawk - Commendation<br />Kitty Hawk - Special Commendation | Only one awarded per person per "cause" |
+|  |  |  |
+| 2/conf | SFI - Regional summit - Attendance |  |
+| 1/activity | SFI - Regional summit - Meeting |  |
+| 1/course | SFI - Academy Course Completion | Except OTS; <strong>Up to 2/3 of points needed for a given promotion</strong> |
+| 2/conf | SFI - International Conference - attendance |  |
+| 1/activity | SFI - International Conerence - additional activity |  |
+| 1/meeting | SFMC - 1st brigade meeting |  |
+| 2/muster | SFMC - Corps/brigade muster - attendance |  |
+| 1/activity | SFMC - Corps/brigade muster - additional activity |  |
+| 3/con | Convention - Attendance | Not used with any other "Convention" event |
+| 3/con | Convention - Panel/presentation |  |
+| 3/con | Convention - Work at/for the con |  |
+| 5/con | Convention - KH - Staff our table space |  |
+| 5,10/con | Convention - KH - Setup or teardown | 5 each; 10 for both at same Con |
+| 5/uni | Trek Uniform - Purchase |  |
+| 10/uni | Trek Unifrom - Make |  |
