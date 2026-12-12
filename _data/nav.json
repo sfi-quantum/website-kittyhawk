@@ -4,7 +4,7 @@
     { "label": "About Us", "url": "/about/" },
     { "label": "Command Staff", "url": "/command-staff/" },
     { "label": "STARFLEET International", "url": "/sfi/" },
-    { "label": "The Kitty Hawk Handbook", "url": "/who-we-are/handbook/" }
+    { "label": "The Kitty Hawk Handbook", "url": "/handbook/" }
   ]},
   { "label": "What We Do", "children": [
     { "label": "Community Service", "url": "/community-service/" },

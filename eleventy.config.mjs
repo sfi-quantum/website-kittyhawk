@@ -27,6 +27,29 @@ export default function (eleventyConfig) {
         }
       }
     });
+    // Photo galleries: a paragraph holding only images (bare or linked, softbreak-separated)
+    // gets wrapped in div.gallery so CSS lays photos out as a fixed-width grid instead of
+    // one full-bleed photo per scroll row. Token class comes from an existing instance;
+    // markdown-it does not export it.
+    md.core.ruler.after('inline', 'image-gallery', (state) => {
+      if (!state.tokens.length) return;
+      const kinds = new Set(['image', 'softbreak', 'link_open', 'link_close']);
+      const Token = state.tokens[0].constructor;
+      const ops = [];
+      for (let i = 0; i < state.tokens.length - 2; i++) {
+        if (state.tokens[i].type !== 'paragraph_open' || state.tokens[i + 1].type !== 'inline') continue;
+        const kids = state.tokens[i + 1].children || [];
+        if (!kids.every((k) => kinds.has(k.type))) continue;
+        // a paragraph of 2+ images becomes one gallery; a lone photo stays full-width
+        if (kids.filter((k) => k.type === 'image').length < 2) continue;
+        const open = new Token('html_block', '', 0);
+        open.content = '<div class="gallery">';
+        const close = new Token('html_block', '', 0);
+        close.content = '</div>';
+        ops.push([i, open], [i + 3, close]);
+      }
+      for (const [at, token] of ops.sort((a, b) => b[0] - a[0])) state.tokens.splice(at, 0, token);
+    });
     // Heading ids via a trailing {#id} suffix (markdown-it-anchor convention), so in-page
     // anchors can sit on Markdown headings instead of raw <span> tags.
     // shortcut: only a plain-text suffix is recognized; {#id} after inline markup stays literal
