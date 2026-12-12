@@ -6,16 +6,7 @@ permalink: '/archives/the-klingon-language/'
 tags: ["post"]
 ---
 
-
-
-
-# tlhIngan Hol: The Klingon Language
-
-
-By <a href="/archives/" rel="author" title="Chapter archives">Jacob Williams</a> / July 23, 2025
-
-
-
+By Jacob Williams | July 23, 2025
 
 ## j’me’: Language Instructor, Chaplain
 
@@ -28,62 +19,19 @@ By <a href="/archives/" rel="author" title="Chapter archives">Jacob Williams</a>
 >
 > — j’me’, Chaplain of the *Kitty Hawk*
 
-
 ------------------------------------------------------------------------
 
 ## Klingon Language Notes
 
 The following PDF files by j’me’ should give you a solid footing for basic Klingon.
 
-
-
-
-<a href="/files/klingon/Klingon%20Pronunciation.pdf" target="_blank" rel="noreferrer noopener">Klingon Pronunciation</a>
-
-
-
-
-
-<a href="/files/klingon/Curse-Warfare.pdf" target="_blank" rel="noreferrer noopener">Curse Warfare</a>
-
-
-
-
-
-
-<a href="/files/klingon/Similar-Opposite-Words.pdf" target="_blank" rel="noreferrer noopener">Similar &amp; Opposite Words</a>
-
-
-
-
-
-
-<a href="/files/klingon/Class-Notes.pdf" target="_blank" rel="noreferrer noopener">Class Notes</a>
-
-
-
-
-
-
-<a href="/files/klingon/The-Cosmos.pdf" target="_blank" rel="noreferrer noopener">The Cosmos</a>
-
-
-
-
-
-
-<a href="/files/klingon/Shipboard-Terms.pdf" target="_blank" rel="noreferrer noopener">Shipboard Terms</a>
-
-
-
-
-
-
-<a href="/files/klingon/Family-Body-Parts.pdf" target="_blank" rel="noreferrer noopener">Family &amp; Body Parts</a>
-
-
-
-
+- [Klingon Pronunciation](/files/klingon/Klingon%20Pronunciation.pdf)
+- [Curse Warfare](/files/klingon/Curse-Warfare.pdf)
+- [Similar & Opposite Words](/files/klingon/Similar-Opposite-Words.pdf)
+- [Class Notes](/files/klingon/Class-Notes.pdf)
+- [The Cosmos](/files/klingon/The-Cosmos.pdf)
+- [Shipboard Terms](/files/klingon/Shipboard-Terms.pdf)
+- [Family & Body Parts](/files/klingon/Family-Body-Parts.pdf)
 
 For more advanced study, see the following books by Marc Okrand, the inventor of Klingon (Amazon links):
 
@@ -106,10 +54,7 @@ For more advanced study, see the following books by Marc Okrand, the inventor of
 </figure>
 
 
-
-<a href="/files/klingon/Change-OF-Command-Ceremony-Klingon-Blessingh.pdf" target="_blank" rel="noreferrer noopener">Change of Command Ceremony Blessing</a>
-
-
+[Change of Command Ceremony Blessing](/files/klingon/Change-OF-Command-Ceremony-Klingon-Blessingh.pdf)
 
 ------------------------------------------------------------------------
 
@@ -117,23 +62,5 @@ For more advanced study, see the following books by Marc Okrand, the inventor of
 
 Courtesy of the Chaplain, enjoy some fonts from the world of *Star Trek*—and some from a strange land called “Middle-earth”!
 
-
-
-[Star Trek](/files/fonts/Star-Trek.zip)<a href="/files/fonts/Star-Trek.zip" download="">Download Star Trek fonts (zip)</a>
-
-
-
-[Tolkien](/files/fonts/Tolkien.zip)<a href="/files/fonts/Tolkien.zip" download="">Download Tolkien fonts (zip)</a>
-
-
-
-
-
-
-
-<a href="/archives/change-of-command/" rel="prev" title="Change of Command"><span aria-hidden="true"><span aria-hidden="true"></span> Previous</span></a>
-
-Change of Command
-
-
-
+- [Download Star Trek fonts (zip)](/files/fonts/Star-Trek.zip)
+- [Download Tolkien fonts (zip)](/files/fonts/Tolkien.zip)

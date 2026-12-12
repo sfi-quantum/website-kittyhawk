@@ -1,5 +1,33 @@
+// Media links (photos, PDFs, audio/video, archives) open in a new tab by default;
+// other links keep normal browser behavior.
+const MEDIA_HREF = /\.(jpe?g|png|gif|svg|webp|avif|pdf|mp3|m4a|wav|ogg|mp4|webm|mov|zip)([?#]|$)/i;
+const isMedia = (href) => MEDIA_HREF.test((href || '').split(/[?#]/)[0]);
+// shortcut: matches double-quoted href only, as all site content uses; widen the pattern if single-quoted HTML ever appears
+const tabMediaAnchors = (html) => html.replace(/<a\b[^>]*\bhref="([^"]+)"[^>]*>/gi, (tag, href) =>
+  !/\btarget=/i.test(tag) && isMedia(href) ? `${tag.slice(0, -1)} target="_blank" rel="noopener">` : tag);
+
 export default function (eleventyConfig) {
   eleventyConfig.ignores.add('README.md');
+  // Applies the new-tab default to Markdown links and to raw-HTML anchors (figure/figure
+  // galleries, tables) where Markdown link syntax can't be used without breaking rendering
+  eleventyConfig.amendLibrary('md', (md) => {
+    md.core.ruler.after('inline', 'media-new-tab', (state) => {
+      for (const token of state.tokens) {
+        if (token.type === 'html_block') {
+          token.content = tabMediaAnchors(token.content);
+        } else if (token.type === 'inline') {
+          for (const child of token.children || []) {
+            if (child.type === 'link_open' && isMedia(child.attrGet('href'))) {
+              child.attrSet('target', '_blank');
+              child.attrSet('rel', 'noopener');
+            } else if (child.type === 'html_inline') {
+              child.content = tabMediaAnchors(child.content);
+            }
+          }
+        }
+      }
+    });
+  });
   // layout comes from the per-directory *.json data files
   eleventyConfig.addPassthroughCopy({ files: 'files', fonts: 'fonts' });
   eleventyConfig.addPassthroughCopy('styles.css');

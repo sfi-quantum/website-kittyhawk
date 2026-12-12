@@ -4,7 +4,7 @@ slug: 'cd'
 permalink: '/media/audio/cd/'
 ---
 
-**This story takes place sometime during season five or six of the *Voyager* series. Please** <a href="mailto:sfi.usskittyhawk@gmail.com" target="_new"><strong>contact us</strong></a> **with any comments you have about the recording.**
+**This story takes place sometime during season five or six of the *Voyager* series. Please** [**contact us**](mailto:sfi.usskittyhawk@gmail.com) **with any comments you have about the recording.**
 
 **Download**
 
