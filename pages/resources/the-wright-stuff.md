@@ -7,6 +7,9 @@ permalink: "/resources/the-wright-stuff/"
 
 Our newsletter, *The Wright Stuff*, has been in continuous production since 1990. Below is the complete digital archive, from the first issue in February 1990 to the present.
 
+<details>
+<summary>2020s</summary>
+
 ## 2025
 
 - [March](/files/the-wright-stuff/2025-03.pdf)
@@ -38,6 +41,12 @@ Our newsletter, *The Wright Stuff*, has been in continuous production since 1990
 - [June](/files/the-wright-stuff/2020-06.pdf)
 - [April](/files/the-wright-stuff/2020-04.pdf)
 - [February](/files/the-wright-stuff/2020-02.pdf)
+
+</details>
+
+<details>
+<summary>2010s</summary>
+
 
 ## 2019
 
@@ -129,6 +138,12 @@ Our newsletter, *The Wright Stuff*, has been in continuous production since 1990
 - [April](/files/the-wright-stuff/2010-04.pdf)
 - [February](/files/the-wright-stuff/2010-02.pdf)
 
+</details>
+
+<details>
+<summary>2000s</summary>
+
+
 ## 2009
 
 - [December](/files/the-wright-stuff/2009-12.pdf)
@@ -216,6 +231,12 @@ Our newsletter, *The Wright Stuff*, has been in continuous production since 1990
 - [June](/files/the-wright-stuff/2000-06.pdf)
 - [April](/files/the-wright-stuff/2000-04.pdf)
 - [February](/files/the-wright-stuff/2000-02.pdf)
+
+</details>
+
+<details>
+<summary>1990s</summary>
+
 
 ## 1999
 
@@ -306,3 +327,5 @@ Our newsletter, *The Wright Stuff*, has been in continuous production since 1990
 - [June](/files/the-wright-stuff/1990-06.pdf)
 - [April](/files/the-wright-stuff/1990-04.pdf)
 - [February](/files/the-wright-stuff/1990-02.pdf)
+
+</details>

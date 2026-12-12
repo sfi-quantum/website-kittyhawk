@@ -96,19 +96,33 @@ header.site nav ul ul {
   text-transform: none;
   letter-spacing: 0.01em;
 }
-header.site nav li:hover > ul,
-header.site nav li:focus-within > ul { display: block; }
+/* Hover/focus opening only where a pointer can actually hover; on touch the nav buttons toggle */
+@media (hover: hover) {
+  header.site nav li:hover > ul,
+  header.site nav li:focus-within > ul { display: block; }
+}
 header.site nav ul ul a { display: block; padding: 0.35rem 0.9rem; }
 header.site nav ul ul a:hover,
 header.site nav ul ul a.active { background: rgba(255, 255, 255, 0.07); }
 /* Third-level flyouts open to the side */
 header.site nav ul ul ul { top: -0.4rem; left: 100%; }
 
-/* Touch devices can't hover: stack submenus in place, expanded, on small/no-hover screens */
+header.site nav button {
+  font: inherit;
+  color: var(--fg);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+/* The ▾ disclosure only appears where hover can't be used (see the touch block below) */
+header.site nav .nav-toggle { display: none; }
+
+/* Touch devices can't hover: stack submenus, collapsed, opened by tapping the heading or ▾ */
 @media (hover: none), (max-width: 48em) {
   header.site nav > ul { display: block; }
   header.site nav ul ul {
-    display: block;
+    display: none;
     position: static;
     min-width: 0;
     margin: 0.1rem 0 0.35rem;
@@ -117,7 +131,9 @@ header.site nav ul ul ul { top: -0.4rem; left: 100%; }
     border: 0;
     box-shadow: none;
   }
-  header.site nav ul ul a { padding: 0.2rem 0; }
+  header.site nav li.open > ul { display: block; }
+  header.site nav ul ul a { display: block; padding: 0.2rem 0; }
+  header.site nav .nav-toggle { display: inline-block; padding: 0.25rem 0.5rem; }
 }
 
 main {

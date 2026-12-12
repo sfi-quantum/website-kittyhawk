@@ -22,7 +22,7 @@
     { "label": "tlhIngan Hol: The Klingon Language", "url": "/archives/the-klingon-language/", "children": [
       { "label": "Klingon Language Classes", "url": "/media/klingon/" }
     ]},
-    { "label": "The Wright Stuff", "url": "/resources/the-wright-stuff/" }
+    { "label": "Newsletter: The Wright Stuff", "url": "/resources/the-wright-stuff/" }
   ]},
   { "label": "The Archives", "url": "/archives/", "children": [
     { "label": "Volunteer Missions", "url": "/archives/volunteer/", "children": [

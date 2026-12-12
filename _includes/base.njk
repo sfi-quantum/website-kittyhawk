@@ -3,7 +3,7 @@
 <ul>
   {%- for item in items %}
   <li{% if item.children %} class="has-sub"{% endif %}>
-    {%- if item.url %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>{% else %}<span class="nav-parent">{{ item.label }}</span>{% endif %}
+    {%- if item.url %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>{% if item.children %} <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Toggle {{ item.label }} submenu">&#9662;</button>{% endif %}{% elif item.children %}<button type="button" class="nav-parent" aria-expanded="false">{{ item.label }}</button>{% else %}<span class="nav-parent">{{ item.label }}</span>{% endif %}
     {%- if item.children %}{{ navMenu(item.children) }}{% endif %}
   </li>
   {%- endfor %}
@@ -35,5 +35,13 @@
     {{ content | safe }}
   </main>
   <footer>{{ site.footer | safe }}</footer>
+  <script>
+    // Submenus open on hover (see styles.css); on touch there is no hover, so tap toggles them
+    document.querySelectorAll('header.site nav button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        b.setAttribute('aria-expanded', String(b.closest('li').classList.toggle('open')));
+      });
+    });
+  </script>
 </body>
 </html>
