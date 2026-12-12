@@ -7,8 +7,8 @@ Static rebuild of the former WordPress site (usskittyhawk.sfi.org), using
 
 ```sh
 npm install
+npm run build  # -> builds to _site/, which is not saved in the repository
 npm start      # dev server with reload
-npm run build  # -> _site/
 ```
 
 ## Layout
@@ -23,14 +23,6 @@ npm run build  # -> _site/
 
 Permalinks are declared per-file in front matter and mirror the old site, e.g.
 `/archives/volunteer/unc-tv/2010s/`.
-
-## Provenance / regeneration
-
-Content was extracted from `../2025-04-19_kittyhawk-website-dump.xml`
-(WordPress export) plus a Wayback Machine dump, by the scripts in
-`../tools/` (`extract_wxr.py`, `manifest_html.py`, `extract_html.py`,
-`rewrite.py`). Text is preserved verbatim; only markup was converted
-(HTML → Markdown) and image/link URLs rewritten.
 
 ## Notes
 
