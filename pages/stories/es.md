@@ -14,6 +14,6 @@ Recently, I dusted it off (literally) and finished it. It takes a look at a diff
 
 Anyway, I hope you enjoy it regardless of which *Trek* is your favorite.
 
-PS: I have a *Voyager* story in the works... but first will be "[Final Mission](/media/stories/final/)." [Editor's note: *Final Mission* will start with the Jan/Feb 2019 issue of [The Wright Stuff](/archives/the-wright-stuff/) and continue with monthly(!) installments.]
+PS: I have a *Voyager* story in the works... but first will be "[Final Mission](/media/stories/final/)." [Editor's note: *Final Mission* will start with the Jan/Feb 2019 issue of [The Wright Stuff](/resources/the-wright-stuff/) and continue with monthly(!) installments.]
 
 *-- Brad McDonald*

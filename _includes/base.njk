@@ -1,4 +1,14 @@
 <!doctype html>
+{% macro navMenu(items) %}
+<ul>
+  {%- for item in items %}
+  <li{% if item.children %} class="has-sub"{% endif %}>
+    {%- if item.url %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>{% else %}<span class="nav-parent">{{ item.label }}</span>{% endif %}
+    {%- if item.children %}{{ navMenu(item.children) }}{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{% endmacro %}
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -15,9 +25,7 @@
       <span>USS <em>Kitty Hawk</em><small>NCC-1659 &middot; STARFLEET International</small></span>
     </a>
     <nav>
-      {%- for item in nav %}
-      <a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>
-      {%- endfor %}
+      {{ navMenu(nav) }}
     </nav>
   </header>
   <main>

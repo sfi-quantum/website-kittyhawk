@@ -56,9 +56,6 @@ header.site .brand small {
 }
 
 header.site nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.15rem 1.1rem;
   margin-top: 1rem;
   padding: 0.6rem 0;
   border-top: 1px solid var(--line);
@@ -68,10 +65,60 @@ header.site nav {
   text-transform: uppercase;
   letter-spacing: 0.07em;
 }
-
+header.site nav > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 header.site nav a { color: var(--fg); text-decoration: none; }
 header.site nav a:hover,
 header.site nav a.active { color: var(--accent); }
+header.site nav .nav-parent { color: var(--fg); }
+
+/* Nested dropdown menus — open on hover or keyboard focus */
+header.site nav li { position: relative; }
+header.site nav ul ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 16rem;
+  margin: 0;
+  padding: 0.3rem 0;
+  list-style: none;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  z-index: 30;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+header.site nav li:hover > ul,
+header.site nav li:focus-within > ul { display: block; }
+header.site nav ul ul a { display: block; padding: 0.35rem 0.9rem; }
+header.site nav ul ul a:hover,
+header.site nav ul ul a.active { background: rgba(255, 255, 255, 0.07); }
+/* Third-level flyouts open to the side */
+header.site nav ul ul ul { top: -0.4rem; left: 100%; }
+
+/* Touch devices can't hover: stack submenus in place, expanded, on small/no-hover screens */
+@media (hover: none), (max-width: 48em) {
+  header.site nav > ul { display: block; }
+  header.site nav ul ul {
+    display: block;
+    position: static;
+    min-width: 0;
+    margin: 0.1rem 0 0.35rem;
+    padding: 0 0 0 1.1rem;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+  header.site nav ul ul a { padding: 0.2rem 0; }
+}
 
 main {
   max-width: 58rem;

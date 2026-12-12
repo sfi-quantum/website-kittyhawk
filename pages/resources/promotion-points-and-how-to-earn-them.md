@@ -3,8 +3,6 @@ title: "Promotion Points and How to Earn Them"
 date: 2024-09-14
 slug: "promotion-points-and-how-to-earn-them"
 permalink: "/promotion-points-and-how-to-earn-them/"
-draft: true
-disabled: true
 ---
 
 Promotion points are how we reward you for service to the community and for commitment to the *Kitty Hawk* and to STARFLEET. As you accumulate points, you will increase in rank. Of course, these ranks are only for fun: a Captain or Colonel has no authority over a Crewmate or Corporal, and every member of the crew is due equal respect. But they're an immediate mark showing a long record of living the STARFLEET tradition, and many of us wear our ranks with pride.

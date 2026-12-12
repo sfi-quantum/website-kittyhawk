@@ -1,12 +1,34 @@
 [
   { "label": "Home", "url": "/" },
-  { "label": "About Us", "url": "/about/" },
-  { "label": "Command Staff", "url": "/command-staff/" },
-  { "label": "Community Service", "url": "/community-service/" },
-  { "label": "Events", "url": "/events/" },
-  { "label": "Props", "url": "/props/" },
-  { "label": "Handbook", "url": "/handbook/" },
-  { "label": "Archives", "url": "/archives/" },
-  { "label": "Join STARFLEET", "url": "/join-starfleet/" },
-  { "label": "Media Archive", "url": "/media/" }
+  { "label": "Who We Are", "children": [
+    { "label": "About Us", "url": "/about/" },
+    { "label": "Command Staff", "url": "/command-staff/" },
+    { "label": "STARFLEET International", "url": "/sfi/" }
+  ]},
+  { "label": "What We Do", "children": [
+    { "label": "Community Service", "url": "/community-service/" },
+    { "label": "Conventions", "url": "/cons/" },
+    { "label": "Upcoming Events", "url": "/events/" }
+  ]},
+  { "label": "Resources", "children": [
+    { "label": "Distress Signal", "url": "/distress-signal/" },
+    { "label": "The Kitty Hawk Handbook", "url": "/handbook/", "children": [
+      { "label": "Promotion Points and How to Earn Them", "url": "/promotion-points-and-how-to-earn-them/" }
+    ]},
+    { "label": "Props", "url": "/props/", "children": [
+      { "label": "Guardian of Forever", "url": "/props/guardian-of-forever/" },
+      { "label": "Two-Man Transporter", "url": "/props/two-man-transporter/" }
+    ]},
+    { "label": "tlhIngan Hol: The Klingon Language", "url": "/archives/the-klingon-language/", "children": [
+      { "label": "Klingon Language Classes", "url": "/media/klingon/" }
+    ]},
+    { "label": "The Wright Stuff", "url": "/resources/the-wright-stuff/" }
+  ]},
+  { "label": "The Archives", "url": "/archives/", "children": [
+    { "label": "Volunteer Missions", "url": "/archives/volunteer/", "children": [
+      { "label": "UNC-TV", "url": "/archives/volunteer/unc-tv/" },
+      { "label": "Adopt-A-Highway", "url": "/archives/volunteer/adopt-a-highway/" },
+      { "label": "Artsplosure", "url": "/archives/volunteer/artsplosure/" }
+    ]}
+  ]}
 ]
