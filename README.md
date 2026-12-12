@@ -17,7 +17,6 @@ npm run build  # -> _site/
 |-------------|-------------------------------------------------------------------|
 | `pages/`    | All web pages. Top level: home + main pages (`/about/`, `/props/...`). Subfolders: `archives/` (posts + hub), `stories/`, `media/` (stories, books, audio, Klingon sections), `events/`, `handbook/`, `props/`. Per-file permalinks keep URLs stable regardless of source location |
 | `files/`    | All served assets, by theme: `photos/` (site images), `klingon/` (class PDFs, chant, ceremony), `audio/command-decision/` (mp3s), `fonts/` (downloadable font zips); the handbook PDF sits at the root. Copied verbatim to `_site/files/` |
-| `media/`    | Unserved originals only (Klingon source video + Jme 2017 photo) — not copied to `_site` |
 | `fonts/`    | Eurostile webfont used by `styles.css`                            |
 | `_data/`    | `nav.json` (menu), `site.json` (title/footer), `eleventyComputed.js` (drafts) |
 | `_includes/`| `base.njk` layout                                                  |
