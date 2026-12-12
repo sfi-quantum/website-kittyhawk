@@ -6,31 +6,19 @@ permalink: '/archives/region-one-summit-2026/'
 tags: ["post"]
 ---
 
-<div id="main" role="main">
 
-<div>
 
 # Region One (First Fleet) Summit 2026
 
-</div>
 
-<div>
 
-<div>
 
-<div>
 
-<div>
 
-<div>
 
-<div>
 
-<div>
 
-<div>
 
-<div>
 
 Dear Region One and STARFLEET Members,
 
@@ -70,26 +58,14 @@ Links:
 
 Things to do in Raleigh (Link Coming)
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
-<div style="display: none;">
 
-</div>
 
-</div>
 
-</div>

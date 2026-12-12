@@ -7,9 +7,7 @@ permalink: "/command-staff/"
 
 In charge of the *Kitty Hawk* are our Commanding Officer (CO) and Executive Officer (XO); you can reach out to them with any questions about the club. Contact our Events Coordinator for questions related to community service, conventions, or other events!
 
-<div>
 
-<div>
 
 ### Commanding Officer
 
@@ -22,9 +20,7 @@ Call sign: "Honey Badger"
 
 <sfi.usskittyhawk@gmail.com>
 
-</div>
 
-<div>
 
 ### Executive Officer
 
@@ -36,9 +32,7 @@ CDR Brian Grisham
 
 <bgstarfleet@gmail.com>
 
-</div>
 
-<div>
 
 ### Events Coordinator
 
@@ -50,6 +44,4 @@ LTJG Jenna Williams
 
 <sfi.usskittyhawkevents@gmail.com>
 
-</div>
 
-</div>

@@ -6,250 +6,155 @@ permalink: '/media/trek-watch-order/'
 
 Over the last couple of years, this question has been asked several times --
 
-<div>
 
-In What Order Should I Watch *Trek*?
+> In What Order Should I Watch *Trek*?
 
-</div>
 
 The general recommendation has been to watch in (mainly) the order in which it was produced / broadcast / released. It can also be watched in the Trekverse chronological order -- but this gets tricky because new pre-*TOS* shows are being released.
 
 The second pair of lists gives both options, with the third list block showing how to "properly" watch the last two *TOS* movies; the last part of *TNG* (plus most of the movies); all of *DS9*; and most of *VOY*. Not shown is the reboot series of movies, which would best be seen before *PIC* Season 1.
 
-<table class="cols-3"><colgroup>
-<col />
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td>Series Abbreviations<br />
-(in alphabetical order)
-<ul>
-<li>ACAD - Academy</li>
-<li>DISCO - Discovery</li>
-<li>DS9 - Deep Space Nine</li>
-<li>ENT - Enterprise</li>
-<li>LD - Lower Decks</li>
-<li>PIC - Picard</li>
-<li>PROD - Prodigy</li>
-<li>S31 - Section 31 movie</li>
-<li>SH - Short Treks</li>
-<li>SNW - Strange New Worlds</li>
-<li>TAS - The Animated Series</li>
-<li>TNG - The Next Generation, including four movies</li>
-<li>TOS - The Original Series, including six movies</li>
-<li>VOY - Voyager</li>
-</ul></td>
-<td width="15"></td>
-<td>With all this material, just how many hours <em>is</em> this?<br />
-(Shown in order of series primieres.)
-<table class="cols-3"><colgroup>
-<col />
-<col />
-<col />
-</colgroup>
-<thead>
-<tr>
-<th>Series</th>
-<th>Season<br />
-breakdown</th>
-<th class="right">Series<br />
-Total (Hr)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>TOS</td>
-<td>1+29+26+24</td>
-<td class="right">80</td>
-</tr>
-<tr>
-<td>TAS</td>
-<td>16+6 (30min)</td>
-<td class="right">11</td>
-</tr>
-<tr>
-<td>TOS Movies   </td>
-<td>6(2h)</td>
-<td class="right">12</td>
-</tr>
-<tr>
-<td>TNG</td>
-<td>26+22+26+26<br />
-+26+26+26</td>
-<td class="right">178</td>
-</tr>
-<tr>
-<td>TNG Movies  </td>
-<td>4 (2h)</td>
-<td class="right">8</td>
-</tr>
-<tr>
-<td>DS9</td>
-<td>20+26+26+26<br />
-+26+26+26</td>
-<td class="right">176</td>
-</tr>
-<tr>
-<td>VOY</td>
-<td>16+26+26+26+<br />
-+26+26+26</td>
-<td class="right">172</td>
-</tr>
-<tr>
-<td>ENT</td>
-<td>26+26+24+22</td>
-<td class="right">98</td>
-</tr>
-<tr>
-<td>DISCO</td>
-<td>15+14+13+13+10</td>
-<td class="right">65</td>
-</tr>
-<tr>
-<td>SH</td>
-<td>66min per season</td>
-<td class="right">2</td>
-</tr>
-<tr>
-<td>PIC</td>
-<td>10+10+10</td>
-<td class="right">30</td>
-</tr>
-<tr>
-<td>LD</td>
-<td>10+10+10+^10 (30min)</td>
-<td class="right">20</td>
-</tr>
-<tr>
-<td>PROD</td>
-<td>20+^20 (30min)</td>
-<td class="right">20</td>
-</tr>
-<tr>
-<td>SNW</td>
-<td>10+10+^10+^10</td>
-<td class="right">20</td>
-</tr>
-<tr>
-<td>S31</td>
-<td>2h</td>
-<td class="right">1</td>
-</tr>
-<tr>
-<td>ACAD</td>
-<td>^10 (?)</td>
-<td class="right">10</td>
-</tr>
-</tbody><tfoot>
-<tr>
-<td colspan="2">TOTAL</td>
-<td class="right">^^903</td>
-</tr>
-</tfoot>
-&#10;</table>
-^planned, but not yet released<br />
-^^through mid(?)-2025, and if episode counts are right</td>
-</tr>
-</tbody>
-</table>
+<details>
+<summary> Series Abbreviations (in alphabetical order) </summary>
 
-<table class="cols-2"><colgroup>
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td>By Broadcast/Release Date
-<ol>
-<li>TOS Pilot 1 - The Cage</li>
-<li>TOS Pilot 2 - Where No Man Has Gone Before</li>
-<li>TOS Seasons 1-3</li>
-<li>TAS Seasons 1-2</li>
-<li><em>Star Trek: The Motion Picture</em></li>
-<li><em>Star Trek II: The Wrath of Khan</em></li>
-<li><em>Star Trek III: The Search for Spock</em></li>
-<li><em>Star Trek IV: The Voyage Home</em></li>
-<li><em>Star Trek V: The Final Frontier</em></li>
-<li>TNG Seasons 1-4</li>
-<li>TNG Season 5 / <em>Star Trek VI: The Undiscovered Country</em> (see below)</li>
-<li>TNG Season 6-7 / DS9 Season 1-2 (see below)</li>
-<li>DS9 Season 3 / VOY Season 1 / <em>Star Trek: Generations</em> (see below)</li>
-<li>DS9 Season 4 / VOY Season 2 (see below)</li>
-<li>DS9 Season 5 / VOY Season 3 / <em>Star Trek: First Contact</em> (see below)</li>
-<li>DS9 Season 6 / VOY Season 4 (see below)</li>
-<li>DS9 Season 7 / VOY Season 5 / <em>Star Trek: Insurrection</em> (see below)</li>
-<li>VOY Seasons 6-7</li>
-<li><em>Star Trek: Nemesis</em></li>
-<li>ENT Seasons 1-4</li>
-<li>DS9 Documentary "What We Left Behind"</li>
-<li>DISCO Season 1</li>
-<li>SH Season 1 (4 episodes)</li>
-<li>DISCO Season 2</li>
-<li>SH Season 2 (6 episodes)</li>
-<li>PIC Season 1</li>
-<li>LD Season 1</li>
-<li>DISCO Season 3</li>
-<li>LD Season 2</li>
-<li>PROD Season 1 (episodes 1-5)</li>
-<li>DISCO Season 4 (episodes 1-7)</li>
-<li>PROD Season 1 (episodes 6-10)</li>
-<li>DISCO Season 4 (episodes 8-13)</li>
-<li>PIC Season 2</li>
-<li>SNW Season 1</li>
-<li>LD Season 3</li>
-<li>PROD Season 1 (episodes 11-20)</li>
-<li>PIC Season 3</li>
-<li>SNW Season 2</li>
-<li>LD Season 4</li>
-<li>DISCO Season 5</li>
-<li>PROD Season 2</li>
-<li>LD Season 5</li>
-<li>also have ACAD-1, S31 movie, SNW-3, and SNW-4 (no dates yet)</li>
-<li><em>To Be Continued...</em></li>
-</ol></td>
-<td>By Trekverse Date
-<ol>
-<li>ENT Seasons 1-4</li>
-<li>TOS Pilot 1 - The Cage</li>
-<li>DISCO Season 1</li>
-<li>SH Season 1 (4 episodes)</li>
-<li>DISCO Season 2</li>
-<li>SH Season 2 (episodes 1-5)</li>
-<li>SNW Seasons 1-2 (plus 3-4 once they're release)</li>
-<li>TOS Pilot 2 - Where No Man Has Gone Before</li>
-<li>TOS Seasons 1-3</li>
-<li>TAS Seasons 1-2</li>
-<li><em>Star Trek: The Motion Picture</em></li>
-<li><em>Star Trek II: The Wrath of Khan</em></li>
-<li><em>Star Trek III: The Search for Spock</em></li>
-<li><em>Star Trek IV: The Voyage Home</em></li>
-<li><em>Star Trek V: The Final Frontier</em></li>
-<li><em>Star Trek VI: The Undiscovered Country</em></li>
-<li><em>Star Trek: Generations</em> until <em>Enterprise</em>-B is damaged</li>
-<li>TNG Seasons 1-5</li>
-<li>TNG Season 6-7 / DS9 Season 1-2 (see below)</li>
-<li>DS9 Season 3 / VOY Season 1 / <em>Star Trek: Generations</em> (see below)</li>
-<li>DS9 Season 4 / VOY Season 2 (see below)</li>
-<li>DS9 Season 5 / VOY Season 3 / <em>Star Trek: First Contact</em> (see below)</li>
-<li>DS9 Season 6 / VOY Season 4 (see below)</li>
-<li>DS9 Season 7 / VOY Season 5 / <em>Star Trek: Insurrection</em> (see below)</li>
-<li>VOY - Seasons 6-7</li>
-<li><em>Star Trek: Nemesis</em></li>
-<li>DS9 Documentary "What We Left Behind"</li>
-<li>LD - Season 1-5</li>
-<li>SH - Season 2 (episode 6)</li>
-<li>PROD - Seasons 1-2</li>
-<li>PIC - Seasons 1-3</li>
-<li>DISCO - Seasons 3-5</li>
-<li><em>To Be Continued...</em></li>
-</ol></td>
-</tr>
-</tbody>
-</table>
+- ACAD - Academy
+- DISCO - Discovery
+- DS9 - Deep Space Nine
+- ENT - Enterprise
+- LD - Lower Decks
+- PIC - Picard
+- PROD - Prodigy
+- S31 - Section 31 movie
+- SH - Short Treks
+- SNW - Strange New Worlds
+- TAS - The Animated Series
+- TNG - The Next Generation, including four movies
+- TOS - The Original Series, including six movies
+- VOY - Voyager
 
-Overlapping Order for TOS Movies/TNG/DS9/VOY
+</details>
+
+<details>
+<summary>With all this material, just how many hours <em>is</em> this? (Shown in order of series primieres.)</summary>
+
+| Series | Season breakdown | Series Total (Hr) |
+| --- | --- | ---: |
+| TOS | 1+29+26+24 | 80 |
+| TAS | 16+6 (30min) | 11 |
+| TOS Movies | 6(2h) | 12 |
+| TNG | 26+22+26+26 +26+26+26 | 178 |
+| TNG Movies | 4 (2h) | 8 |
+| DS9 | 20+26+26+26 +26+26+26 | 176 |
+| VOY | 16+26+26+26+ +26+26+26 | 172 |
+| ENT | 26+26+24+22 | 98 |
+| DISCO | 15+14+13+13+10 | 65 |
+| SH | 66min per season | 2 |
+| PIC | 10+10+10 | 30 |
+| LD | 10+10+10+^10 (30min) | 20 |
+| PROD | 20+^20 (30min) | 20 |
+| SNW | 10+10+^10+^10 | 20 |
+| S31 | 2h | 1 |
+| ACAD | ^10 (?) | 10 |
+| TOTAL |  | ^^903 |
+
+^planned, but not yet released
+
+^^through mid(?)-2025, and if episode counts are right
+
+</details>
+
+<details>
+<summary>By Broadcast/Release Date</summary>
+
+1. TOS Pilot 1 - The Cage
+2. TOS Pilot 2 - Where No Man Has Gone Before
+3. TOS Seasons 1-3
+4. TAS Seasons 1-2
+5. *Star Trek: The Motion Picture*
+6. *Star Trek II: The Wrath of Khan*
+7. *Star Trek III: The Search for Spock*
+8. *Star Trek IV: The Voyage Home*
+9. *Star Trek V: The Final Frontier*
+10. TNG Seasons 1-4
+11. TNG Season 5 / *Star Trek VI: The Undiscovered Country* (see below)
+12. TNG Season 6-7 / DS9 Season 1-2 (see below)
+13. DS9 Season 3 / VOY Season 1 / *Star Trek: Generations* (see below)
+14. DS9 Season 4 / VOY Season 2 (see below)
+15. DS9 Season 5 / VOY Season 3 / *Star Trek: First Contact* (see below)
+16. DS9 Season 6 / VOY Season 4 (see below)
+17. DS9 Season 7 / VOY Season 5 / *Star Trek: Insurrection* (see below)
+18. VOY Seasons 6-7
+19. *Star Trek: Nemesis*
+20. ENT Seasons 1-4
+21. DS9 Documentary "What We Left Behind"
+22. DISCO Season 1
+23. SH Season 1 (4 episodes)
+24. DISCO Season 2
+25. SH Season 2 (6 episodes)
+26. PIC Season 1
+27. LD Season 1
+28. DISCO Season 3
+29. LD Season 2
+30. PROD Season 1 (episodes 1-5)
+31. DISCO Season 4 (episodes 1-7)
+32. PROD Season 1 (episodes 6-10)
+33. DISCO Season 4 (episodes 8-13)
+34. PIC Season 2
+35. SNW Season 1
+36. LD Season 3
+37. PROD Season 1 (episodes 11-20)
+38. PIC Season 3
+39. SNW Season 2
+40. LD Season 4
+41. DISCO Season 5
+42. PROD Season 2
+43. LD Season 5
+44. also have ACAD-1, S31 movie, SNW-3, and SNW-4 (no dates yet)
+45. *To Be Continued...*
+
+</details>
+
+<details>
+<summary>By Trekverse Date</summary>
+
+1. ENT Seasons 1-4
+2. TOS Pilot 1 - The Cage
+3. DISCO Season 1
+4. SH Season 1 (4 episodes)
+5. DISCO Season 2
+6. SH Season 2 (episodes 1-5)
+7. SNW Seasons 1-2 (plus 3-4 once they're release)
+8. TOS Pilot 2 - Where No Man Has Gone Before
+9. TOS Seasons 1-3
+10. TAS Seasons 1-2
+11. *Star Trek: The Motion Picture*
+12. *Star Trek II: The Wrath of Khan*
+13. *Star Trek III: The Search for Spock*
+14. *Star Trek IV: The Voyage Home*
+15. *Star Trek V: The Final Frontier*
+16. *Star Trek VI: The Undiscovered Country*
+17. *Star Trek: Generations* until *Enterprise*-B is damaged
+18. TNG Seasons 1-5
+19. TNG Season 6-7 / DS9 Season 1-2 (see below)
+20. DS9 Season 3 / VOY Season 1 / *Star Trek: Generations* (see below)
+21. DS9 Season 4 / VOY Season 2 (see below)
+22. DS9 Season 5 / VOY Season 3 / *Star Trek: First Contact* (see below)
+23. DS9 Season 6 / VOY Season 4 (see below)
+24. DS9 Season 7 / VOY Season 5 / *Star Trek: Insurrection* (see below)
+25. VOY - Seasons 6-7
+26. *Star Trek: Nemesis*
+27. DS9 Documentary "What We Left Behind"
+28. LD - Season 1-5
+29. SH - Season 2 (episode 6)
+30. PROD - Seasons 1-2
+31. PIC - Seasons 1-3
+32. DISCO - Seasons 3-5
+33. *To Be Continued...*
+
+</details>
+
+<details>
+<summary> Overlapping Order for TOS Movies/TNG/DS9/VOY </summary>
 
 - TNG-S5-E1 - Redemption, Part II
 - TNG-S5-E2 - Darmok
@@ -625,3 +530,5 @@ Overlapping Order for TOS Movies/TNG/DS9/VOY
 - DS9-S7-E24 - The Dogs of War
 - VOY-S5-E26 - Equinox, Part I
 - DS9-S7-E25+26 - What You Leave Behind (2 parts)
+
+</details>

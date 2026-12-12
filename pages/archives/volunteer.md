@@ -7,15 +7,15 @@ permalink: "/archives/volunteer/"
 
 Browse the archives from successful away missions (volunteer service projects), such as:
 
-## <a href="/archives/volunteer/unc-tv/">UNC-TV</a>
+## [UNC-TV](/archives/volunteer/unc-tv/)
 
-We have a long tradition of manning phone banks for UNC-TV (PBS North Carolina), and <a href="/archives/volunteer/unc-tv/">pictures to match</a>!
+We have a long tradition of manning phone banks for UNC-TV (PBS North Carolina), and [pictures to match](/archives/volunteer/unc-tv/)!
 
-## <a href="/archives/volunteer/adopt-a-highway/">Adopt-A-Highway</a>
+## [Adopt-A-Highway](/archives/volunteer/adopt-a-highway/)
 
 A more recent addition to the *Kitty Hawk*'s service portfolio. As soon as our sign is up, we'll put a picture here!
 
-## <a href="/archives/volunteer/artsplosure/">Artsplosure</a>
+## [Artsplosure](/archives/volunteer/artsplosure/)
 
 We've been volunteering at Raleigh's premier outdoor arts and crafts festival since 2018.
 
@@ -25,7 +25,6 @@ We've been volunteering at Raleigh's premier outdoor arts and crafts festival si
 
 Duke Children's Hospital Miracle Network
 
-<div>
 
 #### 1998
 
@@ -69,7 +68,6 @@ Duke Children's Hospital Miracle Network
 </figure>
 </figure>
 
-</div>
 
 Flea Market Fundraiser 2005
 

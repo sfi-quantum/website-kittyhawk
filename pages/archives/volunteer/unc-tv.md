@@ -14,36 +14,28 @@ The *Kitty Hawk* has volunteered at the fund drive for [UNC-TV (PBS North Caroli
 
 ------------------------------------------------------------------------
 
-<div>
 
-<div>
 
-## <a href="/archives/volunteer/unc-tv/1990s/">1990–1999</a>
+## [1990–1999](/archives/volunteer/unc-tv/1990s/)
 
 <figure>
 <a href="/archives/volunteer/unc-tv/1990s/"><img src="/files/photos/1999-unctv_1.jpg" /></a>
 </figure>
 
-</div>
 
-<div>
 
-## <a href="/archives/volunteer/unc-tv/2000s/">2000–2009</a>
+## [2000–2009](/archives/volunteer/unc-tv/2000s/)
 
 <figure>
 <a href="/archives/volunteer/unc-tv/2000s/"><img src="/files/photos/2001-unctv_10.jpg" /></a>
 </figure>
 
-</div>
 
-<div>
 
-## <a href="/archives/volunteer/unc-tv/2010s/">2010–2019</a>
+## [2010–2019](/archives/volunteer/unc-tv/2010s/)
 
 <figure>
 <a href="/archives/volunteer/unc-tv/2010s/"><img src="/files/photos/2017-unctv_03_01.jpg" /></a>
 </figure>
 
-</div>
 
-</div>

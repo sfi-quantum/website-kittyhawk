@@ -24,7 +24,7 @@ The <em>USS Kitty Hawk</em> has a rank and promotion system to recognize both se
 <br />
 Crew development can also be seen through attending STARFLEET Academy, with most courses earning a promotion point upon completion.<br />
 <br />
-&#10;<hr />
+<hr />
 <br />
 <span id="6B1">6.B.1 Ranks<br />
 There are two tracks of ranks on board the <em>USS Kitty Hawk</em> -- enlisted and officers. There's an additional choice to be made between Fleet (Navy) ranks and Marine ranks. There's also a third option in the officer track: MACO (Military Assault Command Operations) ranks.<br />
@@ -106,7 +106,7 @@ Master Gunnery Sergeant (MGSGT)</td>
 </tbody>
 </table>
 <br />
-&#10;<table>
+<table>
 <tbody>
 <tr>
 <td colspan="3"><span id="6B1b"><strong>6.B.1.b Officer Ranks</strong></span></td>
@@ -179,7 +179,7 @@ Master Gunnery Sergeant (MGSGT)</td>
 </tbody>
 </table>
 <br />
-&#10;<hr />
+<hr />
 <br />
 <span id="6B2">6.B.2 Promotions<br />
 The Command Staff will track each crew member's promotion points.<br />
@@ -314,7 +314,7 @@ Time in Grade</td>
 </tbody>
 </table>
 <br />
-&#10;<table class="cols-4"><colgroup>
+<table class="cols-4"><colgroup>
 <col />
 <col />
 <col />
@@ -342,7 +342,7 @@ Time in Grade</td>
 </table>
 Becoming an O-6 does not require someone to be a chapter CO. STARFLEET has created a path to O-6 that allows for a recommendation to be made to our Regional Coordinator. Several of the crew have attained O-6 through this method, so it's definitely very possible to advance this far.<br />
 <br />
-&#10;<table class="cols-2"><colgroup>
+<table class="cols-2"><colgroup>
 <col />
 <col />
 </colgroup>
@@ -374,14 +374,14 @@ Advancement to O-7 through O-11 is based (almost) entirely on service to the reg
 <br />
 There's only one way to reach O-12 -- win the STARFLEET election for CS.<br />
 <br />
-&#10;<hr />
+<hr />
 <br />
 <span id="6B3">6.B-3 Earning Promotion Points<br />
 Most promotion points are earned by doing something (</span><a href="#6B3b">Event Points</a>), but there are also some opportunities to provide ongoing service to the chapter, region/brigade/battalion, and/or fleet/corps. (Several of the crew do provide service outside the chapter, each to a different aspect of STARFLEET.)<br />
 <br />
 This list covers most ways to earn points, but do contact the CO with suggestions for other things to add.<br />
 <br />
-&#10;<table class="cols-2"><colgroup>
+<table class="cols-2"><colgroup>
 <col />
 <col />
 </colgroup>

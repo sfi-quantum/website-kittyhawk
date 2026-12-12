@@ -19,7 +19,7 @@ permalink: '/media/treksites/'
 <li><em>more to come.....</em></li>
 </ul>
 <br />
-&#10;<hr />
+<hr />
 <br />
 Within STARFLEET --
 <ul>
@@ -28,11 +28,11 @@ Within STARFLEET --
 <li><em>more to come.....</em></li>
 </ul>
 <br />
-&#10;<hr />
+<hr />
 <br />
 There are also a lot of fan productions from various sources that we're working on compiling to post here.<br />
 <br />
-&#10;<hr />
+<hr />
 <br />
 <em>If you know of any websites that should be added, please <a href="mailto:sfi.usskittyhawk@gmail.com">contact us</a> with the information.</em><br />
 <br />

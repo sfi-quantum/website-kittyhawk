@@ -6,27 +6,19 @@ permalink: '/archives/the-klingon-language/'
 tags: ["post"]
 ---
 
-<div id="main" role="main">
 
-<div>
 
-<div>
 
 # tlhIngan Hol: The Klingon Language
 
-<div>
 
-By <span> <a href="/archives/" rel="author" title="Chapter archives"><span> Jacob Williams </span></a> </span> / <span><span> July 23, 2025 </span></span>
+By <a href="/archives/" rel="author" title="Chapter archives">Jacob Williams</a> / July 23, 2025
 
-</div>
 
-</div>
 
-<div>
 
 ## j’me’: Language Instructor, Chaplain
 
-<div>
 
 <figure>
 <img src="/files/photos/klingon-chaplain.jpg" decoding="async"  alt="A Klingon chaplain wearing a red Starfleet Command uniform. He looks up at something behind and beyond the camera." />
@@ -36,7 +28,6 @@ By <span> <a href="/archives/" rel="author" title="Chapter archives"><span> Jaco
 >
 > — j’me’, Chaplain of the *Kitty Hawk*
 
-</div>
 
 ------------------------------------------------------------------------
 
@@ -44,91 +35,55 @@ By <span> <a href="/archives/" rel="author" title="Chapter archives"><span> Jaco
 
 The following PDF files by j’me’ should give you a solid footing for basic Klingon.
 
-<div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Klingon%20Pronunciation.pdf" target="_blank" rel="noreferrer noopener">Klingon Pronunciation</a>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Curse-Warfare.pdf" target="_blank" rel="noreferrer noopener">Curse Warfare</a>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Similar-Opposite-Words.pdf" target="_blank" rel="noreferrer noopener">Similar &amp; Opposite Words</a>
 
-</div>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Class-Notes.pdf" target="_blank" rel="noreferrer noopener">Class Notes</a>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/The-Cosmos.pdf" target="_blank" rel="noreferrer noopener">The Cosmos</a>
 
-</div>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Shipboard-Terms.pdf" target="_blank" rel="noreferrer noopener">Shipboard Terms</a>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Family-Body-Parts.pdf" target="_blank" rel="noreferrer noopener">Family &amp; Body Parts</a>
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
 For more advanced study, see the following books by Marc Okrand, the inventor of Klingon (Amazon links):
 
@@ -150,15 +105,11 @@ For more advanced study, see the following books by Marc Okrand, the inventor of
 <figcaption>j’me’ blessed the <em>Kitty Hawk</em>‘s change of command ceremony (Stardate 20250310.14)! ENS Sutherland did his best to translate. The transcript is below.</figcaption>
 </figure>
 
-<div>
 
-<div>
 
 <a href="/files/klingon/Change-OF-Command-Ceremony-Klingon-Blessingh.pdf" target="_blank" rel="noreferrer noopener">Change of Command Ceremony Blessing</a>
 
-</div>
 
-</div>
 
 ------------------------------------------------------------------------
 
@@ -166,36 +117,23 @@ For more advanced study, see the following books by Marc Okrand, the inventor of
 
 Courtesy of the Chaplain, enjoy some fonts from the world of *Star Trek*—and some from a strange land called “Middle-earth”!
 
-<div>
 
-<div>
 
-<a href="/files/fonts/Star-Trek.zip">Star Trek</a><a href="/files/fonts/Star-Trek.zip" download="">Download Star Trek fonts (zip)</a>
+[Star Trek](/files/fonts/Star-Trek.zip)<a href="/files/fonts/Star-Trek.zip" download="">Download Star Trek fonts (zip)</a>
 
-</div>
 
-<div>
 
-<a href="/files/fonts/Tolkien.zip">Tolkien</a><a href="/files/fonts/Tolkien.zip" download="">Download Tolkien fonts (zip)</a>
+[Tolkien](/files/fonts/Tolkien.zip)<a href="/files/fonts/Tolkien.zip" download="">Download Tolkien fonts (zip)</a>
 
-</div>
 
-</div>
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
 <a href="/archives/change-of-command/" rel="prev" title="Change of Command"><span aria-hidden="true"><span aria-hidden="true"></span> Previous</span></a>
 
 Change of Command
 
-</div>
 
-</div>
 
-</div>

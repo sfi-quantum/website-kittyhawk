@@ -12,7 +12,7 @@ permalink: '/media/stories/final/crew/'
 <tr>
 <td width="15"> </td>
 <td><br />
-&#10;<table class="cols-2"><colgroup>
+<table class="cols-2"><colgroup>
 <col />
 <col />
 </colgroup>
@@ -44,7 +44,7 @@ permalink: '/media/stories/final/crew/'
 </ul></td>
 <td>All crewmember names come directly from the original series, animated series and the movies, including casualties. Original and animated names came from the <em>Star Trek Concordance</em> by Bjo Trimble. Names of crewpersons from the movies are few. This is due to the fact that people aren't addressed by their names and in scripts, they are usually listed by their position: helmsman, navigator, chief or just crewperson. I watched all the movies several times then checked the scripts to be sure. I tracked the number of appearances, sex and race of all crewpersons and noted the typical 60's television casting of white males (but not shown in the table below). That changed somewhat with time and there seemed to be more of a variety including aliens and females. This seemed to be more in line with 'Federation standards' as we have come to know them.<br />
 <br />
-&#10;<table>
+<table>
 <tbody>
 <tr>
 <td>Rank</td>

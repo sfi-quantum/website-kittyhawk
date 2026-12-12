@@ -13,33 +13,25 @@ Written by COL Kelly McDermott
 
 ## Stardate Entry: 100086.9
 
-<div>
 
 <figure>
 <img src="/files/photos/transporter-0.jpg" alt="The transporter in Star Trek: Voyager." />
 </figure>
 
-<div>
 
 We decided to do a modified version of the transporter from Voyager. We are using a reference picture (left) to design our transporter. Oversize will be approximately 8 ft (w) x 4 ft (d) x 8 ft (h). Construction will be wood, epoxy and LED lighting.
 
-</div>
 
-</div>
 
-<div>
 
-<div>
 
 It will be able to accommodate people (species) up to about 7 ft tall. (Right: the rear of the transporter.)
 
-</div>
 
 <figure>
 <img src="/files/photos/transporter-1.jpg" />
 </figure>
 
-</div>
 
 ## Stardate Entry: 100286.9
 
