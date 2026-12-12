@@ -4,4 +4,4 @@ slug: 'references'
 permalink: '/media/references/'
 ---
 
-- [Klingon Language teaching notes](/media/klingon/)
+- [Klingon Language teaching notes](/archives/the-klingon-language/)

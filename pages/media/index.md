@@ -8,7 +8,7 @@ Through the years, the *Kitty Hawk* crew has built up a collection of pictures a
 
 A unique item -- [What Order Should I Watch *Trek*?](/media/trek-watch-order/).
 
-Ever wanted to know the basics of speaking Klingon? Our Klingon Language instructor has posted [his teaching notes](/media/klingon/), which he uses to teach at conventions.
+Ever wanted to know the basics of speaking Klingon? Our Klingon Language instructor has posted [his teaching notes](/archives/the-klingon-language/), which he uses to teach at conventions.
 
 - [Newsletter Archives](/resources/the-wright-stuff/)
 

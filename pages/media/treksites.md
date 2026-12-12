@@ -4,41 +4,25 @@ slug: 'treksites'
 permalink: '/media/treksites/'
 ---
 
-<table class="cols-2"><colgroup>
-<col />
-<col />
-</colgroup>
-<tbody>
-<tr>
-<td width="15"> </td>
-<td>There's a multitude of websites with a focus on <em>Star Trek</em> --
-<ul>
-<li><a href="https://startrek.com" target="_new"><em>StarTrek</em>.com</a></li>
-<li><a href="https://memory-alpha.fandom.com/" target="_new">Memory Alpha</a></li>
-<li><a href="https://memory-beta.fandom.com/" target="_new">Memory Beta</a></li>
-<li><em>more to come.....</em></li>
-</ul>
-<br />
-<hr />
-<br />
-Within STARFLEET --
-<ul>
-<li><a href="https://sfi.org" target="_new">STARFLEET</a> (our "parent" organization)</li>
-<li><a href="https://r1.sfi.org" target="_new">Region 1</a> (the subsection of STARFLEET we're in)</li>
-<li><em>more to come.....</em></li>
-</ul>
-<br />
-<hr />
-<br />
-There are also a lot of fan productions from various sources that we're working on compiling to post here.<br />
-<br />
-<hr />
-<br />
-<em>If you know of any websites that should be added, please <a href="mailto:sfi.usskittyhawk@gmail.com">contact us</a> with the information.</em><br />
-<br />
-<br />
-<br />
-</td>
-</tr>
-</tbody>
-</table>
+<details>
+<summary><h2>There's a multitude of websites with a focus on <em>Star Trek</em></h2></summary>
+
+- [*StarTrek*.com](https://startrek.com)
+- [Memory Alpha](https://memory-alpha.fandom.com/)
+- [Memory Beta](https://memory-beta.fandom.com/)
+- *more to come.....*
+
+</details>
+
+<details>
+<summary><h2>Within STARFLEET</h2></summary>
+
+- [STARFLEET](https://sfi.org) (our "parent" organization)
+- [Region 1](https://r1.sfi.org) (the subsection of STARFLEET we're in)
+- *more to come.....*
+
+</details>
+
+There are also a lot of fan productions from various sources that we're working on compiling to post here.
+
+*If you know of any websites that should be added, please [contact us](mailto:sfi.usskittyhawk@gmail.com) with the information.*

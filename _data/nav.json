@@ -19,9 +19,7 @@
       { "label": "Guardian of Forever", "url": "/props/guardian-of-forever/" },
       { "label": "Two-Man Transporter", "url": "/props/two-man-transporter/" }
     ]},
-    { "label": "tlhIngan Hol: The Klingon Language", "url": "/archives/the-klingon-language/", "children": [
-      { "label": "Klingon Language Classes", "url": "/media/klingon/" }
-    ]},
+    { "label": "tlhIngan Hol: The Klingon Language", "url": "/archives/the-klingon-language/" },
     { "label": "Newsletter: The Wright Stuff", "url": "/resources/the-wright-stuff/" },
     { "label": "Media Archive", "url": "/media/" }
   ]},

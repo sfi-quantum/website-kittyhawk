@@ -15,7 +15,7 @@ The general recommendation has been to watch in (mainly) the order in which it w
 The second pair of lists gives both options, with the third list block showing how to "properly" watch the last two *TOS* movies; the last part of *TNG* (plus most of the movies); all of *DS9*; and most of *VOY*. Not shown is the reboot series of movies, which would best be seen before *PIC* Season 1.
 
 <details>
-<summary> Series Abbreviations (in alphabetical order) </summary>
+<summary><h2>Series Abbreviations (in alphabetical order)</h2></summary>
 
 - ACAD - Academy
 - DISCO - Discovery
@@ -35,7 +35,7 @@ The second pair of lists gives both options, with the third list block showing h
 </details>
 
 <details>
-<summary>With all this material, just how many hours <em>is</em> this? (Shown in order of series primieres.)</summary>
+<summary><h2>With all this material, just how many hours <em>is</em> this? (Shown in order of series primieres.)</h2></summary>
 
 | Series | Season breakdown | Series Total (Hr) |
 | --- | --- | ---: |
@@ -64,7 +64,7 @@ The second pair of lists gives both options, with the third list block showing h
 </details>
 
 <details>
-<summary>By Broadcast/Release Date</summary>
+<summary><h2>By Broadcast/Release Date</h2></summary>
 
 1. TOS Pilot 1 - The Cage
 2. TOS Pilot 2 - Where No Man Has Gone Before
@@ -115,7 +115,7 @@ The second pair of lists gives both options, with the third list block showing h
 </details>
 
 <details>
-<summary>By Trekverse Date</summary>
+<summary><h2>By Trekverse Date</h2></summary>
 
 1. ENT Seasons 1-4
 2. TOS Pilot 1 - The Cage
@@ -154,7 +154,7 @@ The second pair of lists gives both options, with the third list block showing h
 </details>
 
 <details>
-<summary> Overlapping Order for TOS Movies/TNG/DS9/VOY </summary>
+<summary><h2>Overlapping Order for TOS Movies/TNG/DS9/VOY</h2></summary>
 
 - TNG-S5-E1 - Redemption, Part II
 - TNG-S5-E2 - Darmok
