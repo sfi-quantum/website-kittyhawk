@@ -40,7 +40,7 @@ If you've seen enough to know you want to join the *Kitty Hawk* crew, we'd love 
 <div>
 
 <figure>
-<img src="/images/unctv-article.jpg" />
+<img src="/files/photos/unctv-article.jpg" />
 </figure>
 
 <div>

@@ -3,7 +3,7 @@ title: "Change of Command"
 date: 2025-03-12
 slug: "change-of-command"
 permalink: "/archives/change-of-command/"
-tags: ["Events", "Kitty Hawk"]
+tags: ["Events", "Kitty Hawk", "post"]
 ---
 
 # Stardate: 20250310.14
@@ -11,7 +11,7 @@ tags: ["Events", "Kitty Hawk"]
 <div>
 
 <figure>
-<a href="/images/2025_change-of-command_03.jpg"><img src="/images/2025_change-of-command_03.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_03.jpg"><img src="/files/photos/2025_change-of-command_03.jpg" /></a>
 </figure>
 
 <div>
@@ -33,7 +33,7 @@ And we welcome our new captain, COL Kelly McDermott, seen at right making his we
 </div>
 
 <figure>
-<a href="/images/2025_change-of-command_04.jpg"><img src="/images/2025_change-of-command_04.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_04.jpg"><img src="/files/photos/2025_change-of-command_04.jpg" /></a>
 </figure>
 
 </div>
@@ -41,28 +41,28 @@ And we welcome our new captain, COL Kelly McDermott, seen at right making his we
 ------------------------------------------------------------------------
 
 <figure>
-<a href="/images/2025_change-of-command_02.jpg"><img src="/images/2025_change-of-command_02.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_02.jpg"><img src="/files/photos/2025_change-of-command_02.jpg" /></a>
 <figcaption>ENS Sutherland attempts valiantly to translate the ceremonial blessing by our Klingon chaplain.</figcaption>
 </figure>
 
 <figure>
-<a href="/images/2025_change-of-command_05.jpg"><img src="/images/2025_change-of-command_05.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_05.jpg"><img src="/files/photos/2025_change-of-command_05.jpg" /></a>
 <figcaption>FCAPT Troan hands over command of the <em>Kitty Hawk</em> to COL McDermott as Cadet Murphy Holloman bears the ship's guidon.</figcaption>
 </figure>
 
 <figure>
-<a href="/images/2025_change-of-command_07.jpg"><img src="/images/2025_change-of-command_07.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_07.jpg"><img src="/files/photos/2025_change-of-command_07.jpg" /></a>
 <figcaption>A moment of reflection and joy as FCAPT Troan and COL McDermott shake hands.</figcaption>
 </figure>
 
 <figure>
-<a href="/images/2025_change-of-command_06.jpg"><img src="/images/2025_change-of-command_06.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_06.jpg"><img src="/files/photos/2025_change-of-command_06.jpg" /></a>
 <figcaption>COL McDermott invests CMDR Grisham as XO of the Kitty Hawk.</figcaption>
 </figure>
 
 ------------------------------------------------------------------------
 
 <figure>
-<a href="/images/2025_change-of-command_01.jpg"><img src="/images/2025_change-of-command_01.jpg" /></a>
+<a href="/files/photos/2025_change-of-command_01.jpg"><img src="/files/photos/2025_change-of-command_01.jpg" /></a>
 <figcaption>The new CO and XO of the <em>Kitty Hawk</em> address the assembled crew!</figcaption>
 </figure>

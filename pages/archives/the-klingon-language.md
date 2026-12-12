@@ -3,6 +3,7 @@ title: 'tlhIngan Hol: The Klingon Language'
 date: 2025-07-23
 slug: 'the-klingon-language'
 permalink: '/archives/the-klingon-language/'
+tags: ["post"]
 ---
 
 <div id="main" role="main">
@@ -28,7 +29,7 @@ By <span> <a href="/archives/" rel="author" title="Chapter archives"><span> Jaco
 <div>
 
 <figure>
-<img src="/images/klingon-chaplain.jpg" decoding="async"  alt="A Klingon chaplain wearing a red Starfleet Command uniform. He looks up at something behind and beyond the camera." />
+<img src="/files/photos/klingon-chaplain.jpg" decoding="async"  alt="A Klingon chaplain wearing a red Starfleet Command uniform. He looks up at something behind and beyond the camera." />
 </figure>
 
 > I began teaching “Klingon Language 101” panels at conventions in 2014, because I wanted people to have something interactive; something to actually do. I currently teach at 2 conventions a year: one in Richmond, VA, and one in Raleigh, NC. I’ve performed several bilingual weddings, the first in French and English, and the next one involving Klingon. I’ve helped actors to say their Klingon speech lines correctly, and gotten credits in their play programs. I’ve been interviewed about teaching Klingon for a VA podcast and YouTube channel. And was once made up in full Klingon makeup by a Hollywood Special Effects Makeup Artist.
@@ -49,7 +50,7 @@ The following PDF files by j’me’ should give you a solid footing for basic K
 
 <div>
 
-<a href="/files/Klingon%20Pronunciation.pdf" target="_blank" rel="noreferrer noopener">Klingon Pronunciation</a>
+<a href="/files/klingon/Klingon%20Pronunciation.pdf" target="_blank" rel="noreferrer noopener">Klingon Pronunciation</a>
 
 </div>
 
@@ -59,31 +60,7 @@ The following PDF files by j’me’ should give you a solid footing for basic K
 
 <div>
 
-<a href="/files/Curse-Warfare.pdf" target="_blank" rel="noreferrer noopener">Curse Warfare</a>
-
-</div>
-
-</div>
-
-<div>
-
-<div>
-
-<div>
-
-<a href="/files/Similar-Opposite-Words.pdf" target="_blank" rel="noreferrer noopener">Similar &amp; Opposite Words</a>
-
-</div>
-
-</div>
-
-</div>
-
-<div>
-
-<div>
-
-<a href="/files/Class-Notes.pdf" target="_blank" rel="noreferrer noopener">Class Notes</a>
+<a href="/files/klingon/Curse-Warfare.pdf" target="_blank" rel="noreferrer noopener">Curse Warfare</a>
 
 </div>
 
@@ -95,7 +72,7 @@ The following PDF files by j’me’ should give you a solid footing for basic K
 
 <div>
 
-<a href="/files/The-Cosmos.pdf" target="_blank" rel="noreferrer noopener">The Cosmos</a>
+<a href="/files/klingon/Similar-Opposite-Words.pdf" target="_blank" rel="noreferrer noopener">Similar &amp; Opposite Words</a>
 
 </div>
 
@@ -107,7 +84,7 @@ The following PDF files by j’me’ should give you a solid footing for basic K
 
 <div>
 
-<a href="/files/Shipboard-Terms.pdf" target="_blank" rel="noreferrer noopener">Shipboard Terms</a>
+<a href="/files/klingon/Class-Notes.pdf" target="_blank" rel="noreferrer noopener">Class Notes</a>
 
 </div>
 
@@ -119,7 +96,31 @@ The following PDF files by j’me’ should give you a solid footing for basic K
 
 <div>
 
-<a href="/files/Family-Body-Parts.pdf" target="_blank" rel="noreferrer noopener">Family &amp; Body Parts</a>
+<a href="/files/klingon/The-Cosmos.pdf" target="_blank" rel="noreferrer noopener">The Cosmos</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div>
+
+<div>
+
+<a href="/files/klingon/Shipboard-Terms.pdf" target="_blank" rel="noreferrer noopener">Shipboard Terms</a>
+
+</div>
+
+</div>
+
+<div>
+
+<div>
+
+<div>
+
+<a href="/files/klingon/Family-Body-Parts.pdf" target="_blank" rel="noreferrer noopener">Family &amp; Body Parts</a>
 
 </div>
 
@@ -140,12 +141,12 @@ For more advanced study, see the following books by Marc Okrand, the inventor of
 ## Audiovisual Experiences
 
 <figure>
-<audio controls preload="metadata" src="/files/Klingon-Numbers-Chant.m4a"></audio>
+<audio controls preload="metadata" src="/files/klingon/Klingon-Numbers-Chant.m4a"></audio>
 <figcaption>A chant for counting in Klingon.</figcaption>
 </figure>
 
 <figure>
-<video controls preload="metadata" src="/files/Change-Of-Command-Ceremony-Blessing.mp4"></video>
+<video controls preload="metadata" src="/files/klingon/Change-Of-Command-Ceremony-Blessing.mp4"></video>
 <figcaption>j’me’ blessed the <em>Kitty Hawk</em>‘s change of command ceremony (Stardate 20250310.14)! ENS Sutherland did his best to translate. The transcript is below.</figcaption>
 </figure>
 
@@ -153,7 +154,7 @@ For more advanced study, see the following books by Marc Okrand, the inventor of
 
 <div>
 
-<a href="/files/Change-OF-Command-Ceremony-Klingon-Blessingh.pdf" target="_blank" rel="noreferrer noopener">Change of Command Ceremony Blessing</a>
+<a href="/files/klingon/Change-OF-Command-Ceremony-Klingon-Blessingh.pdf" target="_blank" rel="noreferrer noopener">Change of Command Ceremony Blessing</a>
 
 </div>
 
@@ -169,13 +170,13 @@ Courtesy of the Chaplain, enjoy some fonts from the world of *Star Trek*—and s
 
 <div>
 
-<a href="/files/Star-Trek.zip">Star Trek</a><a href="/files/Star-Trek.zip" download="">Download Star Trek fonts (zip)</a>
+<a href="/files/fonts/Star-Trek.zip">Star Trek</a><a href="/files/fonts/Star-Trek.zip" download="">Download Star Trek fonts (zip)</a>
 
 </div>
 
 <div>
 
-<a href="/files/Tolkien.zip">Tolkien</a><a href="/files/Tolkien.zip" download="">Download Tolkien fonts (zip)</a>
+<a href="/files/fonts/Tolkien.zip">Tolkien</a><a href="/files/fonts/Tolkien.zip" download="">Download Tolkien fonts (zip)</a>
 
 </div>
 

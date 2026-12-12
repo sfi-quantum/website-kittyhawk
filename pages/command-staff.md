@@ -14,7 +14,7 @@ In charge of the *Kitty Hawk* are our Commanding Officer (CO) and Executive Offi
 ### Commanding Officer
 
 <figure>
-<img src="/images/CO_COLMcDermott_HoneyBadger.png" />
+<img src="/files/photos/CO_COLMcDermott_HoneyBadger.png" />
 </figure>
 
 COL Kelly McDermott
@@ -29,7 +29,7 @@ Call sign: "Honey Badger"
 ### Executive Officer
 
 <figure>
-<img src="/images/XO_CMDR-Grisham.png" alt="The avatar of the current XO, CMDR Grisham." />
+<img src="/files/photos/XO_CMDR-Grisham.png" alt="The avatar of the current XO, CMDR Grisham." />
 </figure>
 
 CDR Brian Grisham
@@ -43,7 +43,7 @@ CDR Brian Grisham
 ### Events Coordinator
 
 <figure>
-<img src="/images/EventC_LTJG-Williams-cropped.png" alt="The avatar of our current Events Coordinator, LTJG Williams." />
+<img src="/files/photos/EventC_LTJG-Williams-cropped.png" alt="The avatar of our current Events Coordinator, LTJG Williams." />
 </figure>
 
 LTJG Jenna Williams

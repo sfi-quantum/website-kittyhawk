@@ -3,6 +3,7 @@ title: 'Region One (First Fleet) Summit 2026'
 date: 2025-04-19
 slug: 'region-one-summit-2026'
 permalink: '/archives/region-one-summit-2026/'
+tags: ["post"]
 ---
 
 <div id="main" role="main">

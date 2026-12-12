@@ -12,7 +12,7 @@ permalink: '/media/audio/cd/'
 
 **Runtime**
 
-[**Teaser**](/files/CommandDecision-0.mp3)
+[**Teaser**](/files/audio/command-decision/CommandDecision-0.mp3)
 
 **3.6**
 

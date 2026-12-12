@@ -15,10 +15,10 @@ We on the *Kitty Hawk* love to support the arts, and our crewmates prove it by v
 
 <figure>
 <figure>
-<a href="/images/2018-artsplosure_01.jpg"><img src="/images/2018-artsplosure_01.jpg" /></a>
+<a href="/files/photos/2018-artsplosure_01.jpg"><img src="/files/photos/2018-artsplosure_01.jpg" /></a>
 </figure>
 <figure>
-<a href="/images/2018-artsplosure_02.jpg"><img src="/images/2018-artsplosure_02.jpg" /></a>
+<a href="/files/photos/2018-artsplosure_02.jpg"><img src="/files/photos/2018-artsplosure_02.jpg" /></a>
 </figure>
 </figure>
 
@@ -26,12 +26,12 @@ We on the *Kitty Hawk* love to support the arts, and our crewmates prove it by v
 
 <figure>
 <figure>
-<a href="/images/2019-artsplosure_01.jpg"><img src="/images/2019-artsplosure_01.jpg" /></a>
+<a href="/files/photos/2019-artsplosure_01.jpg"><img src="/files/photos/2019-artsplosure_01.jpg" /></a>
 </figure>
 <figure>
-<a href="/images/2019-artsplosure_02.jpg"><img src="/images/2019-artsplosure_02.jpg" /></a>
+<a href="/files/photos/2019-artsplosure_02.jpg"><img src="/files/photos/2019-artsplosure_02.jpg" /></a>
 </figure>
 <figure>
-<a href="/images/2019-artsplosure_04.jpg"><img src="/images/2019-artsplosure_04.jpg" /></a>
+<a href="/files/photos/2019-artsplosure_04.jpg"><img src="/files/photos/2019-artsplosure_04.jpg" /></a>
 </figure>
 </figure>

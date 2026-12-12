@@ -11,15 +11,15 @@ We have adopted a stretch of NC Highway 751 near the border of Durham and Chatha
 
 <figure>
 <figure>
-<a href="/images/2024_aah_11_01.jpg"><img src="/images/2024_aah_11_01.jpg" /></a>
+<a href="/files/photos/2024_aah_11_01.jpg"><img src="/files/photos/2024_aah_11_01.jpg" /></a>
 <figcaption>A deadly brush-pile</figcaption>
 </figure>
 <figure>
-<a href="/images/2024_aah_11_02.jpg"><img src="/images/2024_aah_11_02.jpg" /></a>
+<a href="/files/photos/2024_aah_11_02.jpg"><img src="/files/photos/2024_aah_11_02.jpg" /></a>
 <figcaption>Our vests and gloves are kindly provided by the North Carolina Department of Transportation!</figcaption>
 </figure>
 <figure>
-<a href="/images/2024_aah_11_03.jpg"><img src="/images/2024_aah_11_03.jpg" /></a>
+<a href="/files/photos/2024_aah_11_03.jpg"><img src="/files/photos/2024_aah_11_03.jpg" /></a>
 <figcaption>Our grabbers are kindly provided by our partner organization, <a href="https://www.keepdurhambeautiful.org/">Keep Durham Beautiful</a></figcaption>
 </figure>
 </figure>
@@ -30,7 +30,7 @@ We have adopted a stretch of NC Highway 751 near the border of Durham and Chatha
 
 <figure>
 <figure>
-<a href="/images/2025_aah_02_01.jpg"><img src="/images/2025_aah_02_01.jpg" /></a>
+<a href="/files/photos/2025_aah_02_01.jpg"><img src="/files/photos/2025_aah_02_01.jpg" /></a>
 <figcaption>The Q1 haul!</figcaption>
 </figure>
 </figure>

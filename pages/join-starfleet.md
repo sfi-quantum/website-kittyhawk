@@ -15,7 +15,7 @@ permalink: '/join-starfleet/'
 <div>
 
 <figure>
-<img src="/images/sfi-logo-1.png" decoding="async"  alt="The STARFLEET logo." />
+<img src="/files/photos/sfi-logo-1.png" decoding="async"  alt="The STARFLEET logo." />
 </figure>
 
 ## Ready to join up?

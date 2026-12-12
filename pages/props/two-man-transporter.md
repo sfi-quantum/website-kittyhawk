@@ -16,7 +16,7 @@ Written by COL Kelly McDermott
 <div>
 
 <figure>
-<img src="/images/transporter-0.jpg" alt="The transporter in Star Trek: Voyager." />
+<img src="/files/photos/transporter-0.jpg" alt="The transporter in Star Trek: Voyager." />
 </figure>
 
 <div>
@@ -36,7 +36,7 @@ It will be able to accommodate people (species) up to about 7 ft tall. (Right: t
 </div>
 
 <figure>
-<img src="/images/transporter-1.jpg" />
+<img src="/files/photos/transporter-1.jpg" />
 </figure>
 
 </div>
@@ -47,22 +47,22 @@ We have completed the basic Contruction of the rear panels and base of the trans
 
 <figure>
 <figure>
-<img src="/images/transporter-2.jpg" />
+<img src="/files/photos/transporter-2.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-3.jpg" />
+<img src="/files/photos/transporter-3.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-4.jpg" />
+<img src="/files/photos/transporter-4.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-6.jpg" />
+<img src="/files/photos/transporter-6.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-5.jpg" />
+<img src="/files/photos/transporter-5.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-7.jpg" />
+<img src="/files/photos/transporter-7.jpg" />
 </figure>
 </figure>
 
@@ -74,16 +74,16 @@ The initial base/floor has been built and will stand 6.25in tall. The floor has 
 
 <figure>
 <figure>
-<img src="/images/transporter-8.jpg" />
+<img src="/files/photos/transporter-8.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-9.png" />
+<img src="/files/photos/transporter-9.png" />
 </figure>
 <figure>
-<img src="/images/transporter-10.jpg" />
+<img src="/files/photos/transporter-10.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-11.jpg" />
+<img src="/files/photos/transporter-11.jpg" />
 </figure>
 </figure>
 
@@ -95,13 +95,13 @@ We have just done a dry run of putting the transporter together. It is looking p
 
 <figure>
 <figure>
-<img src="/images/transporter-12.jpg" />
+<img src="/files/photos/transporter-12.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-13.jpg" />
+<img src="/files/photos/transporter-13.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-14.jpg" />
+<img src="/files/photos/transporter-14.jpg" />
 </figure>
 </figure>
 
@@ -113,16 +113,16 @@ Transporter Rear Panels have now been completed except for the LED lighting. Lig
 
 <figure>
 <figure>
-<img src="/images/transporter-15.jpg" />
+<img src="/files/photos/transporter-15.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-16.jpg" />
+<img src="/files/photos/transporter-16.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-17.jpg" />
+<img src="/files/photos/transporter-17.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-18.jpg" />
+<img src="/files/photos/transporter-18.jpg" />
 </figure>
 </figure>
 
@@ -136,19 +136,19 @@ Today members of the 105th MSG and the USS Kitty Hawk put together the 2 man Tra
 
 <figure>
 <figure>
-<img src="/images/transporter-19.jpg" />
+<img src="/files/photos/transporter-19.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-20.jpg" />
+<img src="/files/photos/transporter-20.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-21.jpg" />
+<img src="/files/photos/transporter-21.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-22.jpg" />
+<img src="/files/photos/transporter-22.jpg" />
 </figure>
 <figure>
-<img src="/images/transporter-23.jpg" />
+<img src="/files/photos/transporter-23.jpg" />
 </figure>
 </figure>
 
