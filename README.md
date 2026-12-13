@@ -20,17 +20,3 @@ npm start      # dev server with reload
 | `fonts/`    | Eurostile webfont used by `styles.css`                                        |
 | `_data/`    | `nav.json` (menu), `site.json` (title/footer), `eleventyComputed.js` (drafts) |
 | `_includes/`| `base.njk` layout                                                             |
-
-Permalinks are declared per-file in front matter and mirror the old site, e.g.
-`/archives/volunteer/unc-tv/2010s/`.
-
-## Notes
-
-- Pages with `draft: true` in front matter are WordPress drafts kept for
-  review; they never render (see `_data/eleventyComputed.js`).
-- `pages/events/` content dates from the 2025 season (the export's snapshot).
-- Legacy pages carry a handful of dead links to flat-site sections that were
-  never archived (`/charity`, `/fun`, `/wrightstuff`); links were flattened
-  to text. `comments.html` now points at the club's email.
-- `files/photos/` is ~200 MB of originals; consider generating resized copies
-  later if the host has size limits.

@@ -4,6 +4,25 @@ slug: 'tom'
 permalink: '/media/stories/tom/'
 ---
 
+<details>
+<summary><h2>Table of Contents</h2></summary>
+
+- [Ch 1](/media/stories/tom/1/)
+- [Ch 2](/media/stories/tom/2/)
+- [Ch 3](/media/stories/tom/3/)
+- [Ch 4](/media/stories/tom/4/)
+- [Ch 5](/media/stories/tom/5/)
+- [Ch 6](/media/stories/tom/6/)
+- [Ch 7](/media/stories/tom/7/)
+- [Ch 8](/media/stories/tom/8/)
+- [Ch 9](/media/stories/tom/9/)
+- [Ch 10](/media/stories/tom/10/)
+- [Ch 11](/media/stories/tom/11/)
+- [Ch 12](/media/stories/tom/12/)
+- [Author's Notes](/media/stories/tom/notes/)
+
+</details>
+
 The *Voyager* series took some warming up to. I thought the first season didn't do too well. It seemed as if it took forever for *Voyager* to get out of Kazon territory. For a group of people who were in a hurry to get home, they seemed to be moving awfully slow. However, it wasn't all bad. After all, *Next Generation* and *Deep Space Nine* had a similar problem and they did quite well. However, there was a genuine problem with the ending. After seven years of some great stories, the series ended with an abrupt thud.
 
 "Hi, mom and dad, we're home from summer camp!" That's what it felt like. There were so many loose ends and unfinished story lines, it seemed anticlimactic. *Deep Space Nine* did a marvelous job of closing out many of the smaller arcs and the last season was a real joy to watch.
@@ -21,3 +40,5 @@ For that reason, I concentrated on a story regarding the outcasts and brushed li
 Thanks for reading and I hope you enjoy it!
 
 *-- Brad McDonald*
+
+[All Stories](/media/stories/) · [Next »](/media/stories/tom/1/)

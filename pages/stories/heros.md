@@ -4,6 +4,23 @@ slug: 'heros'
 permalink: '/media/stories/heros/'
 ---
 
+<details>
+<summary><h2>Table of Contents</h2></summary>
+
+- [Pt 1](/media/stories/heros/1/)
+- [Pt 2](/media/stories/heros/2/)
+- [Pt 3](/media/stories/heros/3/)
+- [Pt 4](/media/stories/heros/4/)
+- [Pt 5](/media/stories/heros/5/)
+- [Pt 6](/media/stories/heros/6/)
+- [Pt 7](/media/stories/heros/7/)
+- [Pt 8](/media/stories/heros/8/)
+- [Pt 9](/media/stories/heros/9/)
+- [Pt 10](/media/stories/heros/10/)
+- [Pt 11](/media/stories/heros/11/)
+
+</details>
+
 Not long ago, the *Kitty Hawk* published my short story titled [*Friends and Enemies*](/media/stories/friends/). At that time I hinted at another story which dealt with how Starfleet dealt with the loss of crew members. I now offer that story in several parts, in the same format we used to present [*Friends and Enemies*](/media/stories/friends/).
 
 This is another story which came from entering the open submission format for the *Strange New Worlds* series of Pocket Books. As I mentioned previously, no matter how many times I wrote and rewrote the story, it was always too long. So I stopped trying to make it shorter and put all the edited material back in and left it as a 'longer' short story.
@@ -15,3 +32,5 @@ While doing this, I took a look at the *Enterprise* crew, with the hero acting a
 I think this would have made a good one-hour TV show, but expensive due to the space battle sequences. Anyway, I had fun writing it... and rewriting it... and rewriting... well, you get the idea. Hope you enjoy it.
 
 *-- Brad McDonald*
+
+[All Stories](/media/stories/) · [Next »](/media/stories/heros/1/)

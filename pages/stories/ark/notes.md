@@ -4,6 +4,18 @@ slug: 'notes'
 permalink: '/media/stories/ark/notes/'
 ---
 
+<details>
+<summary><h2>Table of Contents</h2></summary>
+
+- [Pt 1](/media/stories/ark/1/)
+- [Pt 2](/media/stories/ark/2/)
+- [Pt 3](/media/stories/ark/3/)
+- [Author's Notes](/media/stories/ark/notes/)
+
+</details>
+
+[« Previous](/media/stories/ark/3/) · [Operation Ark](/media/stories/ark/)
+
 In *Project Ark*, I reference the retirement of Admiral Bennett as Starfleet's Commanding Officer. It's purely a conjecture on my part. However, it explains his absence in subsequent movies. Unfortunately, I had a real difficult time in determining just who is actually in charge and even what Starfleet Command is.
 
 It seems that 'Command' is a loosely defined position or division of Starfleet. Often orders from Command are not attributed to any single person. This is true throughout the original series and actually in subsequent series as well.
@@ -22,3 +34,5 @@ Unfortunately, this practice continued into the movies. Using *Star Trek I-VI* a
 As you can see, it is rather confusing so I took some liberties. In previous stories I have used the title of Admiral of the Fleet for the person in overall charge to clarify the position, rank and person. In Project Ark, I state that Bennett retires and Cartwright returns to the post, therefore both are Chief of Starfleet Command in that time frame.
 
 I hope this explains my thought process and that you agree with my logic or at least, don't disagree with it.
+
+[« Previous](/media/stories/ark/3/) · [Operation Ark](/media/stories/ark/)
