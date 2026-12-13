@@ -1,7 +1,7 @@
 ---
 title: 'Podcast - Command Decision'
 slug: 'cd'
-permalink: '/media/audio/cd/'
+permalink: '/audio/cd/'
 ---
 
 **This story takes place sometime during season five or six of the *Voyager* series. Please** [**contact us**](mailto:sfi.usskittyhawk@gmail.com) **with any comments you have about the recording.**

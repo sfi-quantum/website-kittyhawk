@@ -1,29 +1,29 @@
 ---
 title: "Stories - Tom and Tom Again (Author's Notes)"
 slug: 'notes'
-permalink: '/media/stories/tom/notes/'
+permalink: '/stories/tom/notes/'
 ---
 
 <details>
 <summary><h2>Table of Contents</h2></summary>
 
-- [Ch 1](/media/stories/tom/1/)
-- [Ch 2](/media/stories/tom/2/)
-- [Ch 3](/media/stories/tom/3/)
-- [Ch 4](/media/stories/tom/4/)
-- [Ch 5](/media/stories/tom/5/)
-- [Ch 6](/media/stories/tom/6/)
-- [Ch 7](/media/stories/tom/7/)
-- [Ch 8](/media/stories/tom/8/)
-- [Ch 9](/media/stories/tom/9/)
-- [Ch 10](/media/stories/tom/10/)
-- [Ch 11](/media/stories/tom/11/)
-- [Ch 12](/media/stories/tom/12/)
-- [Author's Notes](/media/stories/tom/notes/)
+- [Ch 1](/stories/tom/1/)
+- [Ch 2](/stories/tom/2/)
+- [Ch 3](/stories/tom/3/)
+- [Ch 4](/stories/tom/4/)
+- [Ch 5](/stories/tom/5/)
+- [Ch 6](/stories/tom/6/)
+- [Ch 7](/stories/tom/7/)
+- [Ch 8](/stories/tom/8/)
+- [Ch 9](/stories/tom/9/)
+- [Ch 10](/stories/tom/10/)
+- [Ch 11](/stories/tom/11/)
+- [Ch 12](/stories/tom/12/)
+- [Author's Notes](/stories/tom/notes/)
 
 </details>
 
-[« Previous](/media/stories/tom/12/) · [Tom and Tom Again](/media/stories/tom/)
+[« Previous](/stories/tom/12/) · [Tom and Tom Again](/stories/tom/)
 
 In order to keep the story as close to canon as possible, I used the following resources listed with an abbreviation (which will be used in the following text): *The Star Trek Encyclopedia* by Michael and Denise Okuda, 2016 (STE); *Star Trek Concordance* by Bjo Trimble, 1976 (STC); *Star Trek* Voyager *Companion* by Paul Ruditis, 2003 (STV); Eaglemoss *Star Trek* issue number 28 - Maquis Raider, 2014 (STM).
 
@@ -75,4 +75,4 @@ For the Maquis hearing, I used a three-member board of review, also made up of S
 
 Lastly, the court martial convened for the *Equinox* crew uses the traditional bell to commence and end court sessions.
 
-[« Previous](/media/stories/tom/12/) · [Tom and Tom Again](/media/stories/tom/)
+[« Previous](/stories/tom/12/) · [Tom and Tom Again](/stories/tom/)

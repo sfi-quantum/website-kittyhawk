@@ -1,14 +1,14 @@
 ---
 title: 'Stories - A Friendly Conversation'
 slug: 'conversation'
-permalink: '/media/stories/conversation/'
+permalink: '/stories/conversation/'
 ---
 
 <details>
 <summary><h2>Table of Contents</h2></summary>
 
-- [Pt 1](/media/stories/conversation/1/)
-- [Pt 2](/media/stories/conversation/2/)
+- [Pt 1](/stories/conversation/1/)
+- [Pt 2](/stories/conversation/2/)
 
 </details>
 
@@ -20,4 +20,4 @@ Another motivation for writing this particular story was to counter what was pre
 
 *-- Brad McDonald*
 
-[All Stories](/media/stories/) · [Next »](/media/stories/conversation/1/)
+[All Stories](/stories/) · [Next »](/stories/conversation/1/)

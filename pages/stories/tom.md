@@ -1,25 +1,25 @@
 ---
 title: 'Stories - Tom and Tom Again'
 slug: 'tom'
-permalink: '/media/stories/tom/'
+permalink: '/stories/tom/'
 ---
 
 <details>
 <summary><h2>Table of Contents</h2></summary>
 
-- [Ch 1](/media/stories/tom/1/)
-- [Ch 2](/media/stories/tom/2/)
-- [Ch 3](/media/stories/tom/3/)
-- [Ch 4](/media/stories/tom/4/)
-- [Ch 5](/media/stories/tom/5/)
-- [Ch 6](/media/stories/tom/6/)
-- [Ch 7](/media/stories/tom/7/)
-- [Ch 8](/media/stories/tom/8/)
-- [Ch 9](/media/stories/tom/9/)
-- [Ch 10](/media/stories/tom/10/)
-- [Ch 11](/media/stories/tom/11/)
-- [Ch 12](/media/stories/tom/12/)
-- [Author's Notes](/media/stories/tom/notes/)
+- [Ch 1](/stories/tom/1/)
+- [Ch 2](/stories/tom/2/)
+- [Ch 3](/stories/tom/3/)
+- [Ch 4](/stories/tom/4/)
+- [Ch 5](/stories/tom/5/)
+- [Ch 6](/stories/tom/6/)
+- [Ch 7](/stories/tom/7/)
+- [Ch 8](/stories/tom/8/)
+- [Ch 9](/stories/tom/9/)
+- [Ch 10](/stories/tom/10/)
+- [Ch 11](/stories/tom/11/)
+- [Ch 12](/stories/tom/12/)
+- [Author's Notes](/stories/tom/notes/)
 
 </details>
 
@@ -41,4 +41,4 @@ Thanks for reading and I hope you enjoy it!
 
 *-- Brad McDonald*
 
-[All Stories](/media/stories/) · [Next »](/media/stories/tom/1/)
+[All Stories](/stories/) · [Next »](/stories/tom/1/)

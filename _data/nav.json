@@ -20,7 +20,9 @@
     ]},
     { "label": "tlhIngan Hol: The Klingon Language", "url": "/archives/the-klingon-language/" },
     { "label": "Newsletter: The Wright Stuff", "url": "/resources/the-wright-stuff/" },
-    { "label": "Media Archive", "url": "/media/" }
+    { "label": "Podcasts", "url": "/audio/" },
+    { "label": "Stories", "url": "/stories/" },
+    { "label": "Star Trek Watch Order", "url": "/resources/trek-watch-order/" }
   ]},
   { "label": "Post Archives", "url": "/archives/", "children": [
     { "label": "Volunteer Missions", "url": "/archives/volunteer/", "children": [

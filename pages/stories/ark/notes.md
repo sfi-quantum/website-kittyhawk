@@ -1,20 +1,20 @@
 ---
 title: "Stories - Operation Ark (Author's Notes)"
 slug: 'notes'
-permalink: '/media/stories/ark/notes/'
+permalink: '/stories/ark/notes/'
 ---
 
 <details>
 <summary><h2>Table of Contents</h2></summary>
 
-- [Pt 1](/media/stories/ark/1/)
-- [Pt 2](/media/stories/ark/2/)
-- [Pt 3](/media/stories/ark/3/)
-- [Author's Notes](/media/stories/ark/notes/)
+- [Pt 1](/stories/ark/1/)
+- [Pt 2](/stories/ark/2/)
+- [Pt 3](/stories/ark/3/)
+- [Author's Notes](/stories/ark/notes/)
 
 </details>
 
-[« Previous](/media/stories/ark/3/) · [Operation Ark](/media/stories/ark/)
+[« Previous](/stories/ark/3/) · [Operation Ark](/stories/ark/)
 
 In *Project Ark*, I reference the retirement of Admiral Bennett as Starfleet's Commanding Officer. It's purely a conjecture on my part. However, it explains his absence in subsequent movies. Unfortunately, I had a real difficult time in determining just who is actually in charge and even what Starfleet Command is.
 
@@ -35,4 +35,4 @@ As you can see, it is rather confusing so I took some liberties. In previous sto
 
 I hope this explains my thought process and that you agree with my logic or at least, don't disagree with it.
 
-[« Previous](/media/stories/ark/3/) · [Operation Ark](/media/stories/ark/)
+[« Previous](/stories/ark/3/) · [Operation Ark](/stories/ark/)

@@ -1,7 +1,7 @@
 ---
-title: 'Trek Watch Order'
+title: 'Star Trek Watch Order'
 slug: 'trek-watch-order'
-permalink: '/media/trek-watch-order/'
+permalink: '/resources/trek-watch-order/'
 ---
 
 Over the last couple of years, this question has been asked several times --

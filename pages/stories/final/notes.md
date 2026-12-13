@@ -1,143 +1,143 @@
 ---
 title: "Stories - Final Mission (Author's Notes)"
 slug: 'notes'
-permalink: '/media/stories/final/notes/'
+permalink: '/stories/final/notes/'
 ---
 
 <details>
 <summary><h2>Table of Contents</h2></summary>
 
-- [Prologue](/media/stories/final/00/)
+- [Prologue](/stories/final/00/)
 
 <details>
 <summary>Sections 1–20</summary>
 
-- [Section 1](/media/stories/final/01/)
-- [Section 2](/media/stories/final/02/)
-- [Section 3](/media/stories/final/03/)
-- [Section 4](/media/stories/final/04/)
-- [Section 5](/media/stories/final/05/)
-- [Section 6](/media/stories/final/06/)
-- [Section 7](/media/stories/final/07/)
-- [Section 8](/media/stories/final/08/)
-- [Section 9](/media/stories/final/09/)
-- [Section 10](/media/stories/final/10/)
-- [Section 11](/media/stories/final/11/)
-- [Section 12](/media/stories/final/12/)
-- [Section 13](/media/stories/final/13/)
-- [Section 14](/media/stories/final/14/)
-- [Section 15](/media/stories/final/15/)
-- [Section 16](/media/stories/final/16/)
-- [Section 17](/media/stories/final/17/)
-- [Section 18](/media/stories/final/18/)
-- [Section 19](/media/stories/final/19/)
-- [Section 20](/media/stories/final/20/)
+- [Section 1](/stories/final/01/)
+- [Section 2](/stories/final/02/)
+- [Section 3](/stories/final/03/)
+- [Section 4](/stories/final/04/)
+- [Section 5](/stories/final/05/)
+- [Section 6](/stories/final/06/)
+- [Section 7](/stories/final/07/)
+- [Section 8](/stories/final/08/)
+- [Section 9](/stories/final/09/)
+- [Section 10](/stories/final/10/)
+- [Section 11](/stories/final/11/)
+- [Section 12](/stories/final/12/)
+- [Section 13](/stories/final/13/)
+- [Section 14](/stories/final/14/)
+- [Section 15](/stories/final/15/)
+- [Section 16](/stories/final/16/)
+- [Section 17](/stories/final/17/)
+- [Section 18](/stories/final/18/)
+- [Section 19](/stories/final/19/)
+- [Section 20](/stories/final/20/)
 
 </details>
 
 <details>
 <summary>Sections 21–40</summary>
 
-- [Section 21](/media/stories/final/21/)
-- [Section 22](/media/stories/final/22/)
-- [Section 23](/media/stories/final/23/)
-- [Section 24](/media/stories/final/24/)
-- [Section 25](/media/stories/final/25/)
-- [Section 26](/media/stories/final/26/)
-- [Section 27](/media/stories/final/27/)
-- [Section 28](/media/stories/final/28/)
-- [Section 29](/media/stories/final/29/)
-- [Section 30](/media/stories/final/30/)
-- [Section 31](/media/stories/final/31/)
-- [Section 32](/media/stories/final/32/)
-- [Section 33](/media/stories/final/33/)
-- [Section 34](/media/stories/final/34/)
-- [Section 35](/media/stories/final/35/)
-- [Section 36](/media/stories/final/36/)
-- [Section 37](/media/stories/final/37/)
-- [Section 38](/media/stories/final/38/)
-- [Section 39](/media/stories/final/39/)
-- [Section 40](/media/stories/final/40/)
+- [Section 21](/stories/final/21/)
+- [Section 22](/stories/final/22/)
+- [Section 23](/stories/final/23/)
+- [Section 24](/stories/final/24/)
+- [Section 25](/stories/final/25/)
+- [Section 26](/stories/final/26/)
+- [Section 27](/stories/final/27/)
+- [Section 28](/stories/final/28/)
+- [Section 29](/stories/final/29/)
+- [Section 30](/stories/final/30/)
+- [Section 31](/stories/final/31/)
+- [Section 32](/stories/final/32/)
+- [Section 33](/stories/final/33/)
+- [Section 34](/stories/final/34/)
+- [Section 35](/stories/final/35/)
+- [Section 36](/stories/final/36/)
+- [Section 37](/stories/final/37/)
+- [Section 38](/stories/final/38/)
+- [Section 39](/stories/final/39/)
+- [Section 40](/stories/final/40/)
 
 </details>
 
 <details>
 <summary>Sections 41–60</summary>
 
-- [Section 41](/media/stories/final/41/)
-- [Section 42](/media/stories/final/42/)
-- [Section 43](/media/stories/final/43/)
-- [Section 44](/media/stories/final/44/)
-- [Section 45](/media/stories/final/45/)
-- [Section 46](/media/stories/final/46/)
-- [Section 47](/media/stories/final/47/)
-- [Section 48](/media/stories/final/48/)
-- [Section 49](/media/stories/final/49/)
-- [Section 50](/media/stories/final/50/)
-- [Section 51](/media/stories/final/51/)
-- [Section 52](/media/stories/final/52/)
-- [Section 53](/media/stories/final/53/)
-- [Section 54](/media/stories/final/54/)
-- [Section 55](/media/stories/final/55/)
-- [Section 56](/media/stories/final/56/)
-- [Section 57](/media/stories/final/57/)
-- [Section 58](/media/stories/final/58/)
-- [Section 59](/media/stories/final/59/)
-- [Section 60](/media/stories/final/60/)
+- [Section 41](/stories/final/41/)
+- [Section 42](/stories/final/42/)
+- [Section 43](/stories/final/43/)
+- [Section 44](/stories/final/44/)
+- [Section 45](/stories/final/45/)
+- [Section 46](/stories/final/46/)
+- [Section 47](/stories/final/47/)
+- [Section 48](/stories/final/48/)
+- [Section 49](/stories/final/49/)
+- [Section 50](/stories/final/50/)
+- [Section 51](/stories/final/51/)
+- [Section 52](/stories/final/52/)
+- [Section 53](/stories/final/53/)
+- [Section 54](/stories/final/54/)
+- [Section 55](/stories/final/55/)
+- [Section 56](/stories/final/56/)
+- [Section 57](/stories/final/57/)
+- [Section 58](/stories/final/58/)
+- [Section 59](/stories/final/59/)
+- [Section 60](/stories/final/60/)
 
 </details>
 
 <details>
 <summary>Sections 61–80</summary>
 
-- [Section 61](/media/stories/final/61/)
-- [Section 62](/media/stories/final/62/)
-- [Section 63](/media/stories/final/63/)
-- [Section 64](/media/stories/final/64/)
-- [Section 65](/media/stories/final/65/)
-- [Section 66](/media/stories/final/66/)
-- [Section 67](/media/stories/final/67/)
-- [Section 68](/media/stories/final/68/)
-- [Section 69](/media/stories/final/69/)
-- [Section 70](/media/stories/final/70/)
-- [Section 71](/media/stories/final/71/)
-- [Section 72](/media/stories/final/72/)
-- [Section 73](/media/stories/final/73/)
-- [Section 74](/media/stories/final/74/)
-- [Section 75](/media/stories/final/75/)
-- [Section 76](/media/stories/final/76/)
-- [Section 77](/media/stories/final/77/)
-- [Section 78](/media/stories/final/78/)
-- [Section 79](/media/stories/final/79/)
-- [Section 80](/media/stories/final/80/)
+- [Section 61](/stories/final/61/)
+- [Section 62](/stories/final/62/)
+- [Section 63](/stories/final/63/)
+- [Section 64](/stories/final/64/)
+- [Section 65](/stories/final/65/)
+- [Section 66](/stories/final/66/)
+- [Section 67](/stories/final/67/)
+- [Section 68](/stories/final/68/)
+- [Section 69](/stories/final/69/)
+- [Section 70](/stories/final/70/)
+- [Section 71](/stories/final/71/)
+- [Section 72](/stories/final/72/)
+- [Section 73](/stories/final/73/)
+- [Section 74](/stories/final/74/)
+- [Section 75](/stories/final/75/)
+- [Section 76](/stories/final/76/)
+- [Section 77](/stories/final/77/)
+- [Section 78](/stories/final/78/)
+- [Section 79](/stories/final/79/)
+- [Section 80](/stories/final/80/)
 
 </details>
 
 <details>
 <summary>Sections 81–89</summary>
 
-- [Section 81](/media/stories/final/81/)
-- [Section 82](/media/stories/final/82/)
-- [Section 83](/media/stories/final/83/)
-- [Section 84](/media/stories/final/84/)
-- [Section 85](/media/stories/final/85/)
-- [Section 86](/media/stories/final/86/)
-- [Section 87](/media/stories/final/87/)
-- [Section 88](/media/stories/final/88/)
-- [Section 89](/media/stories/final/89/)
+- [Section 81](/stories/final/81/)
+- [Section 82](/stories/final/82/)
+- [Section 83](/stories/final/83/)
+- [Section 84](/stories/final/84/)
+- [Section 85](/stories/final/85/)
+- [Section 86](/stories/final/86/)
+- [Section 87](/stories/final/87/)
+- [Section 88](/stories/final/88/)
+- [Section 89](/stories/final/89/)
 
 </details>
 
-- [Epilogue](/media/stories/final/90/)
-- [Enterprise Crew](/media/stories/final/crew/)
-- [Author's Notes](/media/stories/final/notes/)
-- [Timeline](/media/stories/final/timeline/)
-- [Timeline PART TWO](/media/stories/final/timeline-part2/)
-- [Timeline of The Past](/media/stories/final/timeline2/)
+- [Epilogue](/stories/final/90/)
+- [Enterprise Crew](/stories/final/crew/)
+- [Author's Notes](/stories/final/notes/)
+- [Timeline](/stories/final/timeline/)
+- [Timeline PART TWO](/stories/final/timeline-part2/)
+- [Timeline of The Past](/stories/final/timeline2/)
 
 </details>
 
-[« Previous](/media/stories/final/crew/) · [Final Mission](/media/stories/final/) · [Next »](/media/stories/final/timeline/)
+[« Previous](/stories/final/crew/) · [Final Mission](/stories/final/) · [Next »](/stories/final/timeline/)
 
 Before you send any questions or complaints about the story, read this first!
 
@@ -191,9 +191,9 @@ Now that you've read the story, I wish to explain a few items, my thought proces
 
     <!-- -->
 
-    - In STE, the *Enterprise* launch date is set at 2245 and Robert April is listed as the first captain for its first five-year mission. Christopher Pike is shown as taking command in 2250 and is captain for two five-year missions. Then STE states Kirk becomes captain in 2263. In addition, Spock says he had been with Pike for eleven years. If Pike commanded two five-year missions, where did the eleventh year come from? Also, why did Pike wait until 2263 to turn command over to Kirk? Meanwhile Kirk's biography states his first command of *Enterprise* starts in 2264 and ends in 2269. There are a few inconsistencies here. Did Kirk get *Enterprise* in 2263 or 2264? Did Pike's mission end after ten years or not? Did Spock serve with Pike for eleven years or not? I had devised a timeline that answered those questions and others, when it was suggested that I consult another book that I did not have. While working on the [electronic version of the timeline](/media/stories/final/timeline/), John Troan discovered an alternative sequence of events in the book, STH. While the authors acknowledged that they, too, used a bit of supposition, I decided to adopt a number of features from STH into my own timeline. Since the Okudas have authored many books on *Star Trek* over the years, I figured it was a safe bet.
+    - In STE, the *Enterprise* launch date is set at 2245 and Robert April is listed as the first captain for its first five-year mission. Christopher Pike is shown as taking command in 2250 and is captain for two five-year missions. Then STE states Kirk becomes captain in 2263. In addition, Spock says he had been with Pike for eleven years. If Pike commanded two five-year missions, where did the eleventh year come from? Also, why did Pike wait until 2263 to turn command over to Kirk? Meanwhile Kirk's biography states his first command of *Enterprise* starts in 2264 and ends in 2269. There are a few inconsistencies here. Did Kirk get *Enterprise* in 2263 or 2264? Did Pike's mission end after ten years or not? Did Spock serve with Pike for eleven years or not? I had devised a timeline that answered those questions and others, when it was suggested that I consult another book that I did not have. While working on the [electronic version of the timeline](/stories/final/timeline/), John Troan discovered an alternative sequence of events in the book, STH. While the authors acknowledged that they, too, used a bit of supposition, I decided to adopt a number of features from STH into my own timeline. Since the Okudas have authored many books on *Star Trek* over the years, I figured it was a safe bet.
     - At the end of *ST VI*, Kirk says it's the final cruise of the *Enterprise* under his command and the ship will have another crew. However, command had previously ordered them to return to space dock for decommissioning. According to some, Kirk's tagline was intended as a reference to the *Next Generation* crew, but that doesn't make sense as he says he's turning over this ship, the 1701-A not the 1701-D. Because of all this, I've done a creative compromise. *Enterprise* gets decommissioned after another crew takes over for one last five-year mission. (By the way, a reporter in *Generations* states that *Enterprise* B is the first *Enterprise* without Kirk in command in thirty years. However, we know that can't be right as Spock was in command when the *Enterprise* was being used as a cadet training ship. Now you know why I'm ignoring anything after
       ST VI
       !)
 
-[« Previous](/media/stories/final/crew/) · [Final Mission](/media/stories/final/) · [Next »](/media/stories/final/timeline/)
+[« Previous](/stories/final/crew/) · [Final Mission](/stories/final/) · [Next »](/stories/final/timeline/)
