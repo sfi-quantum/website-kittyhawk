@@ -3,6 +3,8 @@
 Static rebuild of the former WordPress site (usskittyhawk.sfi.org), using
 [ELEVENTY](https://www.11ty.dev) (v3). No CMS, no database.
 
+Built with local LLM assistance (Qwen4-3B5B-A3B-GGUF:UD-Q4_K_M, running in Claude Code).
+
 ## Build
 
 ```sh
