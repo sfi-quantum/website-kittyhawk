@@ -3,7 +3,7 @@
 <ul>
   {%- for item in items %}
   <li{% if item.children %} class="has-sub"{% endif %}>
-    {%- if item.url %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>{% if item.children %}<button type="button" class="nav-toggle" aria-expanded="false" aria-label="Toggle {{ item.label }} submenu">&#9662;</button>{% endif %}{% elif item.children %}<button type="button" class="nav-parent" aria-expanded="false">{{ item.label }}</button>{% else %}<span class="nav-parent">{{ item.label }}</span>{% endif %}
+    {%- if item.url %}<a href="{{ prefix }}{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a>{% if item.children %}<button type="button" class="nav-toggle" aria-expanded="false" aria-label="Toggle {{ item.label }} submenu">&#9662;</button>{% endif %}{% elif item.children %}<button type="button" class="nav-parent" aria-expanded="false">{{ item.label }}</button>{% else %}<span class="nav-parent">{{ item.label }}</span>{% endif %}
     {%- if item.children %}{{ navMenu(item.children) }}{% endif %}
   </li>
   {%- endfor %}
@@ -15,8 +15,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title and page.url != '/' %}{{ title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ (description or site.description) | striptags }}">
-  <link rel="icon" href="/files/photos/seal_kittyhawk.svg">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="{{ prefix }}/files/photos/seal_kittyhawk.svg">
+  <link rel="stylesheet" href="{{ prefix }}/styles.css">
   <script>
     // Theme follows the browser default until the corner button overrides it;
     // set before first paint so there is no flash of the wrong palette
@@ -28,8 +28,8 @@
 </head>
 <body>
   <header class="site">
-    <a class="brand" href="/">
-      <img src="/files/photos/seal_kittyhawk.svg" alt="USS Kitty Hawk seal">
+    <a class="brand" href="{{ prefix }}/">
+      <img src="{{ prefix }}/files/photos/seal_kittyhawk.svg" alt="USS Kitty Hawk seal">
       <span>USS <em>Kitty Hawk</em><small>NCC-1659 &middot; STARFLEET International</small></span>
     </a>
     <nav>

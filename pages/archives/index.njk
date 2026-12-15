@@ -9,7 +9,7 @@ The <em>Kitty Hawk</em> has built up a lot of history during her thirty-five yea
 <ul class="posts">
 {%- for page in collections.archives %}
   <li>
-    <a href="{{ page.url }}">{{ page.data.title }}</a>
+    <a href="{{ prefix }}{{ page.url }}">{{ page.data.title }}</a>
     <div class="meta">
       {{ page.data.date | readableDate }}
       {%- if page.data.tags | contentTags %} &middot; {{ page.data.tags | contentTags }}{% endif %}

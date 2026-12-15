@@ -6,8 +6,13 @@ const isMedia = (href) => MEDIA_HREF.test((href || '').split(/[?#]/)[0]);
 const tabMediaAnchors = (html) => html.replace(/<a\b[^>]*\bhref="([^"]+)"[^>]*>/gi, (tag, href) =>
   !/\btarget=/i.test(tag) && isMedia(href) ? `${tag.slice(0, -1)} target="_blank" rel="noopener">` : tag);
 
+// GitHub Pages project sites serve under /<repo-name>/; SITE_PREFIX prepends that
+// path to every absolute URL in content and layouts. Empty for root-served builds.
+const PREFIX = (process.env.SITE_PREFIX || '').replace(/\/+$/, '');
+
 export default function (eleventyConfig) {
   eleventyConfig.ignores.add('README.md');
+  eleventyConfig.addGlobalData('prefix', PREFIX);
   // Applies the new-tab default to Markdown links and to raw-HTML anchors (figure/figure
   // galleries, tables) where Markdown link syntax can't be used without breaking rendering
   eleventyConfig.amendLibrary('md', (md) => {
@@ -65,6 +70,23 @@ export default function (eleventyConfig) {
         state.tokens[i].attrSet('id', m[1]);
         last.content = last.content.replace(suffix, '');
         inline.content = inline.content.replace(suffix, '');
+      }
+    });
+    // Path-prefix awareness: when served under /<repo>/ (GitHub Pages project site),
+    // rewrite root-absolute hrefs/srcs in content to carry the prefix; no-op when empty.
+    md.core.ruler.after('inline', 'prefix-urls', (state) => {
+      const fix = (v) => (v && v.startsWith('/') && !v.startsWith('//') ? PREFIX + v : v);
+      const fixHtml = (html) => html.replace(/(href|src)="\/(?!\/)/g, `$1="${PREFIX}/`);
+      for (const token of state.tokens) {
+        if (token.type === 'html_block') {
+          token.content = fixHtml(token.content);
+        } else if (token.type === 'inline') {
+          for (const child of token.children || []) {
+            if (child.type === 'link_open') child.attrSet('href', fix(child.attrGet('href')));
+            else if (child.type === 'image') child.attrSet('src', fix(child.attrGet('src')));
+            else if (child.type === 'html_inline') child.content = fixHtml(child.content);
+          }
+        }
       }
     });
   });

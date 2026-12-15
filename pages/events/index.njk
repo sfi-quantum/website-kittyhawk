@@ -9,7 +9,7 @@ Conventions, community service projects, and ship meetings.
 <ul class="events">
 {%- for event in collections.event | sort(attribute="data.start") | reverse %}
   <li>
-    <a href="{{ event.url }}">{{ event.data.title }}</a>
+    <a href="{{ prefix }}{{ event.url }}">{{ event.data.title }}</a>
     <div class="meta">
       {{ event.data.start | readableDate }}
       {%- if event.data.venue %} &middot; {{ event.data.venue }}{% endif %}
