@@ -80,7 +80,7 @@ header.site nav {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   font-family: Eurostile, Verdana, sans-serif;
-  font-size: 0.82rem;
+  font-size: 1.25rem;
   letter-spacing: 0.07em;
 }
 header.site nav > ul {
