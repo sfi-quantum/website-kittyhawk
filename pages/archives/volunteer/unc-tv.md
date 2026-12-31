@@ -3,6 +3,7 @@ title: "UNC-TV"
 date: 2025-03-02
 slug: "unc-tv"
 permalink: "/archives/volunteer/unc-tv/"
+tags: ["post"]
 ---
 
 The *Kitty Hawk* has volunteered at the fund drive for [UNC-TV (PBS North Carolina)](https://www.pbsnc.org/) for more than 25 years! Click the image in each decade to see its photo gallery.

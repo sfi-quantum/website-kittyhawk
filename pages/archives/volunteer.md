@@ -3,6 +3,7 @@ title: "Volunteer Missions"
 date: 2025-03-02
 slug: "volunteer"
 permalink: "/archives/volunteer/"
+tags: ["post"]
 ---
 
 Browse the archives from successful away missions (volunteer service projects), such as:

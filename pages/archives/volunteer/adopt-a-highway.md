@@ -3,6 +3,7 @@ title: "Adopt-A-Highway"
 date: 2025-03-02
 slug: "adopt-a-highway"
 permalink: "/archives/volunteer/adopt-a-highway/"
+tags: ["post"]
 ---
 
 We have adopted a stretch of NC Highway 751 near the border of Durham and Chatham Counties. Four times per solar revolution, we assemble an away team and get cleaning!
