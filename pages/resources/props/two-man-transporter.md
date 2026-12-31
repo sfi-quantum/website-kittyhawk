@@ -14,9 +14,7 @@ Written by COL Kelly McDermott
 ## Stardate Entry: 100086.9
 
 
-<figure>
-<img src="/files/photos/transporter-0.jpg" alt="The transporter in Star Trek: Voyager." />
-</figure>
+![The transporter in Star Trek: Voyager.](/files/photos/transporter-0.jpg)
 
 
 We decided to do a modified version of the transporter from Voyager. We are using a reference picture (left) to design our transporter. Oversize will be approximately 8 ft (w) x 4 ft (d) x 8 ft (h). Construction will be wood, epoxy and LED lighting.
@@ -28,35 +26,19 @@ We decided to do a modified version of the transporter from Voyager. We are usin
 It will be able to accommodate people (species) up to about 7 ft tall. (Right: the rear of the transporter.)
 
 
-<figure>
-<img src="/files/photos/transporter-1.jpg" />
-</figure>
+![The rear of the transporter](/files/photos/transporter-1.jpg)
 
 
 ## Stardate Entry: 100286.9
 
 We have completed the basic Contruction of the rear panels and base of the transporter. We are now in the process of prepping them (sanding and painting with primer). All panels have been individually prepared and sanded and will be primed.
 
-<figure>
-<figure>
-<img src="/files/photos/transporter-2.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-3.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-4.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-6.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-5.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-7.jpg" />
-</figure>
-</figure>
+![Transporter rear panels and base during construction](/files/photos/transporter-2.jpg)
+![Transporter rear panels and base during construction](/files/photos/transporter-3.jpg)
+![Transporter rear panels and base during construction](/files/photos/transporter-4.jpg)
+![Transporter rear panels and base during construction](/files/photos/transporter-6.jpg)
+![Transporter rear panels and base during construction](/files/photos/transporter-5.jpg)
+![Transporter rear panels and base during construction](/files/photos/transporter-7.jpg)
 
 ## Stardate Entry: 100325.2
 
@@ -64,20 +46,10 @@ Each will then be painted a flat black after priming is finished. The opening wi
 
 The initial base/floor has been built and will stand 6.25in tall. The floor has been reinforced so it will not have any issues with weight distribution. Two pads will be painted in pure white with the black and white designs on the outside. Once all sanding, priming and painting has been complete this base/floor will receive a 1/4-inch bar top epoxy (giving it a glass look) so that convention goes may stand in transporter without causing damage.
 
-<figure>
-<figure>
-<img src="/files/photos/transporter-8.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-9.png" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-10.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-11.jpg" />
-</figure>
-</figure>
+![Transporter panels and base floor during painting and prep](/files/photos/transporter-8.jpg)
+![Transporter panels and base floor during painting and prep](/files/photos/transporter-9.png)
+![Transporter panels and base floor during painting and prep](/files/photos/transporter-10.jpg)
+![Transporter panels and base floor during painting and prep](/files/photos/transporter-11.jpg)
 
 The side and roof will be built of plywood.  There will be lights on the top that will glow when the transporter is activated.  These will be painted black and coated with polyurethane for shine and protection. 
 
@@ -85,17 +57,9 @@ The side and roof will be built of plywood.  There will be lights on the top th
 
 We have just done a dry run of putting the transporter together. It is looking pretty good. We are connecting all the pieces together using T-nuts and bolts.
 
-<figure>
-<figure>
-<img src="/files/photos/transporter-12.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-13.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-14.jpg" />
-</figure>
-</figure>
+![Dry-run assembly of the transporter pieces](/files/photos/transporter-12.jpg)
+![Dry-run assembly of the transporter pieces](/files/photos/transporter-13.jpg)
+![Dry-run assembly of the transporter pieces](/files/photos/transporter-14.jpg)
 
 ## Stardate Entry: 100481.4
 
@@ -103,20 +67,10 @@ The back has been primed and are ready for the first coats of black paint.  Flo
 
 Transporter Rear Panels have now been completed except for the LED lighting. Lighting will be completed within the next week or so. Side Panels and Base will be completed by July 14, 2023 (Stardate 100534.2). We will then do a final build to verify that we have not missed anything.
 
-<figure>
-<figure>
-<img src="/files/photos/transporter-15.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-16.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-17.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-18.jpg" />
-</figure>
-</figure>
+![Transporter rear panels painted black, sides and base prepped](/files/photos/transporter-15.jpg)
+![Transporter rear panels painted black, sides and base prepped](/files/photos/transporter-16.jpg)
+![Transporter rear panels painted black, sides and base prepped](/files/photos/transporter-17.jpg)
+![Transporter rear panels painted black, sides and base prepped](/files/photos/transporter-18.jpg)
 
 ------------------------------------------------------------------------
 
@@ -126,23 +80,11 @@ Transporter Rear Panels have now been completed except for the LED lighting. Lig
 
 Today members of the 105th MSG and the USS Kitty Hawk put together the 2 man Transporter for it first run. Build out of the transporter and setup take about 1 hour and 15 minutes with a team of 5 or 6 putting it together. Everything lined up and it end product look good. Lights are working and we added some basic sound effects. The transporter will be delivered to Raleigh's GalaxyCon on Stardate 100565.3 (July 26, 2023).
 
-<figure>
-<figure>
-<img src="/files/photos/transporter-19.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-20.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-21.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-22.jpg" />
-</figure>
-<figure>
-<img src="/files/photos/transporter-23.jpg" />
-</figure>
-</figure>
+![The two-man transporter at final assembly](/files/photos/transporter-19.jpg)
+![The two-man transporter at final assembly](/files/photos/transporter-20.jpg)
+![The two-man transporter at final assembly](/files/photos/transporter-21.jpg)
+![The two-man transporter at final assembly](/files/photos/transporter-22.jpg)
+![The two-man transporter at final assembly](/files/photos/transporter-23.jpg)
 
 ------------------------------------------------------------------------
 

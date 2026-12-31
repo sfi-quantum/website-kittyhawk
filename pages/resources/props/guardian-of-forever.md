@@ -60,7 +60,7 @@ I closed all the gaps with tape. This could be done with any type of tape; I use
 - I used old newspaper I had for this, but you can also use brown paper if you can’t find newspapers anymore. The ratio of water to glue mix is subjective, depending on how thick or watery you want to start with.
 
 <figure>
-<img src="/files/photos/guardian-5.jpg" />
+<img src="/files/photos/guardian-5.jpg" alt="The Guardian after the papier-mâché dried, with Cpt Tribble playing inside" />
 <figcaption>The Guardian after the paper dried, with Cpt Tribble playing inside it.</figcaption>
 </figure>
 

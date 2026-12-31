@@ -38,9 +38,7 @@ If you've seen enough to know you want to join the *Kitty Hawk* crew, we'd love 
 ## Community Service
 
 
-<figure>
-<img src="/files/photos/unctv-article.jpg" />
-</figure>
+![Newspaper article covering the Kitty Hawk's tenth anniversary of UNC-TV volunteering](/files/photos/unctv-article.jpg)
 
 
 Serving our community is the most important way we express the spirit of *Star Trek*. From protecting the planet we call home, to manning the comms at the UNC-TV Telethon, to promoting healthy living and raising funds for soldiers with PTSD, [our crew strives](/community-service/) to embody the ideals of the fandom we love.
