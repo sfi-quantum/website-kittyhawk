@@ -3,7 +3,7 @@ title: "Change of Command"
 date: 2025-03-12
 slug: "change-of-command"
 permalink: "/archives/change-of-command/"
-tags: ["Events", "Kitty Hawk", "post"]
+tags: ["events", "kitty hawk", "post"]
 ---
 
 # Stardate: 20250310.14

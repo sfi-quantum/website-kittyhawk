@@ -8,8 +8,7 @@
   ]},
   { "label": "What We Do", "children": [
     { "label": "Community Service", "url": "/community-service/" },
-    { "label": "Conventions", "url": "/cons/" },
-    { "label": "Upcoming Events", "url": "/events/" }
+    { "label": "Conventions", "url": "/cons/" }
   ]},
   { "label": "Resources", "children": [
     { "label": "Distress Signal", "url": "/distress-signal/" },
@@ -25,6 +24,7 @@
     { "label": "Star Trek Watch Order", "url": "/resources/trek-watch-order/" }
   ]},
   { "label": "Post Archives", "url": "/archives/", "children": [
+    { "label": "Events", "url": "/archives/events/" },
     { "label": "Volunteer Missions", "url": "/archives/volunteer/", "children": [
       { "label": "UNC-TV", "url": "/archives/volunteer/unc-tv/" },
       { "label": "Adopt-A-Highway", "url": "/archives/volunteer/adopt-a-highway/" },

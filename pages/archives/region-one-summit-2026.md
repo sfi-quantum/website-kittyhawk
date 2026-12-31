@@ -3,22 +3,8 @@ title: 'Region One (First Fleet) Summit 2026'
 date: 2025-04-19
 slug: 'region-one-summit-2026'
 permalink: '/archives/region-one-summit-2026/'
-tags: ["post"]
+tags: ["events", "post"]
 ---
-
-
-
-# Region One (First Fleet) Summit 2026
-
-
-
-
-
-
-
-
-
-
 
 Dear Region One and STARFLEET Members,
 
@@ -48,15 +34,15 @@ Free Shuttle service to and from RDU International Airport
 
 For more information, please visit the **[Embassy Suite website](https://www.hilton.com/en/hotels/rduapes-embassy-suites-raleigh-durham-research-triangle/).**
 
-** **
-
-Links:
+## Links
 
 [**Region One Summit Registration Form**](https://form.jotform.com/252936839593071)
 
 **[Embassy Suites Booking](https://www.hilton.com/en/attend-my-event/starfleetregion1summit2026/)**
 
-Things to do in Raleigh (Link Coming)
+## Things to do in Raleigh
+
+TBA.
 
 
 

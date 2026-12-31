@@ -3,7 +3,7 @@ title: 'tlhIngan Hol: The Klingon Language'
 date: 2025-07-23
 slug: 'the-klingon-language'
 permalink: '/archives/the-klingon-language/'
-tags: ["post"]
+tags: ["resources", "post"]
 ---
 
 By Jacob Williams | July 23, 2025

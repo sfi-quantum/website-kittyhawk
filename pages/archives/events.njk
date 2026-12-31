@@ -1,0 +1,21 @@
+---
+title: Events
+date: 2026-01-04
+permalink: /archives/events/
+---
+
+Browse the archives for posts about events the <em>Kitty Hawk</em> has attended or hosted:
+
+<ul class="posts">
+{%- for page in collections.archives %}
+{%- if page.data.tags and "events" in page.data.tags %}
+  <li>
+    <a href="{{ prefix }}{{ page.url }}">{{ page.data.title }}</a>
+    <div class="meta">
+      {{ page.data.date | readableDate }}
+      {%- if page.data.tags | contentTags %} &middot; {{ page.data.tags | contentTags }}{% endif %}
+    </div>
+  </li>
+{%- endif %}
+{%- endfor %}
+</ul>
