@@ -114,10 +114,13 @@ header.site .brand {
   text-decoration: none;
   /* containing block for the vcolor top segment (::before below) */
   position: relative;
-  max-width: var(--col-w);
-  margin: 0 auto;
-  /* extra left padding keeps the column clear of the elbow bar where it reaches the viewport edge */
-  padding: 0 1.25rem 0 calc(2rem + var(--bar-w));
+  /* the link's box starts at the body text's left edge — the same 2rem +
+     bar-w inset main's prose uses — so the hit area never reaches back onto
+     the chrome and the seal and text keep their positions. The 100% term is
+     the exact centered-column offset */
+  margin-left: calc(max(0px, (100% - var(--col-w)) / 2) + 2rem + var(--bar-w));
+  margin-right: max(0px, (100% - var(--col-w)) / 2);
+  padding: 0 1.25rem 0 0;
 }
 
 header.site .brand img { width: 64px; }
@@ -240,8 +243,9 @@ header.site .brand::before {
   top: calc(var(--chrome-m) - 1rem);
   bottom: calc(var(--lcars-hcut-height) + var(--lcars-hcut-thickness) - 1rem);
   /* exactly the bar's width, flush both sides — a 1px bleed reads as a
-     hairline in the margin (see nav > ul::after) */
-  left: calc(var(--chrome-m) - max(0px, (100vw - var(--col-w)) / 2));
+     hairline in the margin (see nav > ul::after). The -(2rem + bar-w)
+     cancels the brand box's left margin; the centering term cancels the rest */
+  left: calc(var(--chrome-m) - 2rem - var(--bar-w) - max(0px, (100vw - var(--col-w)) / 2));
   width: var(--bar-w);
   background: var(--bar-vcolor);
   pointer-events: none;
