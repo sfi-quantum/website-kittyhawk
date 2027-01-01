@@ -115,14 +115,14 @@ header.site .brand img { width: 64px; }
 header.site .brand span {
   font-family: Eurostile, Helvetica, Arial, sans-serif;
   font-weight: 700;
-  font-size: 1.45rem;
+  font-size: 2rem;
   color: var(--head);
   line-height: 1.15;
 }
 
 header.site .brand small {
   display: block;
-  font-size: 0.62rem;
+  font-size: 0.85rem;
   font-weight: 400;
   letter-spacing: 0.14em;
   text-transform: uppercase;
