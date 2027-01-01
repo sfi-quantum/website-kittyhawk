@@ -345,7 +345,9 @@ details summary h2 { margin: 0; display: inline; }
 }
 
 table { border-collapse: collapse; margin: 1rem 0; }
+table.wide { width: 100%; }
 td, th { border: 1px solid var(--line); padding: 0.35rem 0.6rem; vertical-align: top; }
+thead th { text-align: center; }
 
 /* Table presentation retired from WordPress inline styles: column
    widths keyed by table class, cell alignment by cell class. */
