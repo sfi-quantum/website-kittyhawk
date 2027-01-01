@@ -1,5 +1,5 @@
 ---
-title: "Our Thirty-Five Year Mission"
+title: "Our Thirty-Five–Year Mission"
 date: 2025-01-17
 permalink: "/about/"
 ---
