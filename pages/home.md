@@ -1,11 +1,9 @@
 ---
-title: "Home"
+title: "Captain's Welcome Message"
 date: 2025-01-17
 slug: "home"
 permalink: "/"
 ---
-
-# Welcome!
 
 > Hello and welcome. We are the USS *Kitty Hawk*, the Raleigh–Durham chapter of STARFLEET International, serving the Triangle area for over 35 years. Our mission is to enjoy and contribute positively to the community. If you have a passion for the *Star Trek* universe and are interested in supporting your local community, we invite you to join us. 
 >
@@ -17,7 +15,7 @@ permalink: "/"
 
 **Anyone and everyone is welcome aboard the *Kitty Hawk*. We don't tolerate any form of bigotry or discrimination.**
 
-# Want to Join Us?
+## Want to Join Us?
 
 From volunteering at and donating to our local food bank to adopting a section of Highway 751, serving our community is what it means to be part of STARFLEET. Everyone is welcome at our events, whether you're a part of the crew or an honored guest. Contact our Commanding Officer or Events Coordinator for more details on what we're doing!
 

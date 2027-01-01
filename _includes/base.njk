@@ -39,7 +39,7 @@
     </nav>
   </header>
   <main>
-    {%- if title and page.url != '/' %}
+    {%- if title %}
     <h1>{{ title }}</h1>
     {%- endif %}
     {{ content | safe }}
