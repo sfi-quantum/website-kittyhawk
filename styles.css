@@ -102,7 +102,7 @@ header.site .brand {
   max-width: var(--col-w);
   margin: 0 auto;
   /* extra left padding keeps the column clear of the elbow bar where it reaches the viewport edge */
-  padding: 0 1.25rem 0 calc(1.25rem + var(--bar-w));
+  padding: 0 1.25rem 0 calc(2rem + var(--bar-w));
 }
 
 header.site .brand img { width: 64px; }
@@ -129,11 +129,14 @@ header.site nav {
   position: relative;
   margin-top: 1rem;
   /* rules tuck 2px under the bar and stop --chrome-m short of the right edge —
-     the overlap keeps the joint seamless at any zoom; the padding re-centers
-     the list inside the text column, less the margin the rules no longer span */
+     the overlap keeps the joint seamless at any zoom; the padding puts the
+     right-aligned list's end flush with the text column's right edge, less
+     the margin the rules no longer span */
   margin-left: calc(var(--chrome-m) + var(--bar-w) - 2px);
   margin-right: var(--chrome-m);
-  padding: 0.6rem calc(max(1.25rem, calc((100% - var(--col-w)) / 2 + 1.25rem)) - var(--chrome-m));
+  padding: 0.6rem 0;
+  padding-left: calc(max(2rem, calc((100% - var(--col-w)) / 2 + 2rem)) - var(--chrome-m));
+  padding-right: max(0.5rem, calc((100% - var(--col-w)) / 2 + 0.5rem));
   border-top: var(--nav-rule-w) solid var(--bar);
   border-bottom: var(--nav-rule-w) solid var(--bar);
   font-family: Helvetica, Arial, sans-serif;
@@ -198,6 +201,7 @@ header.site::before {
 header.site nav > ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 0.15rem 1.1rem;
   list-style: none;
   margin: 0;
@@ -214,7 +218,9 @@ header.site nav ul ul {
   display: none;
   position: absolute;
   top: 100%;
-  left: 0;
+  /* right-anchored: with the top-level list flush right, a left-anchored dropdown would run off the viewport */
+  right: 0;
+  left: auto;
   min-width: 16rem;
   margin: 0;
   padding: 0.3rem 0;
@@ -235,8 +241,8 @@ header.site nav ul ul {
 header.site nav ul ul a { display: block; padding: 0.35rem 0.9rem; }
 header.site nav ul ul a:hover,
 header.site nav ul ul a.active { background: var(--hover); }
-/* Third-level flyouts open to the side */
-header.site nav ul ul ul { top: -0.4rem; left: 100%; }
+/* Third-level flyouts open to the left, staying inside the column */
+header.site nav ul ul ul { top: -0.4rem; right: 100%; left: auto; }
 
 header.site nav button {
   font: inherit;
@@ -281,7 +287,7 @@ header.site nav .nav-toggle { display: none; }
 main {
   max-width: var(--col-w);
   margin: 1rem auto 2rem;
-  padding: 0 1.25rem 0 calc(1.25rem + var(--bar-w));
+  padding: 0 1.25rem 0 calc(2rem + var(--bar-w));
   /* justified prose; figcaption keeps its own text-align below */
   text-align: justify;
   hyphens: auto;
