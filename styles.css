@@ -427,7 +427,7 @@ div.gallery {
 div.gallery p { display: contents; }
 div.gallery img { width: 100%; height: auto; }
 
-hr { border: none; border-top: 1px solid var(--line); margin: 2.5rem 0; }
+hr { border: none; border-top: 1px solid var(--accent); margin: 2.5rem 0; }
 
 ul.posts, ul.events { list-style: none; padding: 0; }
 ul.posts li, ul.events li { margin: 0.9rem 0; }

@@ -1,12 +1,11 @@
 # TODO
 
 Created: 2026-12-31
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## Layout/design
 
 - Adjust colors of LCARS items: two or three colors, horizontal different from vertical
-- Color section breaks something other than grey
 
 ## User guide
 
