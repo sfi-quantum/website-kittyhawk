@@ -32,6 +32,7 @@
   --chrome-m: 0.75rem; /* background gap between the chrome and the viewport edges */
   --col-w: 50rem; /* text column: ~70 chars at 1rem minus padding */
   --h1-d: 2.21rem; /* heading bar/cap height: h1 font-size (1.7rem) × line-height (1.3) — keep in sync */
+  --elbow-r: calc(min(var(--bar-w), var(--h1-d)) / 2); /* elbow fillet radius: half the thinner of the vertical bar and the title band's thickness */
   --h1-bar-l: 1.5rem; /* short bar before the heading cap */
   --h1-gap: 1rem; /* background space on either side of the heading */
   color-scheme: light;
@@ -419,13 +420,13 @@ h1 {
   /* LCARS heading row: elbow bar — title — short bar with a semicircular cap.
      The right edge is the text column's own right edge (the row's natural box,
      flush with the nav items' end); only the left reaches out, its 100vw
-     offset landing the row 2px under the left bar's right edge. Titles are
-     kept to one line (style guide); the fixed height keeps the fillet's
-     overhang out of the layout. */
+     offset landing the row 2px under the left bar's right edge. min-height
+     (not height) so a title that wraps on narrow screens grows the box
+     instead of spilling over the prose; single-line titles are unaffected. */
   display: flex;
   align-items: flex-start;
   gap: var(--h1-gap);
-  height: var(--h1-d);
+  min-height: var(--h1-d);
   text-align: right;
   /* flush with the nav's bottom edge, where the bar's cut ends; the nav's
      own paddings keep the menu items equidistant from the top rule and
@@ -439,19 +440,25 @@ h1 {
 h1::before {
   content: "";
   flex: 1 1 0;
-  height: calc(var(--h1-d) + var(--h1-d) / 2);
+  /* band one line tall, plus a tail of elbow radius below it: the sweep that
+     blends the band's bottom into the vertical bar only reads as an elbow
+     when it paints beside the bar, below the band — inside the box there is
+     nothing to paint it on. Radius: half the thinner of the two lines */
+  height: calc(var(--h1-d) + var(--elbow-r));
   background:
-    radial-gradient(circle at 100% 100%, transparent calc(var(--h1-d) / 2), var(--bar-color) calc(var(--h1-d) / 2))
-      0 calc(var(--h1-d) - 2px) / calc(var(--h1-d) / 2 + 2px) calc(var(--h1-d) / 2 + 2px) no-repeat,
+    radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar-color) var(--elbow-r))
+      0 calc(var(--h1-d) - 2px) / calc(var(--elbow-r) + 2px) calc(var(--elbow-r) + 2px) no-repeat,
     linear-gradient(var(--bar-color), var(--bar-color)) 0 0 / 100% var(--h1-d) no-repeat;
 }
-/* Short bar and cap are one shape: the rounded right end of a d-tall box is
-   exactly the semicircular cap, so the junction can't show a seam */
+/* Short bar and cap are one shape, stretched to the title's height (like the
+   band) but with the radius fixed at half the bar thickness: on one line that
+   is exactly the semicircular cap; on a wrapped title a small-rounded end,
+   never a blob */
 h1::after {
   content: "";
   flex: 0 0 auto;
+  align-self: stretch;
   width: calc(var(--h1-bar-l) + var(--h1-d) / 2);
-  height: var(--h1-d);
   background: var(--bar-color);
   border-radius: 0 calc(var(--h1-d) / 2) calc(var(--h1-d) / 2) 0;
 }
