@@ -521,6 +521,24 @@ div.gallery {
 div.gallery p { display: contents; }
 div.gallery img { width: 100%; height: auto; }
 
+/* Social links (home): icon + label pills in a wrapping row, the same
+   rounded-rect highlight recipe the nav menu uses. Icons are sized by height
+   so the differing logo aspect ratios still sit on one line; text-align/hyphens
+   opt out of the justified-prose treatment the pills would otherwise inherit */
+nav.social { margin: 1.25rem 0; text-align: start; hyphens: none; }
+nav.social ul { display: flex; flex-wrap: wrap; gap: 0.4rem 0.5rem; list-style: none; margin: 0; padding: 0; }
+nav.social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem var(--menu-highlight-padding);
+  border-radius: var(--menu-r);
+  color: var(--link);
+  text-decoration: none;
+}
+nav.social a:hover { background: var(--hover); }
+nav.social img { height: 1.3rem; width: auto; }
+
 hr { border: none; border-top: 1px solid var(--accent); margin: 2.5rem 0; }
 
 ul.posts, ul.events { list-style: none; padding: 0; }
