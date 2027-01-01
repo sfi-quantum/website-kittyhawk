@@ -1,7 +1,6 @@
 ---
 title: "Conventions and Fan Events"
 date: 2025-01-21
-slug: "cons"
 permalink: "/cons/"
 ---
 

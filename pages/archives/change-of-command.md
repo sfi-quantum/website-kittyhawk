@@ -1,7 +1,6 @@
 ---
 title: "Change of Command"
 date: 2025-03-12
-slug: "change-of-command"
 permalink: "/archives/change-of-command/"
 tags: ["events", "kitty-hawk", "post"]
 ---

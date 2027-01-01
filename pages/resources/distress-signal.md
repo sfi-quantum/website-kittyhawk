@@ -1,7 +1,6 @@
 ---
 title: "Distress Signal"
 date: 2025-02-04
-slug: "distress-signal"
 permalink: "/distress-signal/"
 ---
 

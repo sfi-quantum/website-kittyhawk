@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Friends and Enemies'
-slug: 'friends'
 permalink: '/stories/friends/'
 ---
 

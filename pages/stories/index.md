@@ -1,6 +1,5 @@
 ---
 title: 'Stories'
-slug: 'stories'
 permalink: '/stories/'
 ---
 

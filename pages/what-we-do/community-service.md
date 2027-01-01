@@ -1,7 +1,6 @@
 ---
 title: "Community Service"
 date: 2025-01-17
-slug: "community-service"
 permalink: "/community-service/"
 ---
 

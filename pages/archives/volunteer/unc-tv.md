@@ -1,7 +1,6 @@
 ---
 title: "UNC-TV"
 date: 2025-03-02
-slug: "unc-tv"
 permalink: "/archives/volunteer/unc-tv/"
 tags: ["post"]
 ---

@@ -1,6 +1,5 @@
 ---
 title: 'Podcast - Command Decision'
-slug: 'cd'
 permalink: '/audio/cd/'
 ---
 

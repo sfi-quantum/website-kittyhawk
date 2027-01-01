@@ -1,7 +1,6 @@
 ---
 title: "Ranks and Promotion"
 date: 2024-09-14
-slug: "ranks-and-promotion"
 permalink: "/ranks-promotion/"
 ---
 

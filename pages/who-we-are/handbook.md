@@ -1,7 +1,6 @@
 ---
 title: "The Kitty Hawk Handbook"
 date: 2025-02-26
-slug: "handbook"
 permalink: "/handbook/"
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Final Mission (Enterprise Crew)'
-slug: 'crew'
 permalink: '/stories/final/crew/'
 ---
 

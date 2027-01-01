@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Final Mission (Timeline PART TWO)'
-slug: 'timeline-part2'
 permalink: '/stories/final/timeline-part2/'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "Our Thirty-Five Year Mission"
 date: 2025-01-17
-slug: "about"
 permalink: "/about/"
 ---
 

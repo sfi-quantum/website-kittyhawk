@@ -1,7 +1,6 @@
 ---
 title: "Two-Man Transporter"
 date: 2025-01-17
-slug: "two-man-transporter"
 permalink: "/props/two-man-transporter/"
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "The Wright Stuff"
 date: 2025-03-02
-slug: "the-wright-stuff"
 permalink: "/resources/the-wright-stuff/"
 ---
 

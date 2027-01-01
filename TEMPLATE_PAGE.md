@@ -1,7 +1,6 @@
 ---
 title: "Template Page"
 date: 2027-01-01
-slug: "UNUSABLE_TEMPLATE"
 permalink: "/unusable-template/"
 ---
 

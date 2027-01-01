@@ -1,7 +1,6 @@
 ---
 title: "Command Staff"
 date: 2024-09-14
-slug: "command-staff"
 permalink: "/command-staff/"
 ---
 

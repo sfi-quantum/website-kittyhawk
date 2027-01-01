@@ -1,7 +1,6 @@
 ---
 title: "STARFLEET International"
 date: 2024-09-14
-slug: "sfi"
 permalink: "/sfi/"
 ---
 

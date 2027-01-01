@@ -1,7 +1,6 @@
 ---
 title: "Adopt-A-Highway"
 date: 2025-03-02
-slug: "adopt-a-highway"
 permalink: "/archives/volunteer/adopt-a-highway/"
 tags: ["volunteer", "post"]
 ---

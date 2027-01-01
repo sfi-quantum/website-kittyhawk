@@ -1,7 +1,6 @@
 ---
 title: "Props"
 date: 2025-01-17
-slug: "props"
 permalink: "/props/"
 ---
 

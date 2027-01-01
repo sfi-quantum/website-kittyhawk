@@ -1,6 +1,5 @@
 ---
 title: "Stories - Trouble with the E's"
-slug: 'es'
 permalink: '/stories/es/'
 ---
 

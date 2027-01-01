@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Final Mission'
-slug: 'final'
 permalink: '/stories/final/'
 ---
 

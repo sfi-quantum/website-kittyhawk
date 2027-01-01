@@ -1,6 +1,5 @@
 ---
 title: "Stories - A Hero's Death"
-slug: 'heros'
 permalink: '/stories/heros/'
 ---
 

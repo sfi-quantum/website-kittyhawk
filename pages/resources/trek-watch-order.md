@@ -1,6 +1,5 @@
 ---
 title: 'Star Trek Watch Order'
-slug: 'trek-watch-order'
 permalink: '/resources/trek-watch-order/'
 ---
 

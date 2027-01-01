@@ -1,7 +1,6 @@
 ---
 title: "Artsplosure"
 date: 2025-03-02
-slug: "artsplosure"
 permalink: "/archives/volunteer/artsplosure/"
 tags: ["volunteer", "post"]
 ---

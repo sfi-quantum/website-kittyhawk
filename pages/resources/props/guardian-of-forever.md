@@ -1,7 +1,6 @@
 ---
 title: "Guardian of Forever"
 date: 2025-01-17
-slug: "guardian-of-forever"
 permalink: "/props/guardian-of-forever/"
 ---
 

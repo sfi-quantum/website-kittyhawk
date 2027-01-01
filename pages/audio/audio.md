@@ -1,6 +1,5 @@
 ---
 title: 'Podcasts'
-slug: 'audio'
 permalink: '/audio/'
 ---
 

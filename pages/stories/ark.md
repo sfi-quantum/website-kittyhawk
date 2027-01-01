@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Operation Ark'
-slug: 'ark'
 permalink: '/stories/ark/'
 ---
 

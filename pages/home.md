@@ -1,7 +1,6 @@
 ---
 title: "Captain's Welcome Message"
 date: 2025-01-17
-slug: "home"
 permalink: "/"
 ---
 

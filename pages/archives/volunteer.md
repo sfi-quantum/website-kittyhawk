@@ -1,7 +1,6 @@
 ---
 title: "Volunteer Missions"
 date: 2025-03-02
-slug: "volunteer"
 permalink: "/archives/volunteer/"
 tags: ["post"]
 ---

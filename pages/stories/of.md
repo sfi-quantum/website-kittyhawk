@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Old Friends'
-slug: 'of'
 permalink: '/stories/of/'
 ---
 

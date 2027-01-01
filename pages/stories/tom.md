@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Tom and Tom Again'
-slug: 'tom'
 permalink: '/stories/tom/'
 ---
 

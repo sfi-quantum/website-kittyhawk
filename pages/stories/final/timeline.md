@@ -1,6 +1,5 @@
 ---
 title: 'Stories - Final Mission (Timeline)'
-slug: 'timeline'
 permalink: '/stories/final/timeline/'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "STARFLEET Academy"
 date: 2024-09-14
-slug: "starfleet-academy"
 permalink: "/starfleet-academy/"
 draft: true
 disabled: true

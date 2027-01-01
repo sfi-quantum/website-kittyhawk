@@ -1,6 +1,5 @@
 ---
 title: 'Stories - A Friendly Conversation'
-slug: 'conversation'
 permalink: '/stories/conversation/'
 ---
 

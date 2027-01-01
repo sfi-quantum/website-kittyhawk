@@ -1,6 +1,5 @@
 ---
 title: "Stories - Final Mission (Author's Notes)"
-slug: 'notes'
 permalink: '/stories/final/notes/'
 ---
 
