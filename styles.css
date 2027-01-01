@@ -442,3 +442,5 @@ footer {
   font-size: 0.82rem;
   text-align: center;
 }
+/* muted like the rest of the footer, not the global link color */
+footer a { color: inherit; }
