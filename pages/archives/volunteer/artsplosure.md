@@ -14,25 +14,11 @@ ___
 
 ### 2018
 
-<figure>
-<figure>
-<a href="/files/photos/2018-artsplosure_01.jpg"><img src="/files/photos/2018-artsplosure_01.jpg" /></a>
-</figure>
-<figure>
-<a href="/files/photos/2018-artsplosure_02.jpg"><img src="/files/photos/2018-artsplosure_02.jpg" /></a>
-</figure>
-</figure>
+[![Kitty Hawk members at Artsplosure in 2018](/files/photos/2018-artsplosure_01.jpg)](/files/photos/2018-artsplosure_01.jpg)
+[![Kitty Hawk members at Artsplosure in 2018](/files/photos/2018-artsplosure_02.jpg)](/files/photos/2018-artsplosure_02.jpg)
 
 ### 2019
 
-<figure>
-<figure>
-<a href="/files/photos/2019-artsplosure_01.jpg"><img src="/files/photos/2019-artsplosure_01.jpg" /></a>
-</figure>
-<figure>
-<a href="/files/photos/2019-artsplosure_02.jpg"><img src="/files/photos/2019-artsplosure_02.jpg" /></a>
-</figure>
-<figure>
-<a href="/files/photos/2019-artsplosure_04.jpg"><img src="/files/photos/2019-artsplosure_04.jpg" /></a>
-</figure>
-</figure>
+[![Kitty Hawk members at Artsplosure in 2019](/files/photos/2019-artsplosure_01.jpg)](/files/photos/2019-artsplosure_01.jpg)
+[![Kitty Hawk members at Artsplosure in 2019](/files/photos/2019-artsplosure_02.jpg)](/files/photos/2019-artsplosure_02.jpg)
+[![Kitty Hawk members at Artsplosure in 2019](/files/photos/2019-artsplosure_04.jpg)](/files/photos/2019-artsplosure_04.jpg)
