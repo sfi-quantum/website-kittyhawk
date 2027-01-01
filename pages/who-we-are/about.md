@@ -51,4 +51,4 @@ The Ghost Army spearheaded the development of our newer [volunteer service areas
 
 ___
 
-If you've seen enough to know you want to join the *Kitty Hawk* crew, we'd love to have you! Just contact the Commanding Officer, who will get you shipside. Once you decide to join the crew, you can start earning Promotion Points and advance through the ranks. You can also join STARFLEET International and become a STARFLEET or SFMC Officer.
+If you've seen enough to know you want to join the *Kitty Hawk* crew, we'd love to have you! Just [contact the Commanding Officer](mailto:sfi.usskittyhawk@gmail.com), who will get you shipside. Once you decide to join the crew, you can start earning Promotion Points and advance through the ranks. You can also join STARFLEET International and become a STARFLEET or SFMC Officer.
