@@ -21,11 +21,11 @@
   --shadow: rgba(52, 68, 112, 0.2);
   --bar: #5588ee; /* alpha-blue */
   --bar-w: 6rem; /* left vertical bar */
-  --rule-w: 1rem; /* header/footer rules */
+  --rule-w: 1rem; /* footer rule */
   --nav-rule-w: 0.5rem; /* navbar rules */
   --elbow-r: 1.5rem; /* inner fillet where a rule meets the bar (~30% of bar width) */
   --chrome-m: 0.75rem; /* background gap between the chrome and the viewport edges */
-  --col-w: 45rem; /* text column: ~70 chars at 1rem minus padding */
+  --col-w: 50rem; /* text column: ~70 chars at 1rem minus padding */
   color-scheme: light;
 }
 
@@ -45,37 +45,46 @@
 
 * { box-sizing: border-box; }
 
-/* LCARS chrome: thick elbow bar down the left, sweeping into the header and
-   footer rules; matching rules bracket the nav. Each rule meets the bar with an
-   inner fillet (radial-gradient squares, 2px oversized so they tuck under the
+/* LCARS chrome: thick bar down the left, sweeping into the footer rule;
+   matching rules bracket the nav. Each rule meets the bar with an inner
+   fillet (radial-gradient squares, 2px oversized so they tuck under the
    bar and rule and stay seamless at any zoom). Decorative only — no text,
    focus, or layout semantics ride on it. */
 /* flow-root so main's bottom margin stays inside the frame — otherwise it
    collapses out and the closing rule sits flush against the last line */
 .frame { position: relative; display: flow-root; }
 /* the frame is inset by --chrome-m left and right so a sliver of background
-   shows beside the bar and past the rule ends; top/bottom stay flush */
+   shows beside the bar and past the footer rule's end; the bar starts the
+   same --chrome-m below the top of the page and ends square there */
 .frame::before {
   content: "";
   position: absolute;
-  top: 0; left: var(--chrome-m); right: var(--chrome-m); bottom: 0;
-  border-top: var(--rule-w) solid var(--bar);
+  top: var(--chrome-m); left: var(--chrome-m); right: var(--chrome-m); bottom: 0;
   border-bottom: var(--rule-w) solid var(--bar);
   border-left: var(--bar-w) solid var(--bar);
-  border-top-left-radius: var(--bar-w);
-  border-bottom-left-radius: var(--bar-w);
+  border-bottom-left-radius: calc(var(--bar-w) / 2);
   pointer-events: none;
 }
 /* fillet at the footer rule's concave corner: transparent inside the arc,
-   bar-colored outside it — the spandrel rounds the corner where the bar ends */
+   bar-colored outside it — the spandrel rounds the corner where the bar ends.
+   The box also carries the closing rule's semicircular right-end cap: it runs
+   from the fillet down to the frame's bottom and out to the rule end plus
+   rule-w/2, giving the cap's bulging half room. The cap is a disc of radius
+   rule-w/2 centered on the rule's centerline at the rule end — its left half
+   sits over the rule (bar on bar, invisible), its right half bulges past,
+   tangent to the rule's edges. The fillet layer keeps its old square via an
+   explicit position/size now that the box is far wider than it. */
 .frame::after {
   content: "";
   position: absolute;
   top: calc(100% - var(--rule-w) - var(--elbow-r));
+  bottom: 0;
   left: calc(var(--chrome-m) + var(--bar-w) - 2px);
-  width: calc(var(--elbow-r) + 2px);
-  height: calc(var(--elbow-r) + 2px);
-  background: radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar) var(--elbow-r));
+  right: calc(var(--chrome-m) - var(--rule-w) / 2);
+  background:
+    radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar) var(--elbow-r)) left top / calc(var(--elbow-r) + 2px) calc(var(--elbow-r) + 2px) no-repeat,
+    radial-gradient(circle at 50% calc(100% - var(--rule-w) / 2),
+      var(--bar) calc(var(--rule-w) / 2), transparent calc(var(--rule-w) / 2)) right / var(--rule-w) 100% no-repeat;
   pointer-events: none;
 }
 
@@ -90,20 +99,11 @@ body {
    and nav list keep the centered text-column alignment */
 header.site {
   position: relative;
-  padding: 1.25rem 0 0;
+  /* 1rem of background above the brand; the header rule is gone, so there
+     is no rule thickness to add (the nav keeps its own margin-top: 1rem) */
+  padding: 1rem 0 0;
 }
 
-/* fillet at the header rule's concave corner, tucking 2px under rule and bar */
-header.site::before {
-  content: "";
-  position: absolute;
-  top: calc(var(--rule-w) - 2px);
-  left: calc(var(--chrome-m) + var(--bar-w) - 2px);
-  width: calc(var(--elbow-r) + 2px);
-  height: calc(var(--elbow-r) + 2px);
-  background: radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar) var(--elbow-r));
-  pointer-events: none;
-}
 header.site .brand {
   display: flex;
   align-items: center;
@@ -151,28 +151,71 @@ header.site nav {
   font-weight: 700;
   letter-spacing: 0.07em;
 }
-/* fillets where the nav rules meet the bar — one per rule, on its
-   content-facing side, matching the header/footer elbows' single inner fillet.
-   Squares anchor to the nav's padding box: its top edge is the top rule's
-   underside, its bottom edge the bottom rule's top edge. */
-header.site nav::before,
+/* the bar is cut between the nav rules — background only there. The slab
+   covers the nav's padding box grown by bar-w/2 top and bottom (the room the
+   arcs need) and overspills 1px horizontally against hairlines. Its layers:
+   a band of background between the arcs (transparent in the grown margins),
+   then one quarter-circle erase of radius bar-w/2 per bar half, each carving
+   the bar's corner where it meets the cut — the upper arc's curve lands on
+   the cut line, contiguous with the top rule's underside; the lower arc's
+   mirrors it at the bottom rule's topside. The two arcs sit in opposite bar
+   halves with the cut between them, so they stay separate; neither reaches
+   the rules, which tuck under the bar's right edge, far from these curves.
+   The slab also carries the rules' semicircular right-end caps: the box runs
+   to the rules' end plus nav-rule-w/2 (the nav has no side borders, so its
+   padding-box right edge is the rules' end), giving each cap's bulging half
+   room. A cap is a disc of radius nav-rule-w/2 centered on its rule's
+   centerline at the rule end: the left half sits over the rule (bar on bar,
+   invisible), the right half bulges past it, tangent to the rule's edges, so
+   each end reads as a rounded cap. Layers paint first-listed on top, so the
+   band stays last and the two arcs keep their 1px offsets. */
 header.site nav::after {
   content: "";
   position: absolute;
-  left: 0;
-  width: calc(var(--elbow-r) + 2px);
-  height: calc(var(--elbow-r) + 2px);
+  top: calc(-1 * var(--bar-w) / 2);
+  bottom: calc(-1 * var(--bar-w) / 2);
+  left: calc(1px - var(--bar-w));
+  right: calc(-1 * var(--nav-rule-w) / 2);
+  background:
+    radial-gradient(circle at 100% 0,
+      transparent calc(var(--bar-w) / 2), var(--bg) calc(var(--bar-w) / 2)) 1px 0 / calc(var(--bar-w) / 2) calc(var(--bar-w) / 2) no-repeat,
+    radial-gradient(circle at 100% 100%,
+      transparent calc(var(--bar-w) / 2), var(--bg) calc(var(--bar-w) / 2)) 1px 100% / calc(var(--bar-w) / 2) calc(var(--bar-w) / 2) no-repeat,
+    radial-gradient(circle at 50% calc(var(--bar-w) / 2 - var(--nav-rule-w) / 2),
+      var(--bar) calc(var(--nav-rule-w) / 2), transparent calc(var(--nav-rule-w) / 2)) right / var(--nav-rule-w) 100% no-repeat,
+    radial-gradient(circle at 50% calc(100% - var(--bar-w) / 2 + var(--nav-rule-w) / 2),
+      var(--bar) calc(var(--nav-rule-w) / 2), transparent calc(var(--nav-rule-w) / 2)) right / var(--nav-rule-w) 100% no-repeat,
+    linear-gradient(transparent calc(var(--bar-w) / 2), var(--bg) calc(var(--bar-w) / 2),
+      var(--bg) calc(100% - var(--bar-w) / 2), transparent calc(100% - var(--bar-w) / 2)) left / calc(var(--bar-w) + 2px) 100% no-repeat;
   pointer-events: none;
 }
-/* under the top rule: arc centered at the square's bottom-right */
+/* fillet over the top rule: arc centered at the square's top-right, the
+   rounded sweep facing away from the navbar; the square anchors to the nav's
+   padding box (whose top edge is the top rule's underside) and tucks 2px
+   into the rule */
 header.site nav::before {
-  top: -2px;
-  background: radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar) var(--elbow-r));
-}
-/* over the bottom rule: arc centered at the square's top-right */
-header.site nav::after {
-  top: calc(100% - var(--elbow-r));
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(-1 * var(--elbow-r) - var(--nav-rule-w));
+  width: calc(var(--elbow-r) + 2px);
+  height: calc(var(--elbow-r) + 2px);
   background: radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar) var(--elbow-r));
+  pointer-events: none;
+}
+/* fillet under the bottom rule — mirrors the one above. Anchored to the
+   header (its padding box's bottom edge is the nav's bottom edge): bottom
+   hangs the square elbow-r below that edge, so its top tucks 2px into the
+   rule; arc centered at the square's bottom-right */
+header.site::before {
+  content: "";
+  position: absolute;
+  bottom: calc(-1 * var(--elbow-r));
+  left: calc(var(--chrome-m) + var(--bar-w) - 2px);
+  width: calc(var(--elbow-r) + 2px);
+  height: calc(var(--elbow-r) + 2px);
+  background: radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar) var(--elbow-r));
+  pointer-events: none;
 }
 header.site nav > ul {
   display: flex;
