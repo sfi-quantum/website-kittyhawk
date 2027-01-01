@@ -12,7 +12,7 @@
   ]},
   { "label": "Resources", "children": [
     { "label": "Distress Signal", "url": "/distress-signal/" },
-    { "label": "Promotion Points and How to Earn Them", "url": "/promotion-points/" },
+    { "label": "Ranks and Promotion", "url": "/ranks-promotion/" },
     { "label": "Props", "url": "/props/", "children": [
       { "label": "Guardian of Forever", "url": "/props/guardian-of-forever/" },
       { "label": "Two-Man Transporter", "url": "/props/two-man-transporter/" }
