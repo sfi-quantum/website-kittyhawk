@@ -12,6 +12,7 @@ const PREFIX = (process.env.SITE_PREFIX || '').replace(/\/+$/, '');
 
 export default function (eleventyConfig) {
   eleventyConfig.ignores.add('README.md');
+  eleventyConfig.ignores.add('TODO.md');
   eleventyConfig.addGlobalData('prefix', PREFIX);
   // Applies the new-tab default to Markdown links and to raw-HTML anchors (figure/figure
   // galleries, tables) where Markdown link syntax can't be used without breaking rendering
