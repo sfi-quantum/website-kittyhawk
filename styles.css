@@ -66,25 +66,15 @@
   pointer-events: none;
 }
 /* fillet at the footer rule's concave corner: transparent inside the arc,
-   bar-colored outside it — the spandrel rounds the corner where the bar ends.
-   The box also carries the closing rule's semicircular right-end cap: it runs
-   from the fillet down to the frame's bottom and out to the rule end plus
-   rule-w/2, giving the cap's bulging half room. The cap is a disc of radius
-   rule-w/2 centered on the rule's centerline at the rule end — its left half
-   sits over the rule (bar on bar, invisible), its right half bulges past,
-   tangent to the rule's edges. The fillet layer keeps its old square via an
-   explicit position/size now that the box is far wider than it. */
+   bar-colored outside it — the spandrel rounds the corner where the bar ends */
 .frame::after {
   content: "";
   position: absolute;
   top: calc(100% - var(--rule-w) - var(--elbow-r));
-  bottom: 0;
   left: calc(var(--chrome-m) + var(--bar-w) - 2px);
-  right: calc(var(--chrome-m) - var(--rule-w) / 2);
-  background:
-    radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar) var(--elbow-r)) left top / calc(var(--elbow-r) + 2px) calc(var(--elbow-r) + 2px) no-repeat,
-    radial-gradient(circle at 50% calc(100% - var(--rule-w) / 2),
-      var(--bar) calc(var(--rule-w) / 2), transparent calc(var(--rule-w) / 2)) right / var(--rule-w) 100% no-repeat;
+  width: calc(var(--elbow-r) + 2px);
+  height: calc(var(--elbow-r) + 2px);
+  background: radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar) var(--elbow-r));
   pointer-events: none;
 }
 
@@ -160,33 +150,21 @@ header.site nav {
    the cut line, contiguous with the top rule's underside; the lower arc's
    mirrors it at the bottom rule's topside. The two arcs sit in opposite bar
    halves with the cut between them, so they stay separate; neither reaches
-   the rules, which tuck under the bar's right edge, far from these curves.
-   The slab also carries the rules' semicircular right-end caps: the box runs
-   to the rules' end plus nav-rule-w/2 (the nav has no side borders, so its
-   padding-box right edge is the rules' end), giving each cap's bulging half
-   room. A cap is a disc of radius nav-rule-w/2 centered on its rule's
-   centerline at the rule end: the left half sits over the rule (bar on bar,
-   invisible), the right half bulges past it, tangent to the rule's edges, so
-   each end reads as a rounded cap. Layers paint first-listed on top, so the
-   band stays last and the two arcs keep their 1px offsets. */
+   the rules, which tuck under the bar's right edge, far from these curves. */
 header.site nav::after {
   content: "";
   position: absolute;
   top: calc(-1 * var(--bar-w) / 2);
   bottom: calc(-1 * var(--bar-w) / 2);
   left: calc(1px - var(--bar-w));
-  right: calc(-1 * var(--nav-rule-w) / 2);
+  width: calc(var(--bar-w) + 2px);
   background:
     radial-gradient(circle at 100% 0,
       transparent calc(var(--bar-w) / 2), var(--bg) calc(var(--bar-w) / 2)) 1px 0 / calc(var(--bar-w) / 2) calc(var(--bar-w) / 2) no-repeat,
     radial-gradient(circle at 100% 100%,
       transparent calc(var(--bar-w) / 2), var(--bg) calc(var(--bar-w) / 2)) 1px 100% / calc(var(--bar-w) / 2) calc(var(--bar-w) / 2) no-repeat,
-    radial-gradient(circle at 50% calc(var(--bar-w) / 2 - var(--nav-rule-w) / 2),
-      var(--bar) calc(var(--nav-rule-w) / 2), transparent calc(var(--nav-rule-w) / 2)) right / var(--nav-rule-w) 100% no-repeat,
-    radial-gradient(circle at 50% calc(100% - var(--bar-w) / 2 + var(--nav-rule-w) / 2),
-      var(--bar) calc(var(--nav-rule-w) / 2), transparent calc(var(--nav-rule-w) / 2)) right / var(--nav-rule-w) 100% no-repeat,
     linear-gradient(transparent calc(var(--bar-w) / 2), var(--bg) calc(var(--bar-w) / 2),
-      var(--bg) calc(100% - var(--bar-w) / 2), transparent calc(100% - var(--bar-w) / 2)) left / calc(var(--bar-w) + 2px) 100% no-repeat;
+      var(--bg) calc(100% - var(--bar-w) / 2), transparent calc(100% - var(--bar-w) / 2));
   pointer-events: none;
 }
 /* fillet over the top rule: arc centered at the square's top-right, the
