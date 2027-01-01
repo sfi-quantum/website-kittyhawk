@@ -5,7 +5,7 @@ Last updated: 2027-01-01
 
 ## Layout/design
 
-- Adjust colors of LCARS items: two or three colors, horizontal different from vertical
+- Fix story mangled text, titles
 
 ## User guide
 
