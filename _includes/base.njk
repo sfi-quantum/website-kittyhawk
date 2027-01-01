@@ -27,6 +27,8 @@
   </script>
 </head>
 <body>
+  {# LCARS frame: elbow bar + top/bottom rules wrap header and main; the footer sits below, outside #}
+  <div class="frame">
   <header class="site">
     <a class="brand" href="{{ prefix }}/">
       <img src="{{ prefix }}/files/photos/seal_kittyhawk.svg" alt="USS Kitty Hawk seal">
@@ -42,6 +44,7 @@
     {%- endif %}
     {{ content | safe }}
   </main>
+  </div>
   <footer>{{ site.footer | safe }}</footer>
   <button type="button" class="theme-toggle" id="theme-toggle">&#9790;</button>
   <script>
