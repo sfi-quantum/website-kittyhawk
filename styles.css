@@ -22,7 +22,7 @@
   --bar: #5588ee; /* alpha-blue */
   --bar-w: 6rem; /* left vertical bar */
   --rule-w: 1rem; /* footer rule */
-  --nav-rule-w: 0.5rem; /* navbar rules */
+  --nav-rule-w: 1rem; /* navbar rules */
   --elbow-r: 1.5rem; /* inner fillet where a rule meets the bar (~30% of bar width) */
   --chrome-m: 0.75rem; /* background gap between the chrome and the viewport edges */
   --col-w: 50rem; /* text column: ~70 chars at 1rem minus padding */
@@ -137,26 +137,27 @@ header.site nav {
      the margin the rules no longer span */
   margin-left: calc(var(--chrome-m) + var(--bar-w) - 2px);
   margin-right: var(--chrome-m);
-  padding: 0.6rem 0;
+  padding: 0.75rem 0;
   padding-left: calc(max(2rem, calc((100% - var(--col-w)) / 2 + 2rem)) - var(--chrome-m));
   padding-right: max(0.5rem, calc((100% - var(--col-w)) / 2 + 0.5rem));
   border-top: var(--nav-rule-w) solid var(--bar);
-  border-bottom: var(--nav-rule-w) solid var(--bar);
   font-family: Helvetica, Arial, sans-serif;
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
-/* the bar is cut between the nav rules — background only there. The slab
-   covers the nav's padding box grown by bar-w/2 top and bottom (the room the
-   arcs need) and overspills 1px horizontally against hairlines. Its layers:
-   a band of background between the arcs (transparent in the grown margins),
-   then one quarter-circle erase of radius bar-w/2 per bar half, each carving
-   the bar's corner where it meets the cut — the upper arc's curve lands on
-   the cut line, contiguous with the top rule's underside; the lower arc's
-   mirrors it at the bottom rule's topside. The two arcs sit in opposite bar
-   halves with the cut between them, so they stay separate; neither reaches
-   the rules, which tuck under the bar's right edge, far from these curves. */
+/* the bar is cut below the nav's top rule and ends at the nav's bottom edge,
+   where the title bar begins — background only in between. The slab covers
+   the nav's padding box grown by bar-w/2 top and bottom (the room the arcs
+   need) and overspills 1px horizontally against hairlines. Its layers: a
+   band of background (transparent in the grown margins), then two
+   quarter-circle erases of radius bar-w/2, one at each end of the cut, each
+   carving the bar's corner where it meets the cut line — the upper arc's
+   curve lands on the cut line contiguous with the top rule's underside; the
+   lower arc's mirrors it at the nav's bottom edge, flush with the title
+   bar's top, so the title bar reads as the bar's continuation. Both erases
+   sit in the bar's left half; the cut tucks under the bar's right edge, far
+   from the curves. */
 header.site nav::after {
   content: "";
   position: absolute;
@@ -185,20 +186,6 @@ header.site nav::before {
   width: calc(var(--elbow-r) + 2px);
   height: calc(var(--elbow-r) + 2px);
   background: radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar) var(--elbow-r));
-  pointer-events: none;
-}
-/* fillet under the bottom rule — mirrors the one above. Anchored to the
-   header (its padding box's bottom edge is the nav's bottom edge): bottom
-   hangs the square elbow-r below that edge, so its top tucks 2px into the
-   rule; arc centered at the square's bottom-right */
-header.site::before {
-  content: "";
-  position: absolute;
-  bottom: calc(-1 * var(--elbow-r));
-  left: calc(var(--chrome-m) + var(--bar-w) - 2px);
-  width: calc(var(--elbow-r) + 2px);
-  height: calc(var(--elbow-r) + 2px);
-  background: radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar) var(--elbow-r));
   pointer-events: none;
 }
 header.site nav > ul {
@@ -263,7 +250,7 @@ header.site nav .nav-toggle { display: none; }
 /* Touch devices can't hover: stack submenus, collapsed, opened by tapping the heading or ▾ */
 @media (hover: none), (max-width: 48em) {
   /* slimmer bar and rules on small screens so the bar doesn't eat the column */
-  :root { --bar-w: 1rem; --rule-w: 0.4rem; --nav-rule-w: 0.2rem; --elbow-r: 0.4rem; }
+  :root { --bar-w: 1.5rem; --rule-w: 0.4rem; --nav-rule-w: 0.4rem; --elbow-r: 0.4rem; }
   header.site nav > ul { display: block; }
   header.site nav ul ul {
     display: none;
@@ -289,7 +276,9 @@ header.site nav .nav-toggle { display: none; }
 
 main {
   max-width: var(--col-w);
-  margin: 1rem auto 2rem;
+  /* margin-top 0 so the title bar sits flush with the nav's bottom edge;
+     untitled pages keep their spacing via the first child's own margin */
+  margin: 0 auto 2rem;
   padding: 0 1.25rem 0 calc(2rem + var(--bar-w));
   /* justified prose; figcaption keeps its own text-align below */
   text-align: justify;
@@ -325,6 +314,10 @@ h1 {
   gap: var(--h1-gap);
   height: var(--h1-d);
   text-align: right;
+  /* flush with the nav's bottom edge, where the bar's cut ends; the nav's
+     own paddings keep the menu items equidistant from the top rule and
+     this title bar */
+  margin-top: 0;
   margin-left: calc(-1 * (max(1.25rem, calc((100vw - var(--col-w)) / 2 + 1.25rem)) + 2px));
 }
 /* The elbow bar: band on top, bottom fillet below where it meets the left
