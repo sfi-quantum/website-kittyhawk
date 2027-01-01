@@ -26,6 +26,9 @@
   --elbow-r: 1.5rem; /* inner fillet where a rule meets the bar (~30% of bar width) */
   --chrome-m: 0.75rem; /* background gap between the chrome and the viewport edges */
   --col-w: 50rem; /* text column: ~70 chars at 1rem minus padding */
+  --h1-d: 2.21rem; /* heading bar/cap height: h1 font-size (1.7rem) × line-height (1.3) — keep in sync */
+  --h1-bar-l: 1.5rem; /* short bar before the heading cap */
+  --h1-gap: 1rem; /* background space on either side of the heading */
   color-scheme: light;
 }
 
@@ -309,7 +312,43 @@ h1, h2, h3, h4, h5 {
   text-wrap: balance;
 }
 
-h1 { font-size: 1.7rem; }
+h1 {
+  font-size: 1.7rem;
+  /* LCARS heading row: elbow bar — title — short bar with a semicircular cap.
+     The right edge is the text column's own right edge (the row's natural box,
+     flush with the nav items' end); only the left reaches out, its 100vw
+     offset landing the row 2px under the left bar's right edge. Titles are
+     kept to one line (style guide); the fixed height keeps the fillet's
+     overhang out of the layout. */
+  display: flex;
+  align-items: flex-start;
+  gap: var(--h1-gap);
+  height: var(--h1-d);
+  text-align: right;
+  margin-left: calc(-1 * (max(1.25rem, calc((100vw - var(--col-w)) / 2 + 1.25rem)) + 2px));
+}
+/* The elbow bar: band on top, bottom fillet below where it meets the left
+   bar — the same spandrel recipe as the footer rule's elbow, tucked 2px
+   under the bar. flex-basis 0 lets it absorb whatever the title leaves over. */
+h1::before {
+  content: "";
+  flex: 1 1 0;
+  height: calc(var(--h1-d) + var(--elbow-r));
+  background:
+    radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar) var(--elbow-r))
+      0 calc(var(--h1-d) - 2px) / calc(var(--elbow-r) + 2px) calc(var(--elbow-r) + 2px) no-repeat,
+    linear-gradient(var(--bar), var(--bar)) 0 0 / 100% var(--h1-d) no-repeat;
+}
+/* Short bar and cap are one shape: the rounded right end of a d-tall box is
+   exactly the semicircular cap, so the junction can't show a seam */
+h1::after {
+  content: "";
+  flex: 0 0 auto;
+  width: calc(var(--h1-bar-l) + var(--h1-d) / 2);
+  height: var(--h1-d);
+  background: var(--bar);
+  border-radius: 0 calc(var(--h1-d) / 2) calc(var(--h1-d) / 2) 0;
+}
 h2 { font-size: 1.3rem; color: var(--accent); }
 /* UA h5 (0.83em) would render smaller than body text */
 h5 { font-size: 1rem; }

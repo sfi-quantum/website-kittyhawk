@@ -5,7 +5,7 @@ Static rebuild of the former WordPress site (usskittyhawk.sfi.org), using
 
 Built with local LLM assistance (Qwen4-3B5B-A3B-GGUF:UD-Q4_K_M, running in Claude Code).
 
-## Build
+## How to build the website
 
 ```sh
 npm install
@@ -13,7 +13,7 @@ npm run build  # -> builds to _site/, which is not saved in the repository
 npm start      # dev server with reload
 ```
 
-## Layout
+## Website layout
 
 | Path        | What                                                                          |
 |-------------|-------------------------------------------------------------------            |
@@ -22,3 +22,11 @@ npm start      # dev server with reload
 | `fonts/`    | Eurostile webfont used by `styles.css`                                        |
 | `_data/`    | `nav.json` (menu), `site.json` (title/footer), `eleventyComputed.js` (drafts) |
 | `_includes/`| `base.njk` layout                                                             |
+
+## How to contribute
+
+### Style guide
+
+The LCARS-inspired bar for the title line automatically expands and contracts to let the title fill the space, but it requires the title to fit on one line. Keep the main title less than 50 characters or so; add a subtitle using sub-heading 1 `##` if necessary.
+
+### Creating a post
