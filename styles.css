@@ -369,6 +369,9 @@ main {
   /* rebalance line breaks so paragraphs don't end on a stub of a last line */
   text-wrap: pretty;
 }
+@media (max-width: 48em) {
+  main { text-align: start; } /* left-align narrow windows */
+}
 /* Main-area bar cuts and the vcolor segment, top to bottom: ::before is the
    cut below the title bar — the title-bar-level segment above it is the
    bar-color base showing through the slab's lower-arc windows; ::after is
