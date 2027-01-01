@@ -139,7 +139,7 @@ header.site nav {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 1.05rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.04em;
 }
 /* the bar is cut between the nav rules — background only there. The slab
    covers the nav's padding box grown by bar-w/2 top and bottom (the room the
@@ -223,6 +223,7 @@ header.site nav ul ul {
   border: 1px solid var(--line);
   box-shadow: 0 8px 20px var(--shadow);
   z-index: 30;
+  font-size: 0.85rem;
   text-transform: none;
   letter-spacing: 0.01em;
 }
@@ -239,6 +240,8 @@ header.site nav ul ul ul { top: -0.4rem; left: 100%; }
 
 header.site nav button {
   font: inherit;
+  /* the font shorthand doesn't carry letter-spacing — without this, buttons render untracked beside the links */
+  letter-spacing: inherit;
   color: var(--fg);
   background: none;
   border: 0;
