@@ -65,6 +65,24 @@
     applyTheme(document.documentElement.dataset.theme || 'light');
   </script>
   <script>
+    // Google's embed can't react to viewport width: under the site's 48em
+    // breakpoint a month grid is too cramped to read, so swap in schedule
+    // view (the embed's AGENDA mode). The src is only rewritten when it
+    // differs, so wide screens never reload
+    (function () {
+      var frame = document.querySelector('iframe[src*="calendar.google.com"]');
+      if (!frame) return;
+      var base = frame.getAttribute('src');
+      var mq = matchMedia('(max-width: 48em)');
+      function fit() {
+        var want = base + (mq.matches ? '&mode=AGENDA' : '');
+        if (frame.getAttribute('src') !== want) frame.src = want;
+      }
+      mq.addEventListener('change', fit);
+      fit();
+    })();
+  </script>
+  <script>
     // Submenus open on hover (see styles.css); on touch there is no hover, so tap toggles them
     document.querySelectorAll('header.site nav button').forEach(function (b) {
       b.addEventListener('click', function () {

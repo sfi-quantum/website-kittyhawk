@@ -37,3 +37,14 @@ Ready to join our crew? Contact us at <sfi.usskittyhawk@gmail.com> or visit [sfi
     <li><a href="https://bsky.app/profile/usskittyhawksf.bsky.social"><img src="/files/photos/favicons/bluesky.svg" alt="" />Bluesky</a></li>
   </ul>
 </nav>
+
+## The *Kitty Hawk* Calendar
+
+<iframe
+  src="https://calendar.google.com/calendar/embed?src=sfi.usskittyhawk%40gmail.com"
+  title="USS Kitty Hawk events calendar"
+  loading="lazy"
+  width="100%"
+  height="600"
+></iframe>
+

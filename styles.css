@@ -462,6 +462,8 @@ h5 { font-size: 1rem; }
 a { color: var(--link); }
 
 img, video { max-width: 100%; height: auto; }
+/* the events-calendar embed (home): Google's frame ships a visible border */
+iframe { border: 0; max-width: 100%; }
 
 blockquote {
   border-left: 3px solid var(--accent);

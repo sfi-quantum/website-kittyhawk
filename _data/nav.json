@@ -8,7 +8,8 @@
   ]},
   { "label": "What We Do", "children": [
     { "label": "Community Service", "url": "/community-service/" },
-    { "label": "Conventions", "url": "/cons/" }
+    { "label": "Conventions", "url": "/cons/" },
+    { "label" : "The Kitty Hawk Calendar", "url": "/calendar" }
   ]},
   { "label": "Resources", "children": [
     { "label": "Distress Signal", "url": "/distress-signal/" },
