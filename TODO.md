@@ -13,3 +13,4 @@ Last updated: 2026-12-31
 - Rounded rectangle highlight of menu items, including top-level
 - Body text line height: reduce a little?
 - Replace bottom nav-bar LCARS bar with title line one (test)
+- Add LCARS acknowledgement to footer
