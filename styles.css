@@ -29,7 +29,6 @@
   --lcars-hcut-thickness: 0.5rem; /* height of those cuts */
   --menu-r: 0.4rem; /* corner radius of the menu highlight rectangles */
   --menu-highlight-padding: 0.5rem; /* side spacing of the nav highlight pills */
-  --elbow-r: 1.5rem; /* inner fillet where a rule meets the bar (~30% of bar width) */
   --chrome-m: 0.75rem; /* background gap between the chrome and the viewport edges */
   --col-w: 50rem; /* text column: ~70 chars at 1rem minus padding */
   --h1-d: 2.21rem; /* heading bar/cap height: h1 font-size (1.7rem) × line-height (1.3) — keep in sync */
@@ -58,9 +57,10 @@
 
 /* LCARS chrome: thick bar down the left, sweeping into the footer rule;
    matching rules bracket the nav. Each rule meets the bar with an inner
-   fillet (radial-gradient squares, 2px oversized so they tuck under the
-   bar and rule and stay seamless at any zoom). Decorative only — no text,
-   focus, or layout semantics ride on it. */
+   fillet — radius half its line's thickness — drawn as a radial-gradient
+   square, 2px oversized so it tucks under the bar and rule and stays
+   seamless at any zoom. Decorative only — no text, focus, or layout
+   semantics ride on it. */
 /* flow-root so main's bottom margin stays inside the frame — otherwise it
    collapses out and the closing rule sits flush against the last line */
 .frame { position: relative; display: flow-root; }
@@ -83,11 +83,11 @@
 .frame::after {
   content: "";
   position: absolute;
-  top: calc(100% - var(--rule-w) - var(--elbow-r));
+  top: calc(100% - var(--rule-w) - var(--rule-w) / 2);
   left: calc(var(--chrome-m) + var(--bar-w) - 2px);
-  width: calc(var(--elbow-r) + 2px);
-  height: calc(var(--elbow-r) + 2px);
-  background: radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar-color) var(--elbow-r));
+  width: calc(var(--rule-w) / 2 + 2px);
+  height: calc(var(--rule-w) / 2 + 2px);
+  background: radial-gradient(circle at 100% 0, transparent calc(var(--rule-w) / 2), var(--bar-color) calc(var(--rule-w) / 2));
   pointer-events: none;
 }
 
@@ -194,10 +194,10 @@ header.site nav::before {
   content: "";
   position: absolute;
   left: 0;
-  top: calc(-1 * var(--elbow-r) - var(--nav-rule-w));
-  width: calc(var(--elbow-r) + 2px);
-  height: calc(var(--elbow-r) + 2px);
-  background: radial-gradient(circle at 100% 0, transparent var(--elbow-r), var(--bar-hcolor) var(--elbow-r));
+  top: calc(-1 * var(--nav-rule-w) - var(--nav-rule-w) / 2);
+  width: calc(var(--nav-rule-w) / 2 + 2px);
+  height: calc(var(--nav-rule-w) / 2 + 2px);
+  background: radial-gradient(circle at 100% 0, transparent calc(var(--nav-rule-w) / 2), var(--bar-hcolor) calc(var(--nav-rule-w) / 2));
   pointer-events: none;
 }
 /* bar cut above the nav's top rule: hangs off the static menu list, so the
@@ -318,7 +318,7 @@ header.site nav .nav-toggle { display: none; }
 /* Touch devices can't hover: stack submenus, collapsed, opened by tapping the heading or ▾ */
 @media (hover: none), (max-width: 48em) {
   /* slimmer bar and rules on small screens so the bar doesn't eat the column */
-  :root { --bar-w: 1.5rem; --rule-w: 0.4rem; --nav-rule-w: 0.4rem; --elbow-r: 0.4rem; }
+  :root { --bar-w: 1.5rem; --rule-w: 0.4rem; --nav-rule-w: 0.4rem; }
   header.site nav > ul { display: block; }
   /* The pill bleeds its side padding into the nav's left margin so the text
      stays flush with the pageless buttons */
@@ -432,10 +432,10 @@ h1 {
 h1::before {
   content: "";
   flex: 1 1 0;
-  height: calc(var(--h1-d) + var(--elbow-r));
+  height: calc(var(--h1-d) + var(--h1-d) / 2);
   background:
-    radial-gradient(circle at 100% 100%, transparent var(--elbow-r), var(--bar-color) var(--elbow-r))
-      0 calc(var(--h1-d) - 2px) / calc(var(--elbow-r) + 2px) calc(var(--elbow-r) + 2px) no-repeat,
+    radial-gradient(circle at 100% 100%, transparent calc(var(--h1-d) / 2), var(--bar-color) calc(var(--h1-d) / 2))
+      0 calc(var(--h1-d) - 2px) / calc(var(--h1-d) / 2 + 2px) calc(var(--h1-d) / 2 + 2px) no-repeat,
     linear-gradient(var(--bar-color), var(--bar-color)) 0 0 / 100% var(--h1-d) no-repeat;
 }
 /* Short bar and cap are one shape: the rounded right end of a d-tall box is
