@@ -14,19 +14,22 @@ ___
 
 ### Community Service
 
-![Newspaper article covering the Kitty Hawk's tenth anniversary of UNC-TV volunteering](/files/photos/unctv-article.jpg)
-
 Serving our community is the most important way we express the spirit of *Star Trek*. From protecting the planet we call home, to manning the comms at the UNC-TV Telethon, to promoting healthy living and raising funds for soldiers with PTSD, [our crew strives](/community-service/) to embody the ideals of the fandom we love.
 
-At left: Our tenth anniversary of volunteering at UNC-TV's annual fund drive, in 2001.
+<figure>
+<video controls preload="metadata" src="/files/videos/2027-01-01_community-service-overview.mp4"></video>
+<figcaption>A video overview showcasing some of the Kitty Hawk's community service activities.</figcaption>
+</figure>
+
+![Newspaper article covering the Kitty Hawk's tenth anniversary of UNC-TV volunteering](/files/photos/unctv-article.jpg)
 
 ### Fan Events
 
-We've been a fixture at [GalaxyCon Raleigh](https://galaxycon.com/pages/galaxycon-raleigh) for more than five years—both sending attendees and hosting a booth or room. Come [see our transporter](/props/two-man-transporter/) this July! We are also the STARFLEET International liaisons to Starbase Indy and are looking forward to attending the [STARFLEET Region 1 Summit](https://r1.sfi.org/2025-homepage/2025-region-one-summit/) in May.
+We've been a fixture at [GalaxyCon Raleigh](https://galaxycon.com/pages/galaxycon-raleigh) for more than five years, both sending attendees and hosting a booth or room. We have also started to create a presence at [Animate Raleigh](https://galaxycon.com/pages/animate-raleigh) and the [NC Museum of Natural Sciences](https://www.naturalsciences.org/). Past events we have helped with include Starbase Indy and the STARFLEET Region 1 Summit.
 
 ### Social Events
 
-From monthly gatherings to game nights, conventions to chowdowns, we believe in having fun together. Check back soon to see photos from our past events, or stop by to make your own memories at future ones!
+From monthly gatherings to game nights, conventions to chowdowns, we believe in having fun together. Members have taken part together in *Magic the Gathering: Star Trek* events. Check back soon to see photos from our past events, or stop by to make your own memories at future ones!
 
 ___
 
