@@ -6,9 +6,7 @@ permalink: "/sfi/"
 
 [STARFLEET International](https://sfi.org/) (SFI, or STARFLEET, for short) is the oldest *Star Trek* fan organization in the world. In 2024, SFI celebrated its 50th anniversary!
 
-<figure>
-<img src="/files/photos/sfi-logo-1.png" decoding="async" alt="The STARFLEET logo." />
-</figure>
+![The logo of STARFLEET International: a stylized oval starfield overlaid with silver galactic coordinates and with the bottom half surrounded by a silver olive garland. Gold text reading "STARFLEET" lies over the starfield, and "The International Star Trek Fan Organization, Inc." lies below.](/files/photos/icons-site/SFI-Curved-text.svg)
 
 ## Ready to join up?
 

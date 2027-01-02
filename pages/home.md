@@ -30,11 +30,11 @@ Ready to join our crew? Contact us at <sfi.usskittyhawk@gmail.com> or visit [sfi
 
 <nav class="social" aria-label="Social media">
   <ul>
-    <li><a href="https://discord.gg/7zpSJ96a"><img src="/files/photos/favicons/discord-blurple.svg" alt="" />Discord</a></li>
-    <li><a href="https://www.facebook.com/USSKittyHawkSFStarTrek"><img src="/files/photos/favicons/facebook.svg" alt="" />Facebook</a></li>
-    <li><a href="https://sfikittyhawkstore.myspreadshop.com/all"><img src="/files/photos/favicons/spreadshirt.svg" alt="" />Swag Shop</a></li>
-    <li><a href="https://www.instagram.com/usskittyhawkstarfleet/"><img src="/files/photos/favicons/instagram-gradient.svg" alt="" />Instagram</a></li>
-    <li><a href="https://bsky.app/profile/usskittyhawksf.bsky.social"><img src="/files/photos/favicons/bluesky.svg" alt="" />Bluesky</a></li>
+    <li><a href="https://discord.gg/7zpSJ96a"><img src="/files/photos/icons-social/discord-blurple.svg" alt="" />Discord</a></li>
+    <li><a href="https://www.facebook.com/USSKittyHawkSFStarTrek"><img src="/files/photos/icons-social/facebook.svg" alt="" />Facebook</a></li>
+    <li><a href="https://sfikittyhawkstore.myspreadshop.com/all"><img src="/files/photos/icons-social/spreadshirt.svg" alt="" />Swag Shop</a></li>
+    <li><a href="https://www.instagram.com/usskittyhawkstarfleet/"><img src="/files/photos/icons-social/instagram-gradient.svg" alt="" />Instagram</a></li>
+    <li><a href="https://bsky.app/profile/usskittyhawksf.bsky.social"><img src="/files/photos/icons-social/bluesky.svg" alt="" />Bluesky</a></li>
   </ul>
 </nav>
 
